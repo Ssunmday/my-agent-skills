@@ -18,6 +18,9 @@ AgentSkills\
 │   ├─ srt-whiteboard-animation\
 │   ├─ code-animation-prompts\  ← DeepSeek Harness 系列 2 个
 │   └─ fy-code-animation\
+├─ prompts\                     ← 两份给任意 Agent 直接执行的提示词（复制粘贴用）
+│   ├─ 01-换新电脑-恢复技能库.txt
+│   └─ 02-新装Agent-接入技能库.txt
 ├─ scripts\setup-agent-skills.ps1   ← 在各 Agent 目录里建文件夹链接（junction）
 ├─ 一键恢复.cmd                 ← 双击运行上面那个脚本
 ├─ .gitignore

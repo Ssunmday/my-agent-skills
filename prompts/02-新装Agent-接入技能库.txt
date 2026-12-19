@@ -1,0 +1,27 @@
+﻿# 任务：把我这台 Windows 电脑上新装的这个 AI Agent 接入“技能中心库”
+
+背景：我电脑上所有技能统一放在中心库 C:\Users\当前用户名\AgentSkills\skills（即 %USERPROFILE%\AgentSkills\skills）。
+各 Agent 的技能目录用 Windows 文件夹链接（junction）指向它；跨 Agent 通用目录 %USERPROFILE%\.agents\skills 也已经指向它。
+中心库的 GitHub 仓库：https://github.com/Ssunmday/my-agent-skills.git
+
+请你依次操作：
+
+1. 确认中心库存在：%USERPROFILE%\AgentSkills\skills 目录存在且里面有技能文件夹。如果不存在，先执行：
+   git clone https://github.com/Ssunmday/my-agent-skills.git "$env:USERPROFILE\AgentSkills"
+   （需要登录 GitHub 时让我来登录。）然后继续。
+
+2. 先运行一遍总恢复脚本（幂等，可重复运行，不需要管理员权限）：
+   powershell -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\AgentSkills\scripts\setup-agent-skills.ps1"
+
+3. 判断“这个新 Agent”读哪个技能目录：
+   - 如果它是 Claude Code / Codex / Gemini CLI / Cursor / GitHub Copilot / Cline / OpenCode / Windsurf 之一：脚本已经覆盖（~\.claude\skills、~\.gemini\skills、~\.cursor\skills、~\.copilot\skills、~\.cline\skills、~\.config\opencode\skills、~\.codeium\windsurf\skills），或者它本身就默认读 ~\.agents\skills —— 那第 2 步跑完就生效，不用做别的。
+   - 如果它不在这个清单里（比如 Trae、Qoder、Kimi、豆包新版或别的新 Agent）：请先查清楚它从哪个目录读取技能/规则文件（看它的设置、文档或安装目录；它若支持 SKILL.md 规范并默认读 ~\.agents\skills，那就已经自动生效，无需操作）。找到目录后用 junction 把中心库挂过去：
+       New-Item -ItemType Junction -Path "<该Agent的技能目录>" -Target "$env:USERPROFILE\AgentSkills\skills"
+     如果那个目录里已经有它自己的文件或技能，不要覆盖或删除：改为在它的目录里，为 %USERPROFILE%\AgentSkills\skills 下的每个技能文件夹单独建 junction；已有同名真实文件夹的跳过并告诉我。
+   - 把你查到的这个 Agent 的目录规则补进 %USERPROFILE%\AgentSkills\scripts\setup-agent-skills.ps1 的清单里：整目录共享的 Agent 加到 $wholeDirAgents，按技能逐个挂的加到 $perSkillAgents，以后就能自动识别。
+
+4. 验证：确认链接已建立、能正常读到 SKILL.md；告诉我需不需要重启这个 Agent（通常重开一个会话即可）。
+
+5. 不要做的事：不要动 C:\Users\当前用户名\Doubao\skills\capsule-cinema；不要删除原有技能文件；不要用复制文件代替 junction 链接。
+
+6. 最后用一两句话告诉我：这个 Agent 的技能目录在哪里、用什么方式接的、现在能看到几个技能。
