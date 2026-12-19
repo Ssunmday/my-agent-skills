@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script>window.__HF_RENDER_PARAMETERS__ = {"properties":{"width":{"type":"integer","minimum":2,"maximum":4096,"default":294},"height":{"type":"integer","minimum":2,"maximum":4096,"default":450},"duration":{"default":2500,"minimum":100,"maximum":600000,"type":"integer"},"name":{"type":"string","minLength":1,"maxLength":16,"default":"沈昭"},"role":{"type":"string","maxLength":24,"default":"镇北王"}}};</script><meta charset="UTF-8"><title>drama-historical</title>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent}
+@font-face{font-family:'Noto Serif SC';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSerifSC.ttf') format('truetype');font-style:normal;font-weight:200 900;font-display:block}*{box-sizing:border-box;margin:0;padding:0}
+
+@font-face{font-family:'Ma Shan Zheng';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/MaShanZheng-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:block}@font-face{font-family:'Noto Serif SC';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSerifSC.ttf') format('truetype');font-style:normal;font-weight:200 900;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+
+
+.np{position:absolute;left:82px;top:260px;width:280px;height:820px;color:#e9c17b;font-family:'Ma Shan Zheng';font-weight:400}
+
+.np-motion{position:relative;width:280px;height:820px;opacity:0}
+.np-shell{position:absolute;inset:0;background:transparent;border:0}
+.np-defs{position:absolute;width:0;height:0;overflow:hidden;pointer-events:none}
+.np-name{position:absolute;left:26px;top:10px;width:184px;writing-mode:vertical-rl;text-orientation:upright;white-space:nowrap;font-family:'Ma Shan Zheng';font-weight:400;font-size:148px;line-height:1.16;letter-spacing:12px;color:transparent;background:linear-gradient(145deg,#fff4d3 0%,#edc98b 18%,#9f6b2b 34%,#f7dfaa 47%,#bb823a 62%,#fff2ca 81%,#d3a65e 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-stroke:.6px rgba(255,229,167,.4);--sheen:0;--glint-opacity:0}
+.np-name:after{content:attr(data-glint);position:absolute;inset:0;white-space:inherit;writing-mode:inherit;text-orientation:inherit;color:transparent;background:linear-gradient(125deg,transparent 34%,rgba(255,246,208,.15) 42%,#fff9e5 49%,rgba(255,241,194,.5) 54%,transparent 62%);background-size:260% 260%;background-position:calc(var(--sheen)*1%) 100%;background-clip:text;-webkit-background-clip:text;opacity:var(--glint-opacity);pointer-events:none}
+.np-role{display:none;opacity:0;position:absolute;left:212px;top:150px;writing-mode:vertical-rl;text-orientation:upright;font-family:'Noto Serif SC';font-size:38px;font-weight:500;line-height:1.25;letter-spacing:6px;white-space:nowrap;color:#f3dbac;max-height:540px;text-shadow:0 2px 3px #17120ec0}
+.np[data-role-enabled="true"] .np-role:not([hidden]){display:block}
+.np-dust{position:absolute;inset:0;pointer-events:none}
+.np-dust i{position:absolute;left:0;top:0;width:4px;height:4px;opacity:0;border-radius:50%;background:#e5b866}
+.np-dust i:nth-child(5n){background:#fff1c5;width:3px;height:8px;border-radius:0;clip-path:polygon(50% 0,70% 37%,100% 50%,70% 63%,50% 100%,30% 63%,0 50%,30% 37%)}
+.np-dust i:nth-child(7n){background:#aa762f;width:6px;height:3px}
+[hidden],.np:not([data-nameplate-bound="true"]),[data-nameplate-prototype]{display:none!important}
+
+#graphics,#nameplate-layer{position:absolute;inset:0;pointer-events:none}
+.np{left:0;top:0}
+
+
+</style>
+<style>
+  html,body { overflow:hidden }
+  [data-composition-id="drama-historical"] { position:relative; overflow:hidden }
+  #graphics { transform-origin:top left }
+</style></head>
+<body>
+<div id="root" data-composition-id="drama-historical"
+     data-composition-src="./props.html" data-start="0" data-fps="30"></div>
+<template id="graphics-template">
+<div id="graphics" class="clip" data-start="0" data-track-index="0">
+<template id="nameplate-template">
+<div class="np" data-nameplate-prototype="true" hidden>
+ <div class="np-motion"><div class="np-shell">
+ <svg class="np-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+  <filter class="np-glyph-reveal" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+   <feTurbulence type="fractalNoise" baseFrequency=".09 .18" numOctaves="1" seed="7" result="grain"/>
+   <feColorMatrix in="grain" type="matrix" values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 8 0 0 0 -6" result="grain-gate"/>
+   <feComposite in="SourceGraphic" in2="grain-gate" operator="in" result="revealed-text"/>
+   <feDropShadow in="revealed-text" dx="1" dy="2" stdDeviation="1.5" flood-color="#100c08" flood-opacity=".65"/>
+  </filter>
+ </defs></svg>
+ <!-- EDIT: identity-primary:start -->
+ <h1 class="np-name">[NAME]</h1>
+ <!-- Optional identity subtitle: bind only supported copy the audience can know at this point. -->
+ <p class="np-role" hidden></p>
+ <!-- EDIT: identity-primary:end -->
+ <span class="np-dust" aria-hidden="true"><i data-dust-index="0"></i><i data-dust-index="1"></i><i data-dust-index="2"></i><i data-dust-index="3"></i><i data-dust-index="4"></i><i data-dust-index="5"></i><i data-dust-index="6"></i><i data-dust-index="7"></i><i data-dust-index="8"></i><i data-dust-index="9"></i><i data-dust-index="10"></i><i data-dust-index="11"></i><i data-dust-index="12"></i><i data-dust-index="13"></i><i data-dust-index="14"></i><i data-dust-index="15"></i><i data-dust-index="16"></i><i data-dust-index="17"></i><i data-dust-index="18"></i><i data-dust-index="19"></i><i data-dust-index="20"></i><i data-dust-index="21"></i><i data-dust-index="22"></i><i data-dust-index="23"></i><i data-dust-index="24"></i><i data-dust-index="25"></i><i data-dust-index="26"></i><i data-dust-index="27"></i><i data-dust-index="28"></i><i data-dust-index="29"></i><i data-dust-index="30"></i><i data-dust-index="31"></i><i data-dust-index="32"></i><i data-dust-index="33"></i><i data-dust-index="34"></i><i data-dust-index="35"></i><i data-dust-index="36"></i><i data-dust-index="37"></i><i data-dust-index="38"></i><i data-dust-index="39"></i><i data-dust-index="40"></i><i data-dust-index="41"></i><i data-dust-index="42"></i><i data-dust-index="43"></i><i data-dust-index="44"></i><i data-dust-index="45"></i><i data-dust-index="46"></i><i data-dust-index="47"></i></span>
+ </div></div>
+</div>
+</template>
+<div id="nameplate-layer"></div>
+</div>
+</template>
+<script src="./assets/mg-runtime.js"></script>
+<script src="./assets/read-props.js"></script>
+<script src="./assets/motion.js"></script>
+<script src="./assets/overlay.js"></script>
+</body></html>

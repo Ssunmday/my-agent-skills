@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script>window.__HF_RENDER_PARAMETERS__ = {"properties":{"width":{"type":"integer","minimum":2,"maximum":4096,"default":494},"height":{"type":"integer","minimum":2,"maximum":4096,"default":286},"duration":{"default":2500,"minimum":100,"maximum":600000,"type":"integer"},"name":{"type":"string","minLength":1,"maxLength":16,"default":"沈昭"},"role":{"type":"string","maxLength":24,"default":"镇北王"}}};</script><meta charset="UTF-8"><title>drama-comic</title>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent}
+@font-face{font-family:'Noto Sans SC';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSansSC.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:block}*{box-sizing:border-box;margin:0;padding:0}
+
+@font-face{font-family:'Noto Sans SC';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSansSC.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:block}*{box-sizing:border-box;margin:0;padding:0}.np{position:absolute;width:430px;left:82px;top:1090px}.np-motion{position:relative;transform-origin:40px 90px;opacity:0}.np-shell{position:relative;min-height:194px;padding:32px 34px 30px}.np-name{font-size:80px;line-height:1.18;letter-spacing:7px;white-space:nowrap}.np-role{font-size:31px;line-height:1.45;letter-spacing:3px;margin-top:14px;white-space:nowrap}.np-rule{height:3px;position:absolute;left:34px;right:34px;bottom:21px}.np-kicker{position:absolute;left:26px;top:-19px;font-size:24px;line-height:38px;padding:0 13px;letter-spacing:3px}.np-name,.np-role,.np-rule,.np-kicker{opacity:1}
+.np-shell{background:rgba(255,248,223,var(--plate-alpha,.78));color:#181b25;border:6px solid #181b25;box-shadow:10px 10px 0 #181b25;padding-top:31px}.np-name{font-family:'Noto Sans SC';font-weight:900;font-size:80px;letter-spacing:6px}.np-role{font-weight:600;font-size:29px;letter-spacing:3px;color:#41434b}.np-rule{display:none}.np-kicker{background:#f5c84de0;border:4px solid #181b25;font-weight:800;transform:rotate(-2deg)}
+/* Optional identity subtitle: visible only when the live card has supported identity copy. */
+.np-shell{min-height:154px}
+.np-role{display:none}
+.np[data-role-enabled="true"] .np-role:not([hidden]){display:block}
+.np[data-role-enabled="true"] .np-shell{min-height:194px}
+[hidden]{display:none!important}
+.np:not([data-nameplate-bound="true"]),[data-nameplate-prototype]{display:none!important}
+
+#graphics,#nameplate-layer{position:absolute;inset:0;pointer-events:none}
+.np{left:0;top:0;width:max-content;min-width:430px}
+
+
+</style>
+<style>
+  html,body { overflow:hidden }
+  [data-composition-id="drama-comic"] { position:relative; overflow:hidden }
+  #graphics { transform-origin:top left }
+</style></head>
+<body>
+<div id="root" data-composition-id="drama-comic"
+     data-composition-src="./props.html" data-start="0" data-fps="30"></div>
+<template id="graphics-template">
+<div id="graphics" class="clip" data-start="0" data-track-index="0">
+<template id="nameplate-template">
+<div class="np" data-nameplate-prototype="true" hidden>
+ <div class="np-motion"><div class="np-shell"><span class="np-kicker">人物登场</span>
+ <!-- EDIT: identity-primary:start -->
+ <h1 class="np-name">[NAME]</h1><!-- Optional identity subtitle. Bind supported identity copy only when safe to reveal. -->
+ <p class="np-role" hidden></p>
+ <!-- EDIT: identity-primary:end -->
+ <div class="np-rule"></div></div></div></div>
+</template>
+<div id="nameplate-layer"></div>
+</div>
+</template>
+<script src="./assets/mg-runtime.js"></script>
+<script src="./assets/read-props.js"></script>
+<script src="./assets/motion.js"></script>
+<script src="./assets/overlay.js"></script>
+</body></html>

@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Vlog 双语留白片头",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 474,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 204,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 100,
+      "default": 4000,
+      "description": "Total duration in milliseconds. All clip bounds and export metadata follow this value. For media templates supply enough source duration for every reveal-to-end window."
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 100,
+      "default": "把风留在身后",
+      "description": "Main title. Text wraps before sizing; preserve 0/0 to fit changed copy automatically."
+    },
+    "subtitle": {
+      "type": "string",
+      "maxLength": 160,
+      "default": "FIND YOUR FLOW",
+      "description": "Optional supporting title. Empty hides the line."
+    },
+    "accent": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$",
+      "default": "#B9E8D3"
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$",
+      "default": "#FFFFFF"
+    }
+  }
+}

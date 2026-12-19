@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "鎏金浮雕 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "default": "鎏金",
+      "title": "主文字",
+      "maxLength": 12
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "GILDED RELIEF",
+      "title": "副标题",
+      "maxLength": 40
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#f5c542",
+      "title": "装饰金色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "duration": {
+      "default": 4200,
+      "title": "总时长（ms）",
+      "minimum": 2000,
+      "maximum": 60000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 760,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 564,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

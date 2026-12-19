@@ -1,0 +1,5 @@
+GSAP 3.14.2, unmodified npm distribution.
+Copyright 2025, GreenSock. All rights reserved.
+The bundled gsap.min.js retains its original copyright and license header.
+Subject to the terms at https://gsap.com/standard-license/
+Package source: https://www.npmjs.com/package/gsap/v/3.14.2

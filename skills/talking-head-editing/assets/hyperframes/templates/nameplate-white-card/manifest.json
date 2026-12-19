@@ -1,0 +1,50 @@
+{
+  "id": "nameplate-white-card",
+  "version": "1.1.5",
+  "name": "白底卡片铭牌",
+  "category": "text",
+  "kind": "lower-third",
+  "description": "卡片横向擦入，色条生长，姓名与职务依次浮现",
+  "useCases": [
+    "访谈",
+    "课程",
+    "企业介绍"
+  ],
+  "entry": "index.html",
+  "propsSchema": "props.schema.json",
+  "propsFile": "props.js",
+  "preview": "preview.png",
+  "composition": {
+    "id": "nameplate-white-card",
+    "width": 384,
+    "height": 182,
+    "fps": 30,
+    "duration": 4.8,
+    "alpha": true
+  },
+  "source": {
+    "url": "https://github.com/heygen-com/hyperframes/blob/7862e271d16baa9052c78d3b85535ebc725cd136/registry/blocks/lt-clean-bar/lt-clean-bar.html",
+    "repository": "heygen-com/hyperframes",
+    "commit": "7862e271d16baa9052c78d3b85535ebc725cd136",
+    "blobSha": "143fe94dc38115cc7776e0b14dd85ca673494612",
+    "sha256": "6648b428ea74128368545a5cdf8d83a82e75dc468e9d3bbbac933e1463df5a67",
+    "license": "Apache-2.0",
+    "retrievedAt": "2026-11-05"
+  },
+  "bindings": {
+    "accent": ".lt-tab",
+    "background": ".lt-body",
+    "secondary": "#lt-role"
+  },
+  "runtimeFiles": [
+    "index.html",
+    "props.js",
+    "props.schema.json",
+    "licenses",
+    "SOURCE.md"
+  ],
+  "runtime": {
+    "version": "1.1.0",
+    "url": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/mg-runtime/1.1.0/runtime.js"
+  }
+}

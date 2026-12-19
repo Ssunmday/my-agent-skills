@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>Vlog 双语留白片头</title>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent;overflow:hidden}
+@font-face{font-family:VlogSans;src:url("https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSansSC.ttf") format('truetype');font-weight:100 900;font-display:block}
+body{font-family:VlogSans,Arial,sans-serif}#root{position:relative;overflow:hidden;background:transparent}
+#design{position:absolute;transform-origin:0 0}.panel{position:absolute;overflow:hidden}
+video{display:block;width:100%;height:100%;object-fit:cover}.clip{position:absolute}
+[hidden]{display:none!important}
+#design{width:max-content}#title-card{display:table;width:max-content;max-width:1136px;padding:28px 36px;text-align:center;text-shadow:0 2px 12px #0008}#accent{width:38px;height:3px;margin:0 auto 19px}h1{max-width:1064px;margin:0;font-size:64px;font-weight:650;line-height:1.3;letter-spacing:3px;overflow-wrap:anywhere}p{max-width:1064px;margin:15px 0 0;font-size:18px;line-height:1.5;letter-spacing:6px;overflow-wrap:anywhere}</style></head><body>
+<div id="root" data-composition-id="vlog-title" data-start="0" data-fps="30" data-composition-src="./props.html"></div>
+<div id="hf-original-artwork" hidden><div id="design"><div id="title-card"><div id="accent"></div><h1 id="main-title"></h1><p id="sub-title"></p></div></div></div>
+
+<script src="./assets/read-props-html.js"></script><script>
+(() => {
+  const defaults = {"width": 0, "height": 0, "duration": 4000, "title": "把风留在身后", "subtitle": "FIND YOUR FLOW", "accent": "#B9E8D3", "color": "#FFFFFF"};
+  const p = {...defaults, ...window.MG_PROPS};
+  window.MG_PROPS = p;
+  for (const key of ['width', 'height', 'duration']) {
+    if (!Number.isInteger(p[key]) || p[key] < (key === 'duration' ? 100 : 0) ||
+        (key !== 'duration' && p[key] > 4096)) throw Error('Invalid '+key);
+  }
+  const root = document.getElementById('root');
+  const design = document.getElementById('design');
+  const seconds = p.duration / 1000;
+  const timeline = gsap.timeline({paused:true});
+  window.__MG_READY__ = (async () => {
+    await document.fonts.ready;
+    let designWidth = 1280, designHeight = 720;
+    
+    if (typeof p.title !== 'string' || typeof p.subtitle !== 'string') throw Error('Title and subtitle must be strings');
+    const card=document.getElementById('title-card');
+    const main=document.getElementById('main-title');const sub=document.getElementById('sub-title');
+    main.textContent=p.title;sub.textContent=p.subtitle;sub.hidden=!p.subtitle;
+    main.style.color=p.color;sub.style.color=p.color;
+    document.getElementById('accent').style.background=p.accent;
+    await document.fonts.load('650 64px VlogSans',p.title+p.subtitle);
+    designWidth=Math.ceil(card.offsetWidth/2)*2;designHeight=Math.ceil(card.offsetHeight/2)*2;
+    const entrance=Math.min(.45,seconds*.22), exit=Math.min(.35,seconds*.18);
+    timeline.fromTo(card,{opacity:0,y:16},{opacity:1,y:0,duration:entrance,ease:'power2.out'},0);
+    timeline.to(card,{opacity:0,y:-7,duration:exit,ease:'power1.in'},seconds-exit);
+
+    let width = p.width, height = p.height;
+    if (!width && !height) { width = designWidth; height = designHeight; }
+    else if (!height) height = Math.ceil(width * designHeight / designWidth / 2) * 2;
+    else if (!width) width = Math.ceil(height * designWidth / designHeight / 2) * 2;
+    if (width > 4096 || height > 4096) throw Error('Inferred canvas exceeds 4096 pixels');
+    const scale = Math.min(width/designWidth, height/designHeight);
+    root.dataset.width = width; root.dataset.height = height; root.dataset.duration = seconds;
+    root.style.width = width+'px'; root.style.height = height+'px';
+    document.documentElement.style.width=width+'px';document.documentElement.style.height=height+'px';
+    document.body.style.width=width+'px';document.body.style.height=height+'px';
+    design.style.width=designWidth+'px';design.style.height=designHeight+'px';
+    design.style.transform=`translate(${(width-designWidth*scale)/2}px,${(height-designHeight*scale)/2}px) scale(${scale})`;
+    timeline.to({clock:0},{clock:1,duration:seconds,ease:'none'},0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["vlog-title"] = timeline;
+    window.MG = {getTimeline:()=>timeline,props:p};
+    timeline.seek(0);
+    return true;
+  })();
+})();
+</script></body></html>

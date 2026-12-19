@@ -1,0 +1,17 @@
+<!--
+  data-messages：string；每行一条弹幕，输入几行就生成几条，位置与样式按文字内容稳定随机。
+  data-speed：number；弹幕播放速度倍率，必须大于 0，默认 2 倍速。
+  data-density：number；弹幕密集随机度，范围 0–1；0 表示均匀疏朗，1 表示更集中且轨道与发射时机更随机。
+  data-width：number；输出画布宽度，单位 px，正整数。
+  data-height：number；输出画布高度，单位 px，正整数。
+  data-duration-ms：number；总时长，单位毫秒，包含全部弹幕的进场、穿行与退场。
+-->
+<template>
+  <div data-composition-id="random-danmaku-stream"
+       data-messages="今天也要元气满满！&#10;前方高能预警&#10;这也太好看了吧&#10;狠狠爱住了&#10;名场面打卡&#10;好耶！&#10;氛围感拉满&#10;再看亿遍&#10;全员集合&#10;快乐加倍&#10;太会拍了&#10;请保持这个更新速度"
+       data-speed="2"
+       data-density="0.65"
+       data-width="720"
+       data-height="1280"
+       data-duration-ms="6000"></div>
+</template>

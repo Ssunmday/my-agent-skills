@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "打字机标题参数",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "title": "标题文字",
+      "type": "string",
+      "default": "打字机效果",
+      "minLength": 1,
+      "maxLength": 24,
+      "pattern": "^[^\\r\\n]+$",
+      "description": "只换文案时改本字段，宽高保持默认 0。长标题沿用模板的自动换行。"
+    },
+    "textColor": {
+      "title": "文字颜色",
+      "type": "string",
+      "default": "#FFFFFF",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "cursorColor": {
+      "title": "光标颜色",
+      "type": "string",
+      "default": "#E1B86C",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "fontSize": {
+      "title": "字号",
+      "type": "number",
+      "default": 136,
+      "minimum": 64,
+      "maximum": 160
+    },
+    "typingSpeed": {
+      "title": "每字间隔（秒）",
+      "type": "number",
+      "default": 0.5,
+      "minimum": 0.08,
+      "maximum": 0.8
+    },
+    "startDelay": {
+      "title": "起打延迟（秒）",
+      "type": "number",
+      "default": 0.65,
+      "minimum": 0.2,
+      "maximum": 1.5
+    },
+    "positionY": {
+      "title": "纵向位置",
+      "type": "number",
+      "default": 960,
+      "minimum": 550,
+      "maximum": 1370,
+      "description": "显式画布留有竖向空间时，按原 1920 px 设计坐标调整整体纵向放置。960 为居中。自动紧贴内容时没有额外留白可供偏移。"
+    },
+    "duration": {
+      "title": "总时长（ms）",
+      "type": "number",
+      "default": 6000,
+      "enum": [
+        6000
+      ],
+      "minimum": 6000,
+      "maximum": 6000,
+      "description": "总时长固定为 6000 毫秒，用于保留模板原有的打字和退场节奏。"
+    },
+    "width": {
+      "title": "目标画布宽度（px，0 为自动）",
+      "type": "number",
+      "multipleOf": 1,
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 746,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "目标画布高度（px，0 为自动）",
+      "type": "number",
+      "multipleOf": 1,
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 172,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  },
+  "description": "先按标题内容排版。宽高默认 0/0，按文字、光标及留白自动计算。指定一个或两个目标尺寸时，整组文字和光标一起等比缩放。",
+  "examples": [
+    {
+      "title": "打字机效果"
+    },
+    {
+      "title": "这段更长的标题会自动换行",
+      "width": 640,
+      "height": 0
+    },
+    {
+      "title": "这段更长的标题会自动换行",
+      "width": 600,
+      "height": 360
+    }
+  ]
+}

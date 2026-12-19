@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=640,height=360" />
+<title>Vlog Mood Note - Hand-drawn Sticker & Inner Thought</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/fonts-1.0.0.css" />
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    width: 640px;
+    height: 360px;
+    background: transparent;
+    overflow: hidden;
+  }
+  #root {
+    position: relative;
+    width: 640px;
+    height: 360px;
+    overflow: hidden;
+  }
+  .clip {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+  }
+  #sticker-wrap {
+    width: 146px;
+    height: 146px;
+    filter: drop-shadow(0 6px 10px rgba(32, 22, 18, 0.28));
+    transform-origin: center center;
+    will-change: transform, opacity;
+  }
+  #sticker-wrap svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  #note-wrap {
+    max-width: 580px;
+    padding: 13px 30px;
+    border-radius: 18px;
+    background: rgba(255, 248, 232, 0.96);
+    border: 2px solid rgba(255, 255, 251, 0.98);
+    box-shadow: 0 6px 14px rgba(32, 22, 18, 0.24);
+    transform-origin: center top;
+    will-change: transform, opacity;
+  }
+  #note-text {
+    font-family: "Noto Serif SC Variable", "Noto Serif SC", "Kaiti SC", "STKaiti", serif;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+    color: #4B3334;
+    white-space: nowrap;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="vlog-mood-note" data-start="0" data-duration="2.4" data-width="640" data-height="360" data-fps="30">
+  <div id="mood-clip" class="clip" data-start="0" data-duration="2.4" data-track-index="0">
+    <div id="sticker-wrap" aria-hidden="true"></div>
+    <div id="note-wrap">
+      <div id="note-text">每条巷子都想逛</div>
+    </div>
+  </div>
+</div>
+
+<script src="./props.js"></script>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/mg-runtime/1.0.0/runtime.js"></script>
+<script>
+// 内置 8 款手账白边表情贴纸默认配色
+const ICON_ACCENTS = {
+  curious: "#D9886C",
+  happy: "#E2A04E",
+  relax: "#84A38F",
+  yummy: "#E07A5F",
+  rain: "#9390BA",
+  heart: "#D97B84",
+  sparkle: "#D4A359",
+  cheer: "#E09145"
+};
+
+// 生成对应情绪类型的手绘白边 SVG 贴纸
+function buildStickerSVG(icon, accent) {
+  const ink = "#4B3334";
+  const cream = "#FFF9EC";
+  const white = "#FFFDF8";
+  const blush = "rgba(242,168,158,0.72)";
+  const faceBase = `
+    <circle cx="50" cy="50" r="39" fill="${white}" />
+    <circle cx="50" cy="50" r="32" fill="${cream}" stroke="${ink}" stroke-width="3.6" />
+    <ellipse cx="34" cy="54.5" rx="5.4" ry="3.5" fill="${blush}" />
+    <ellipse cx="66" cy="54.5" rx="5.4" ry="3.5" fill="${blush}" />
+  `;
+  let body = "";
+  if (icon === "curious") {
+    body = faceBase + `
+      <circle cx="39" cy="46.5" r="4.5" fill="${ink}" />
+      <circle cx="37.8" cy="45" r="1.5" fill="#fff" />
+      <circle cx="61" cy="46.5" r="4.5" fill="${ink}" />
+      <circle cx="59.8" cy="45" r="1.5" fill="#fff" />
+      <circle cx="50" cy="56" r="3.8" fill="none" stroke="${ink}" stroke-width="3.2" />
+      <circle cx="76" cy="27" r="4.5" fill="${accent}" stroke="${ink}" stroke-width="2.6" />
+    `;
+  } else if (icon === "happy") {
+    body = faceBase + `
+      <path d="M34 48 Q39 41 44 48" fill="none" stroke="${ink}" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M56 48 Q61 41 66 48" fill="none" stroke="${ink}" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M41 55 Q50 66 59 55" fill="none" stroke="${ink}" stroke-width="3.5" stroke-linecap="round" />
+    `;
+  } else if (icon === "relax") {
+    body = faceBase + `
+      <path d="M34 46 Q39 52 44 46" fill="none" stroke="${ink}" stroke-width="3.4" stroke-linecap="round" />
+      <path d="M56 46 Q61 52 66 46" fill="none" stroke="${ink}" stroke-width="3.4" stroke-linecap="round" />
+      <path d="M43.5 56 Q50 61.5 56.5 56" fill="none" stroke="${ink}" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="76" cy="35" r="4.8" fill="${accent}" stroke="${ink}" stroke-width="2.6" />
+    `;
+  } else if (icon === "yummy") {
+    body = faceBase + `
+      <path d="M34 48 Q39 41 44 48" fill="none" stroke="${ink}" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M56 48 Q61 41 66 48" fill="none" stroke="${ink}" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M41.5 55 Q50 64 58.5 55" fill="none" stroke="${ink}" stroke-width="3.4" stroke-linecap="round" />
+      <path d="M45 58 A5 5 0 0 0 55 58 Z" fill="${accent}" stroke="${ink}" stroke-width="2.4" stroke-linejoin="round" />
+    `;
+  } else if (icon === "rain") {
+    body = `
+      <g fill="${white}">
+        <circle cx="34" cy="44" r="20" />
+        <circle cx="50" cy="38" r="23" />
+        <circle cx="67" cy="44" r="20" />
+        <rect x="24" y="42" width="53" height="22" rx="10" />
+      </g>
+      <g fill="${cream}" stroke="${ink}" stroke-width="3.2" stroke-linejoin="round">
+        <path d="M26 57 H74 A13 13 0 0 0 71 32 A16 16 0 0 0 40 28 A13 13 0 0 0 26 57 Z" />
+      </g>
+      <circle cx="42" cy="44" r="2.7" fill="${ink}" />
+      <circle cx="58" cy="44" r="2.7" fill="${ink}" />
+      <path d="M45.5 48.5 Q50 53 54.5 48.5" fill="none" stroke="${ink}" stroke-width="2.8" stroke-linecap="round" />
+      <circle cx="41" cy="70" r="6.5" fill="${white}" />
+      <circle cx="41" cy="70" r="4.3" fill="${accent}" stroke="${ink}" stroke-width="2.4" />
+      <circle cx="58" cy="70" r="6.5" fill="${white}" />
+      <circle cx="58" cy="70" r="4.3" fill="${accent}" stroke="${ink}" stroke-width="2.4" />
+    `;
+  } else if (icon === "heart") {
+    body = `
+      <path d="M50 84 C20 64 13 47 13 35 C13 22 23 14 35 14 C43 14 48 18 50 23 C52 18 57 14 65 14 C77 14 87 22 87 35 C87 47 80 64 50 84 Z" fill="${white}" />
+      <path d="M50 77 C25 60 19 46 19 36 C19 26 27 20 36 20 C43 20 48 24 50 29 C52 24 57 20 64 20 C73 20 81 26 81 36 C81 46 75 60 50 77 Z" fill="${accent}" stroke="${ink}" stroke-width="3.6" stroke-linejoin="round" />
+      <path d="M62 28 Q70 28 73 36" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="3.2" stroke-linecap="round" />
+    `;
+  } else if (icon === "sparkle") {
+    body = `
+      <path d="M50 9 L61 39 L91 50 L61 61 L50 91 L39 61 L9 50 L39 39 Z" fill="${white}" stroke="${white}" stroke-width="6" stroke-linejoin="round" />
+      <path d="M50 16 L59 41 L84 50 L59 59 L50 84 L41 59 L16 50 L41 41 Z" fill="${accent}" stroke="${ink}" stroke-width="3.5" stroke-linejoin="round" />
+      <circle cx="75" cy="25" r="8" fill="${white}" />
+      <circle cx="75" cy="25" r="5" fill="${cream}" stroke="${ink}" stroke-width="2.6" />
+    `;
+  } else {
+    body = `
+      <g stroke="${accent}" stroke-width="3.6" stroke-linecap="round">
+        <line x1="50" y1="6" x2="50" y2="14" />
+        <line x1="50" y1="86" x2="50" y2="94" />
+        <line x1="6" y1="50" x2="14" y2="50" />
+        <line x1="86" y1="50" x2="94" y2="50" />
+        <line x1="19" y1="19" x2="25" y2="25" />
+        <line x1="75" y1="75" x2="81" y2="81" />
+        <line x1="81" y1="19" x2="75" y2="25" />
+        <line x1="25" y1="75" x2="19" y2="81" />
+      </g>
+    ` + faceBase + `
+      <circle cx="39" cy="46" r="3.5" fill="${ink}" />
+      <circle cx="61" cy="46" r="3.5" fill="${ink}" />
+      <path d="M40 54 A10 10 0 0 0 60 54 Z" fill="${accent}" stroke="${ink}" stroke-width="3" stroke-linejoin="round" />
+    `;
+  }
+  return `<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">${body}</svg>`;
+}
+
+window.__MG_READY__ = window.MG.initialize({
+  fonts: [{ selector: "#note-text", text: "text" }],
+  apply(props) {
+    const icon = ICON_ACCENTS[props.icon] ? props.icon : "curious";
+    const accent = (props.accent && /^#[0-9a-fA-F]{3,6}$/.test(props.accent.trim()))
+      ? props.accent.trim()
+      : ICON_ACCENTS[icon];
+    const duration = Math.max(1.2, Math.min(10, Number(props.duration) || 2.4));
+
+    // 更新合成时长与节点文案
+    document.getElementById("root").setAttribute("data-duration", String(duration));
+    document.getElementById("mood-clip").setAttribute("data-duration", String(duration));
+    document.getElementById("sticker-wrap").innerHTML = buildStickerSVG(icon, accent);
+
+    const textEl = document.getElementById("note-text");
+    textEl.textContent = props.text || "每条巷子都想逛";
+
+    // 根据字数温和自适应字号，防止长短句溢出
+    const len = Array.from(textEl.textContent).length;
+    const fontSize = len <= 10 ? 34 : Math.max(24, Math.round(34 * (10 / len)));
+    textEl.style.fontSize = `${fontSize}px`;
+  }
+}, function (props) {
+  const duration = Math.max(1.2, Math.min(10, Number(props.duration) || 2.4));
+  const angle = Math.max(-6, Math.min(6, Number(props.angle) || 0));
+  const noteAngle = Number((angle * 0.7).toFixed(2));
+  const exitAt = Math.max(0.75, duration - 0.30);
+
+  const tl = gsap.timeline({ paused: true });
+
+  // 1. 贴纸弹性轻跳入场
+  tl.fromTo(
+    "#sticker-wrap",
+    { opacity: 0, scale: 0.72, y: 16, rotation: angle - 6 },
+    { opacity: 1, scale: 1, y: 0, rotation: angle, duration: 0.28, ease: "back.out(1.7)" },
+    0.06
+  );
+
+  // 2. 便签延迟 200ms 在下方错拍跟出
+  tl.fromTo(
+    "#note-wrap",
+    { opacity: 0, scale: 0.92, y: 12, rotation: noteAngle },
+    { opacity: 1, scale: 1, y: 0, rotation: noteAngle, duration: 0.24, ease: "power2.out" },
+    0.26
+  );
+
+  // 3. 停留期极轻微自然呼吸摇曳
+  if (exitAt > 0.7) {
+    tl.to(
+      "#sticker-wrap",
+      { rotation: angle + 1.2, y: -2, duration: (exitAt - 0.36) * 0.5, ease: "sine.inOut", yoyo: true, repeat: 1 },
+      0.36
+    );
+  }
+
+  // 4. 贴纸与便签一起轻柔淡出
+  tl.to(
+    ["#sticker-wrap", "#note-wrap"],
+    { opacity: 0, y: -8, scale: 0.96, duration: 0.26, ease: "power2.in" },
+    exitAt
+  );
+
+  tl.to({}, { duration }, 0);
+  window.__timelines["vlog-mood-note"] = tl;
+  tl.seek(0);
+  return { timeline: tl };
+});
+</script>
+<script>
+const _params = new URLSearchParams(location.search);
+if (_params.has("preview")) {
+  document.documentElement.style.background = "#182028";
+  document.body.style.background = "#182028";
+  window.__MG_READY__.then(function () {
+    const tl = window.__timelines["vlog-mood-note"];
+    const t = _params.get("t");
+    if (t !== null && !Number.isNaN(Number(t))) {
+      tl.pause(Number(t));
+    } else {
+      tl.repeat(-1).play(0);
+    }
+  });
+}
+</script>
+</body>
+</html>

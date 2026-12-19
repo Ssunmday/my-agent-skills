@@ -1,0 +1,612 @@
+{
+  "name": "HyperFrames Template Library",
+  "version": "1.0.0",
+  "categories": [
+    {
+      "id": "text",
+      "name": "文字效果",
+      "path": "text"
+    },
+    {
+      "id": "anime",
+      "name": "动效与转场",
+      "path": "anime"
+    }
+  ],
+  "items": [
+    {
+      "id": "quote-card",
+      "category": "text",
+      "name": "金句大字卡",
+      "description": "适合观点金句、口播重点、片尾定版等场景。深色卡片承托大字正文，关键词以强调色和下划线高亮，入场安静克制。",
+      "tags": [
+        "quote",
+        "talking-head"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/quote-card/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/quote-card/1.0.0/preview.webm"
+    },
+    {
+      "id": "title-3d",
+      "category": "text",
+      "name": "3D 立体标题",
+      "description": "适合片头、章节标题、促销主视觉。透视旋转入场配合多层挤出厚度，形成强冲击的立体标题和副标题节奏。",
+      "tags": [
+        "title",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/title-3d/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/title-3d/1.0.0/preview.webm"
+    },
+    {
+      "id": "gold-relief",
+      "category": "text",
+      "name": "鎏金浮雕",
+      "description": "适合品牌片、节日主视觉、国潮促销。金色浮雕字配厚描边、星芒和高光扫过，像贴纸一样有体积感。",
+      "tags": [
+        "advertisement",
+        "festival"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/gold-relief/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/gold-relief/1.0.0/preview.webm"
+    },
+    {
+      "id": "chrome-metal",
+      "category": "text",
+      "name": "铬金属",
+      "description": "适合科技、潮流、产品发布、预告片。银灰金属渐变、斜切速度和冲击入场，冷峻有力量。",
+      "tags": [
+        "title",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/chrome-metal/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/chrome-metal/1.0.0/preview.webm"
+    },
+    {
+      "id": "holo-gradient",
+      "category": "text",
+      "name": "全息渐变",
+      "description": "适合美妆、潮流、年轻化内容。彩虹全息渐变、虚线圆环和星芒，轻快有网感。",
+      "tags": [
+        "highlight",
+        "ecommerce"
+      ],
+      "version": "1.0.1",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/holo-gradient/1.0.1/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/holo-gradient/1.0.1/preview.webm"
+    },
+    {
+      "id": "key-point",
+      "category": "text",
+      "name": "重点贴纸",
+      "description": "适合短视频卖点强调、综艺感字幕、知识类划重点。手绘描边贴纸字形配合涂黄下划线与注意符号，信息密度高。",
+      "tags": [
+        "highlight",
+        "talking-head"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/key-point/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/key-point/1.0.0/preview.webm"
+    },
+    {
+      "id": "flash-moment",
+      "category": "text",
+      "name": "闪光时刻",
+      "description": "适合高光瞬间、产品亮相、节奏转场。斜体发光字配合流光扫过和星芒点缀，适合强调一秒钟的注意力。",
+      "tags": [
+        "highlight",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/flash-moment/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/flash-moment/1.0.0/preview.webm"
+    },
+    {
+      "id": "welfare-day",
+      "category": "text",
+      "name": "福利日",
+      "description": "适合促销活动、节日福利、电商主图标题。暖橙色光晕与星点装饰让福利信息更暖、更有节日感。",
+      "tags": [
+        "advertisement",
+        "festival"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/welfare-day/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/welfare-day/1.0.0/preview.webm"
+    },
+    {
+      "id": "comic-trap",
+      "category": "text",
+      "name": "漫画爆点",
+      "description": "适合吐槽、综艺、剧情反转等强情绪场景。漫画爆炸云、冲击框和描边字快速弹出，节奏短促有冲击力。",
+      "tags": [
+        "highlight",
+        "comic"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/comic-trap/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/comic-trap/1.0.0/preview.webm"
+    },
+    {
+      "id": "evidence-focus",
+      "category": "anime",
+      "name": "证据聚焦",
+      "description": "适合产品测评、种草、证据展示。按源图比例框选重点区域并压暗其余画面，底部标签说明权益或结论。",
+      "tags": [
+        "highlight",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/evidence-focus/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/evidence-focus/1.0.0/preview.webm"
+    },
+    {
+      "id": "split-reveal",
+      "category": "anime",
+      "name": "揭晓转场",
+      "description": "适合前后对比、改造揭晓、A/B 切换。竖向擦除揭示第二画面，强调色边缘线跟随移动，适合短视频快节奏转场。",
+      "tags": [
+        "transition",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/split-reveal/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/split-reveal/1.0.0/preview.webm"
+    },
+    {
+      "id": "typewriter-title",
+      "name": "打字机效果",
+      "description": "6秒透明打字机标题。沿用原工程白色宋体、暖金光标、逐字输入、停留及淡出，可叠加于竖屏讲解画面。发布入口与根工程共享参数默认值、约束和原字体授权。",
+      "category": "text",
+      "tags": [
+        "title",
+        "talking-head"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/typewriter-title/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/typewriter-title/1.0.0/preview.webm"
+    },
+    {
+      "id": "ad-pop-title",
+      "name": "促销冲击字",
+      "description": "适用于竖屏电商与促销广告的透明冲击字标题。保留原工程的红色标签、白黄黑描边标题、黄色行动提示、分层弹入、二次强调与收走动效。1080×1920，30 fps，6 秒；默认文案为新品开抢、限时福利、立即抢购。",
+      "category": "text",
+      "tags": [
+        "advertisement",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/ad-pop-title/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/ad-pop-title/1.0.0/preview.webm"
+    },
+    {
+      "id": "jelly-bounce-ad",
+      "name": "果冻弹跳 · 广告文字",
+      "description": "透明果冻弹跳广告标题，适用于电商好物上新与促销叠加，保留双行标题、顶标和副标语。",
+      "category": "text",
+      "tags": [
+        "advertisement",
+        "ecommerce"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/jelly-bounce-ad/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/jelly-bounce-ad/1.0.0/preview.webm"
+    },
+    {
+      "id": "nameplate-white-card",
+      "name": "白底卡片铭牌",
+      "description": "卡片横向擦入，色条生长，姓名与职务依次浮现",
+      "category": "text",
+      "tags": [
+        "talking-head"
+      ],
+      "version": "1.1.5",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/nameplate-white-card/1.1.5/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/nameplate-white-card/1.1.5/preview.webm"
+    },
+    {
+      "id": "nameplate-underline",
+      "name": "下划线铭牌",
+      "description": "姓名上浮，下划线伸展，职务随后淡入",
+      "category": "text",
+      "tags": [
+        "talking-head"
+      ],
+      "version": "1.1.5",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/nameplate-underline/1.1.5/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/nameplate-underline/1.1.5/preview.webm"
+    },
+    {
+      "id": "nameplate-dark-card",
+      "name": "深色卡片铭牌",
+      "description": "卡片上滑，姓名、强调线、职务依次展开",
+      "category": "text",
+      "tags": [
+        "talking-head"
+      ],
+      "version": "1.1.5",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/nameplate-dark-card/1.1.5/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/nameplate-dark-card/1.1.5/preview.webm"
+    },
+    {
+      "id": "transition-fade-in-out",
+      "name": "淡进淡出",
+      "description": "单段素材从透明淡入，保持可读停留后淡出至透明。淡入、淡出和总时长分别可调，适合片头、片尾和叠加层。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-fade-in-out/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-fade-in-out/1.1.2/preview.webm"
+    },
+    {
+      "id": "transition-cross-dissolve",
+      "name": "交叉叠化",
+      "description": "前后两段画面平滑交叉融合，无黑场；适合访谈、课程、生活记录和安静的场景衔接。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-cross-dissolve/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-cross-dissolve/1.1.2/preview.webm"
+    },
+    {
+      "id": "transition-dip-to-black",
+      "name": "淡黑过渡",
+      "description": "前画面淡至黑场，短暂停顿后后画面淡入。黑场停留比例可调，适合章节分隔和时间跳转。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-dip-to-black/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-dip-to-black/1.1.2/preview.webm"
+    },
+    {
+      "id": "transition-flash-white",
+      "name": "闪白切换",
+      "description": "在单次白色闪光覆盖的峰值切换两段素材，随后恢复后画面；适合节拍、亮相和快节奏短视频。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-flash-white/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-flash-white/1.1.2/preview.webm"
+    },
+    {
+      "id": "transition-soft-wipe",
+      "name": "柔边擦除",
+      "description": "后画面沿指定方向以柔和羽化边缘揭开前画面，支持四个方向与羽化宽度；适合展示、对比和教程。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-soft-wipe/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-soft-wipe/1.1.2/preview.webm"
+    },
+    {
+      "id": "transition-push-slide",
+      "name": "推拉滑动",
+      "description": "前后两段素材沿同一方向连续推移，保持接缝相连；支持左右上下，适合分段、产品展示和旅行切换。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-push-slide/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-push-slide/1.1.2/preview.webm"
+    },
+    {
+      "id": "transition-zoom-blur",
+      "name": "推进缩放",
+      "description": "前画面推进、后画面由放大状态回落，结合短暂模糊与交叉融合；缩放和模糊强度可调，适合运动与节奏切换。",
+      "category": "anime",
+      "tags": [
+        "transition"
+      ],
+      "version": "1.1.2",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-zoom-blur/1.1.2/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/transition-zoom-blur/1.1.2/preview.webm"
+    },
+    {
+      "id": "sport-surge",
+      "name": "运动 Vlog · 冲刺斜切转场",
+      "description": "竖屏运动 Vlog 高燃斜切转场。橙黄三段蓄力、延长暖白遮挡、错峰冲击碎片和收束尾迹；6 秒透明背景，剪点约 3 秒。",
+      "category": "anime",
+      "tags": [
+        "transition",
+        "vlog"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/sport-surge/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/sport-surge/1.0.0/preview.webm"
+    },
+    {
+      "id": "drama-diagonal-transition",
+      "name": "斜幕切镜 · 长剧解说",
+      "description": "长剧解说、剧情压缩与换场切镜的竖屏双向斜幕遮挡转场；首尾透明，中心完全遮挡，暖色边光不影响口播信息",
+      "category": "anime",
+      "tags": [
+        "transition",
+        "talking-head"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/drama-diagonal-transition/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/drama-diagonal-transition/1.0.0/preview.webm"
+    },
+    {
+      "id": "drama-comic",
+      "category": "text",
+      "name": "短剧漫画字幕与铭牌",
+      "description": "动漫、二维短剧的高对比描边字幕和漫画卡片式角色铭牌。字幕与铭牌可独立填写，支持对话时间和角色位置。",
+      "tags": [
+        "captions",
+        "nameplate",
+        "short-drama",
+        "comic"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/drama-comic/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/drama-comic/1.0.0/preview.webm"
+    },
+    {
+      "id": "drama-historical",
+      "category": "text",
+      "name": "短剧金色古风字幕与铭牌",
+      "description": "奇幻、古装或武侠短剧的可编辑对话字幕与金色竖排笔字铭牌，含金粉入场。字幕与角色介绍支持独立填写。",
+      "tags": [
+        "captions",
+        "nameplate",
+        "short-drama",
+        "historical"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/drama-historical/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/drama-historical/1.0.0/preview.webm"
+    },
+    {
+      "id": "drama-live-pop",
+      "category": "text",
+      "name": "短剧银白字幕与铭牌",
+      "description": "都市或当代短剧的可编辑对白字幕与横排刷字铭牌，含银白飘带动效。字幕与角色介绍支持独立填写。",
+      "tags": [
+        "captions",
+        "nameplate",
+        "short-drama",
+        "urban"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/drama-live-pop/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/drama-live-pop/1.0.0/preview.webm"
+    },
+    {
+      "id": "drama-freeze-ending",
+      "category": "anime",
+      "name": "短剧闪白定格片尾",
+      "description": "输入最终画面的静帧，输出一次短闪白后缓慢推进的全屏定格片尾，可调整时长和缩放幅度。",
+      "tags": [
+        "ending",
+        "freeze-frame",
+        "short-drama"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/drama-freeze-ending/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/drama-freeze-ending/1.0.0/preview.webm"
+    },
+    {
+      "id": "short-drama-highlight-darks",
+      "name": "短剧高光角标提示语剧名视频覆版",
+      "description": "带透明度、深色系热门短剧角标、粒子动效剧名和提示语的视频覆版，用于叠加在短剧高光混剪的视频之上，一键完成短剧3要素覆膜。",
+      "category": "anime",
+      "tags": [
+        "highlight",
+        "comic",
+        "short-drama"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/short-drama-highlight/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/short-drama-highlight/1.0.0/preview.webm"
+    },
+    {
+      "id": "short-drama-highlight-silver",
+      "name": "短剧高光角标提示语剧名视频覆版",
+      "description": "带透明度、银色系热门短剧角标、粒子动效剧名和提示语的视频覆版，用于叠加在短剧高光混剪的视频之上，一键完成短剧3要素覆膜。",
+      "category": "anime",
+      "tags": [
+        "highlight",
+        "comic",
+        "short-drama"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/short-drama-highlight-silver/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/short-drama-highlight-silver/1.0.0/preview.webm"
+    },
+    {
+      "id": "vlog-title",
+      "category": "text",
+      "name": "Vlog 双语留白片头",
+      "version": "1.0.0",
+      "description": "简洁双语片头与主题标题，透明底、细线点缀、短入场后稳定阅读再退出。支持中文标题、英文副题、颜色和毫秒时长。0/0按文字自动定尺寸，指定宽高时整组等比缩放。适合Vlog与运动剪辑的留白标题。",
+      "tags": [
+        "vlog",
+        "title"
+      ],
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/vlog-title/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/vlog-title/1.0.0/preview.webm"
+    },
+    {
+      "id": "vlog-four-panel",
+      "category": "anime",
+      "name": "Vlog 四格递进画面",
+      "version": "1.0.0",
+      "description": "四段视频依次进入2×2布局并持续播放，保留画面间透明间距。适合Vlog、运动片段和多角度回顾，按需使用。支持4个视频URL、各自源起点ms、入场间隔ms、整体尺寸和总时长ms，不循环补帧。",
+      "tags": [
+        "vlog",
+        "sports",
+        "highlight"
+      ],
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/vlog-four-panel/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/vlog-four-panel/1.0.0/preview.webm"
+    },
+    {
+      "id": "vlog-photo-stack",
+      "category": "anime",
+      "name": "Vlog 动态照片叠放",
+      "version": "1.0.0",
+      "description": "四张白边动态照片按顺序叠放在暖灰明信片底面，照片内视频持续播放，出现后位置与角度保持稳定。支持4个视频URL、源起点ms、入场间隔ms、小标题、背景色、尺寸和总时长ms。适合Vlog片头与片段回顾。",
+      "tags": [
+        "vlog",
+        "festival"
+      ],
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/vlog-photo-stack/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/vlog-photo-stack/1.0.0/preview.webm"
+    },
+    {
+      "id": "random-danmaku-stream",
+      "name": "随机弹幕流",
+      "description": "多轨随机弹幕从右向左穿行，逐行输入、数量自适应、九类样式稳定随机，支持速度与密集随机度调整。",
+      "category": "anime",
+      "tags": [
+        "highlight",
+        "vlog",
+        "advertisement"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/random-danmaku-stream/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/random-danmaku-stream/1.0.0/preview.webm"
+    },
+    {
+      "id": "red-pen-focus-circle",
+      "name": "红笔重点圈注",
+      "description": "信息强调用红笔圈注：连续丝滑画出约 1.5 圈可调宽高椭圆，支持绘制倍速，随后出现火花与墨点。",
+      "category": "anime",
+      "tags": [
+        "highlight",
+        "vlog",
+        "advertisement"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/red-pen-focus-circle/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/red-pen-focus-circle/1.0.0/preview.webm"
+    },
+    {
+      "id": "vlog-mood-note",
+      "category": "text",
+      "name": "手账贴纸便签",
+      "description": "手绘白边表情贴纸配奶油圆角心里话便签，错峰弹入并轻柔摇摆。内置 8 种情绪贴纸（curious/happy/relax/yummy/rain/heart/sparkle/cheer），支持自定义短句、倾角、主题色与时长，适合 Vlog 氛围点缀与只写不念的内心独白。",
+      "tags": [
+        "vlog"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/vlog-mood-note/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/vlog-mood-note/1.0.0/preview.png"
+    },
+    {
+      "id": "vlog-pet-note",
+      "category": "text",
+      "name": "场景融入小动物同伴",
+      "description": "日系淡彩手绘小动物同伴动画（无白边贴纸感，带柔和环境投影与部位骨骼动画）。支持 4 种角色（cat/shiba/bunny/duck）、8 种场景互动姿态（peek-bottom 扒边探头 / trot 落地小跑 / point 指向画面物体 / umbrella 雨天打伞 / swim 水中漂浮 / fly 天上乘气球 / sit-chill 捧热饮陪伴 / cheer-jump 欢呼蹦跳）、左右朝向与手绘气泡或无框手写体，自然融入实拍画面增进亲切感。",
+      "tags": [
+        "vlog"
+      ],
+      "version": "1.0.0",
+      "bundlePath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/vlog-pet-note/1.0.0/bundle.zip",
+      "previewPath": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/text/vlog-pet-note/1.0.0/preview.png"
+    }
+  ],
+  "tags": [
+    {
+      "id": "advertisement",
+      "name": "广告营销",
+      "group": "usage"
+    },
+    {
+      "id": "title",
+      "name": "标题片头",
+      "group": "usage"
+    },
+    {
+      "id": "highlight",
+      "name": "高光强调",
+      "group": "usage"
+    },
+    {
+      "id": "quote",
+      "name": "金句",
+      "group": "usage"
+    },
+    {
+      "id": "transition",
+      "name": "转场",
+      "group": "usage"
+    },
+    {
+      "id": "ecommerce",
+      "name": "电商带货",
+      "group": "scene"
+    },
+    {
+      "id": "talking-head",
+      "name": "口播",
+      "group": "scene"
+    },
+    {
+      "id": "comic",
+      "name": "综艺漫画",
+      "group": "scene"
+    },
+    {
+      "id": "festival",
+      "name": "节日",
+      "group": "scene"
+    },
+    {
+      "id": "vlog",
+      "name": "生活记录",
+      "group": "scene"
+    },
+    {
+      "id": "captions",
+      "name": "字幕",
+      "group": "usage"
+    },
+    {
+      "id": "nameplate",
+      "name": "角色铭牌",
+      "group": "usage"
+    },
+    {
+      "id": "short-drama",
+      "name": "短剧",
+      "group": "scene"
+    },
+    {
+      "id": "historical",
+      "name": "古风奇幻",
+      "group": "scene"
+    },
+    {
+      "id": "urban",
+      "name": "都市",
+      "group": "scene"
+    },
+    {
+      "id": "ending",
+      "name": "片尾",
+      "group": "usage"
+    },
+    {
+      "id": "freeze-frame",
+      "name": "定格",
+      "group": "usage"
+    }
+  ]
+}

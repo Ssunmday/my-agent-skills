@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><title>Vlog 动态照片叠放</title>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:transparent;overflow:hidden}
+@font-face{font-family:VlogSans;src:url("https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSansSC.ttf") format('truetype');font-weight:100 900;font-display:block}
+body{font-family:VlogSans,Arial,sans-serif}#root{position:relative;overflow:hidden;background:transparent}
+#design{position:absolute;transform-origin:0 0}.panel{position:absolute;overflow:hidden;opacity:0}#panel-1{opacity:1}
+video{display:block;width:100%;height:100%;object-fit:cover}.clip{position:absolute}
+[hidden]{display:none!important}
+#design{background:#EAE8E0}.panel{width:555px;height:378px;border:14px solid #fff;border-bottom-width:44px;box-shadow:0 14px 30px #1d2a3230;transform-origin:center}.panel:nth-of-type(odd){transform:rotate(-6deg)}.panel:nth-of-type(even){transform:rotate(5deg)}#panel-1{left:78px;top:165px}#panel-2{left:275px;top:196px}#panel-3{left:474px;top:144px}#panel-4{left:660px;top:210px}#postcard-label{position:absolute;top:57px;left:78px;font-size:23px;font-weight:450;letter-spacing:2px;color:#4C5758}video{inset:0}</style></head><body>
+<div id="root" data-composition-id="vlog-photo-stack" data-start="0" data-fps="30" data-composition-src="./props.html"></div>
+<div id="hf-original-artwork" hidden><div id="design"><p id="postcard-label"></p><div class="panel" id="panel-1"><video id="media-1" class="clip" crossorigin="anonymous" muted playsinline preload="auto" src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-1.mp4" data-start="0" data-duration="4" data-media-start="0" data-track-index="1" data-audio="false"></video></div><div class="panel" id="panel-2"><video id="media-2" class="clip" crossorigin="anonymous" muted playsinline preload="auto" src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-2.mp4" data-start="0.55" data-duration="3.45" data-media-start="0" data-track-index="2" data-audio="false"></video></div><div class="panel" id="panel-3"><video id="media-3" class="clip" crossorigin="anonymous" muted playsinline preload="auto" src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-3.mp4" data-start="1.1" data-duration="2.9" data-media-start="0" data-track-index="3" data-audio="false"></video></div><div class="panel" id="panel-4"><video id="media-4" class="clip" crossorigin="anonymous" muted playsinline preload="auto" src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-4.mp4" data-start="1.6500000000000001" data-duration="2.3499999999999996" data-media-start="0" data-track-index="4" data-audio="false"></video></div></div></div>
+
+<script src="./assets/read-props-html.js"></script><script>
+(() => {
+  const defaults = {"width": 0, "height": 0, "duration": 4000, "stagger": 550, "media1": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-1.mp4", "sourceStart1": 0, "media2": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-2.mp4", "sourceStart2": 0, "media3": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-3.mp4", "sourceStart3": 0, "media4": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-4.mp4", "sourceStart4": 0, "background": "#EAE8E0", "label": "moments worth keeping"};
+  const p = {...defaults, ...window.MG_PROPS};
+  window.MG_PROPS = p;
+  for (const key of ['width', 'height', 'duration']) {
+    if (!Number.isInteger(p[key]) || p[key] < (key === 'duration' ? 100 : 0) ||
+        (key !== 'duration' && p[key] > 4096)) throw Error('Invalid '+key);
+  }
+  const root = document.getElementById('root');
+  const design = document.getElementById('design');
+  const seconds = p.duration / 1000;
+  const timeline = gsap.timeline({paused:true});
+  window.__MG_READY__ = (async () => {
+    await document.fonts.ready;
+    let designWidth = 1280, designHeight = 720;
+    
+    if (!Number.isInteger(p.stagger)||p.stagger<0) throw Error('Invalid stagger');
+    const interval=Math.min(p.stagger/1000,seconds*.20);
+    const videos=[];
+    for(let index=1;index<=4;index++){
+      const video=document.getElementById('media-'+index);const panel=document.getElementById('panel-'+index);
+      const url=p['media'+index];const source=p['sourceStart'+index];
+      if(typeof url!=='string'||!url||/^(?:javascript|data):/i.test(url)||!Number.isInteger(source)||source<0)throw Error('Invalid media '+index);
+      video.crossOrigin='anonymous';video.src=url;
+      const start=interval*(index-1);
+      video.dataset.start=start;video.dataset.duration=seconds-start;video.dataset.mediaStart=source/1000;
+      video.muted=true;videos.push(video);
+      if(index>1)timeline.set(panel,{opacity:1},start);
+    }
+    if(!window.__hf)await Promise.all(videos.map(async video=>{
+      if(video.tagName!=='VIDEO')return;
+      if(video.readyState<1)await new Promise((resolve,reject)=>{
+        const timer=setTimeout(()=>reject(Error('Media metadata timed out: '+video.id)),20000);
+        video.addEventListener('loadedmetadata',()=>{clearTimeout(timer);resolve();},{once:true});
+        video.addEventListener('error',()=>{clearTimeout(timer);reject(Error('Media load failed: '+video.id));},{once:true});
+      });
+      const required=Number(video.dataset.mediaStart)+Number(video.dataset.duration);
+      if(!Number.isFinite(video.duration)||required>video.duration+.04)throw Error('Source range exceeds media duration: '+video.id);
+    }));
+    design.style.background=p.background;document.getElementById('postcard-label').textContent=p.label;
+
+    let width = p.width, height = p.height;
+    if (!width && !height) { width = designWidth; height = designHeight; }
+    else if (!height) height = Math.ceil(width * designHeight / designWidth / 2) * 2;
+    else if (!width) width = Math.ceil(height * designWidth / designHeight / 2) * 2;
+    if (width > 4096 || height > 4096) throw Error('Inferred canvas exceeds 4096 pixels');
+    const scale = Math.min(width/designWidth, height/designHeight);
+    root.dataset.width = width; root.dataset.height = height; root.dataset.duration = seconds;
+    root.style.width = width+'px'; root.style.height = height+'px';
+    document.documentElement.style.width=width+'px';document.documentElement.style.height=height+'px';
+    document.body.style.width=width+'px';document.body.style.height=height+'px';
+    design.style.width=designWidth+'px';design.style.height=designHeight+'px';
+    design.style.transform=`translate(${(width-designWidth*scale)/2}px,${(height-designHeight*scale)/2}px) scale(${scale})`;
+    timeline.to({clock:0},{clock:1,duration:seconds,ease:'none'},0);
+    window.__timelines = window.__timelines || {};
+    window.__timelines["vlog-photo-stack"] = timeline;
+    window.MG = {getTimeline:()=>timeline,props:p};
+    timeline.seek(0);
+    return true;
+  })();
+})();
+</script></body></html>

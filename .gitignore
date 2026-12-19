@@ -1,0 +1,23 @@
+# Python 虚拟环境与缓存（换电脑后按技能说明重装依赖即可）
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node 依赖
+node_modules/
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 大体积示例媒体（不随仓库同步，避免仓库过重）
+*.mp4
+*.mov
+*.wav
+
+# 可能的密钥 / 登录态
+.env
+*.pem
+*.key
+cookies.json

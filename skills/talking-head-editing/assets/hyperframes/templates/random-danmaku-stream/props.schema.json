@@ -1,0 +1,17 @@
+{
+  "$schema":"http://json-schema.org/draft-07/schema#",
+  "title":"随机弹幕流",
+  "type":"object",
+  "additionalProperties":false,
+  "properties":{
+    "messages":{"type":"string","title":"弹幕文案（每行一条）","description":"每行生成一条弹幕；数量、位置与样式随输入自动变化。","default":"今天也要元气满满！\n前方高能预警\n这也太好看了吧\n狠狠爱住了\n名场面打卡\n好耶！\n氛围感拉满\n再看亿遍\n全员集合\n快乐加倍\n太会拍了\n请保持这个更新速度"},
+    "speed":{"type":"number","title":"播放速度（倍）","description":"弹幕从右向左穿行的速度倍率，默认 2 倍速。","default":2,"exclusiveMinimum":0},
+    "density":{"type":"number","title":"密集随机度","description":"控制弹幕在时间与轨道上的聚集和随机程度：0 为均匀疏朗，1 为集中且更随机。","default":0.65,"minimum":0,"maximum":1},
+    "width":{"type":"number","title":"画布宽度（px）","description":"输出画布宽度，正整数像素。","default":720,"minimum":1,"maximum":7680,"multipleOf":1},
+    "height":{"type":"number","title":"画布高度（px）","description":"输出画布高度，正整数像素。","default":1280,"minimum":1,"maximum":7680,"multipleOf":1},
+    "duration":{"type":"number","title":"总时长（ms）","description":"弹幕完整穿行的总时长，单位毫秒。","default":6000}
+  },
+  "required":["messages","speed","density","width","height","duration"],
+  "x-hyperframes-asset-kind":"opening",
+  "description":"逐行输入弹幕，以稳定随机的位置、颜色、描边、胶囊、霓虹、侧标等多元样式生成透明叠加动画。"
+}

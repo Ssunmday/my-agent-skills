@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Vlog 动态照片叠放",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1280,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 720,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    },
+    "duration": {
+      "type": "integer",
+      "minimum": 100,
+      "default": 4000,
+      "description": "Total duration in milliseconds. All clip bounds and export metadata follow this value. For media templates supply enough source duration for every reveal-to-end window."
+    },
+    "stagger": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 550,
+      "description": "Reveal interval in milliseconds, compressed proportionally when the composition is shorter. The final panel retains reading time."
+    },
+    "media1": {
+      "type": "string",
+      "format": "uri",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-1.mp4",
+      "description": "Public HTTP(S) video with CORS. Supply a distinct selected source range. Playback starts at the specified sourceStart and continues until the composition ends. No looping."
+    },
+    "sourceStart1": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0,
+      "description": "Source trim-in in milliseconds."
+    },
+    "media2": {
+      "type": "string",
+      "format": "uri",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-2.mp4",
+      "description": "Public HTTP(S) video with CORS. Supply a distinct selected source range. Playback starts at the specified sourceStart and continues until the composition ends. No looping."
+    },
+    "sourceStart2": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0,
+      "description": "Source trim-in in milliseconds."
+    },
+    "media3": {
+      "type": "string",
+      "format": "uri",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-3.mp4",
+      "description": "Public HTTP(S) video with CORS. Supply a distinct selected source range. Playback starts at the specified sourceStart and continues until the composition ends. No looping."
+    },
+    "sourceStart3": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0,
+      "description": "Source trim-in in milliseconds."
+    },
+    "media4": {
+      "type": "string",
+      "format": "uri",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/vlog/demo-4.mp4",
+      "description": "Public HTTP(S) video with CORS. Supply a distinct selected source range. Playback starts at the specified sourceStart and continues until the composition ends. No looping."
+    },
+    "sourceStart4": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 0,
+      "description": "Source trim-in in milliseconds."
+    },
+    "background": {
+      "type": "string",
+      "pattern": "^#[0-9a-fA-F]{6}$",
+      "default": "#EAE8E0",
+      "description": "Full-canvas postcard background color."
+    },
+    "label": {
+      "type": "string",
+      "maxLength": 60,
+      "default": "moments worth keeping",
+      "description": "Small optional postcard heading."
+    }
+  }
+}

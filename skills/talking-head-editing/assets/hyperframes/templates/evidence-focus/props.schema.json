@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "证据聚焦 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "imageSrc": {
+      "type": "string",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/bundles/anime/evidence-focus/1.0.0/assets/evidence.jpg",
+      "title": "证据图片地址",
+      "maxLength": 500
+    },
+    "labelText": {
+      "type": "string",
+      "default": "限时权益",
+      "title": "聚焦标签",
+      "maxLength": 40
+    },
+    "regionX": {
+      "type": "number",
+      "default": 0.2,
+      "title": "聚焦区域 X（源图比例 0-1）",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "regionY": {
+      "type": "number",
+      "default": 0.48,
+      "title": "聚焦区域 Y（源图比例 0-1）",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "regionWidth": {
+      "type": "number",
+      "default": 0.6,
+      "title": "聚焦区域宽度（源图比例 0-1）",
+      "minimum": 0.01,
+      "maximum": 1
+    },
+    "regionHeight": {
+      "type": "number",
+      "default": 0.34,
+      "title": "聚焦区域高度（源图比例 0-1）",
+      "minimum": 0.01,
+      "maximum": 1
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#d6a33e",
+      "title": "强调色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "paperColor": {
+      "type": "string",
+      "default": "#f6f4ee",
+      "title": "纸张底色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "inkColor": {
+      "type": "string",
+      "default": "#182e2d",
+      "title": "文字颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "duration": {
+      "default": 3600,
+      "title": "总时长（ms）",
+      "minimum": 2000,
+      "maximum": 20000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1280,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 720,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

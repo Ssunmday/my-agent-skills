@@ -1,0 +1,50 @@
+{
+  "id": "nameplate-dark-card",
+  "version": "1.1.5",
+  "name": "深色卡片铭牌",
+  "category": "text",
+  "kind": "lower-third",
+  "description": "卡片上滑，姓名、强调线、职务依次展开",
+  "useCases": [
+    "线上会议",
+    "访谈",
+    "企业内容"
+  ],
+  "entry": "index.html",
+  "propsSchema": "props.schema.json",
+  "propsFile": "props.js",
+  "preview": "preview.png",
+  "composition": {
+    "id": "nameplate-dark-card",
+    "width": 356,
+    "height": 214,
+    "fps": 30,
+    "duration": 4.8,
+    "alpha": true
+  },
+  "source": {
+    "url": "https://github.com/heygen-com/hyperframes/blob/7862e271d16baa9052c78d3b85535ebc725cd136/registry/blocks/lt-dark-card/lt-dark-card.html",
+    "repository": "heygen-com/hyperframes",
+    "commit": "7862e271d16baa9052c78d3b85535ebc725cd136",
+    "blobSha": "1b9d2e74af3709fff4134060f899188d2dd7c528",
+    "sha256": "b0386837dd6eccb06613a18b06d2ac9b17b3db755b80874d0e6c0d1aaa084bb7",
+    "license": "Apache-2.0",
+    "retrievedAt": "2026-11-05"
+  },
+  "bindings": {
+    "accent": ".lt-underline",
+    "background": ".lt-card",
+    "secondary": "#lt-role"
+  },
+  "runtimeFiles": [
+    "index.html",
+    "props.js",
+    "props.schema.json",
+    "licenses",
+    "SOURCE.md"
+  ],
+  "runtime": {
+    "version": "1.1.0",
+    "url": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/mg-runtime/1.1.0/runtime.js"
+  }
+}

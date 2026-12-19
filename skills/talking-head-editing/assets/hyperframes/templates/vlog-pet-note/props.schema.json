@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Vlog 场景融入小动物同伴动画 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "animal": {
+      "type": "string",
+      "default": "cat",
+      "title": "小动物角色",
+      "enum": [
+        "cat",
+        "shiba",
+        "bunny",
+        "duck"
+      ]
+    },
+    "action": {
+      "type": "string",
+      "default": "peek-bottom",
+      "title": "融入环境的互动姿态（扒边探头 / 落地小跑 / 指向物体 / 雨天打伞 / 水中漂浮 / 天上飘浮 / 捧杯陪伴 / 欢呼蹦跳）",
+      "enum": [
+        "peek-bottom",
+        "trot",
+        "point",
+        "umbrella",
+        "swim",
+        "fly",
+        "sit-chill",
+        "cheer-jump"
+      ]
+    },
+    "side": {
+      "type": "string",
+      "default": "left",
+      "title": "出现侧与朝向",
+      "enum": [
+        "left",
+        "right"
+      ]
+    },
+    "textStyle": {
+      "type": "string",
+      "default": "bubble",
+      "title": "文字形态（手绘对话气泡 / 无框手写小字）",
+      "enum": [
+        "bubble",
+        "handwritten"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "default": "偷偷看一眼今天吃啥",
+      "title": "互动短句（单行，自动适配）",
+      "maxLength": 18,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "duration": {
+      "type": "number",
+      "default": 3.2,
+      "title": "总时长（秒）",
+      "minimum": 1.8,
+      "maximum": 10
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "揭晓转场 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "videoASrc": {
+      "type": "string",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/example-a.mp4",
+      "title": "A 画面地址",
+      "maxLength": 500
+    },
+    "videoBSrc": {
+      "type": "string",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/example-b.mp4",
+      "title": "B 画面地址",
+      "maxLength": 500
+    },
+    "edgeColor": {
+      "type": "string",
+      "default": "#d6a33e",
+      "title": "擦除边缘颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "paperColor": {
+      "type": "string",
+      "default": "#f6f4ee",
+      "title": "底色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "revealStart": {
+      "type": "number",
+      "default": 0.12,
+      "title": "擦除开始时间（秒）",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "revealSeconds": {
+      "type": "number",
+      "default": 0.84,
+      "title": "擦除时长（秒）",
+      "minimum": 0.1,
+      "maximum": 5
+    },
+    "duration": {
+      "default": 1200,
+      "title": "总时长（ms）",
+      "minimum": 1000,
+      "maximum": 20000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1280,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 720,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

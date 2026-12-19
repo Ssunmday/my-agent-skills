@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Vlog 手账贴纸与心里话便签 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "icon": {
+      "type": "string",
+      "default": "curious",
+      "title": "表情贴纸类型",
+      "enum": [
+        "curious",
+        "happy",
+        "relax",
+        "yummy",
+        "rain",
+        "heart",
+        "sparkle",
+        "cheer"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "default": "每条巷子都想逛",
+      "title": "心里话短句（单行，自动适配宽度）",
+      "maxLength": 18,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "accent": {
+      "type": "string",
+      "default": "",
+      "title": "可选主题色（十六进制如 #D9886C，留空按表情自动配色）"
+    },
+    "angle": {
+      "type": "number",
+      "default": 1.5,
+      "title": "手贴微倾角（度）",
+      "minimum": -6,
+      "maximum": 6
+    },
+    "duration": {
+      "type": "number",
+      "default": 2.4,
+      "title": "总时长（秒）",
+      "minimum": 1.2,
+      "maximum": 10
+    }
+  }
+}

@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=960,height=540" />
+<title>Vlog Pet Companion - Scene-Integrated Hand-drawn Animal</title>
+<link rel="icon" href="data:," />
+<link rel="stylesheet" href="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/fonts-1.0.0.css" />
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    width: 960px;
+    height: 540px;
+    background: transparent;
+    overflow: hidden;
+  }
+  #root {
+    position: relative;
+    width: 960px;
+    height: 540px;
+    overflow: hidden;
+  }
+  .clip {
+    position: absolute;
+    inset: 0;
+  }
+  #actor-stage {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  /* 角色容器：无白边贴纸感，带轻柔环境投影 */
+  #pet-rig {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    filter: drop-shadow(0 6px 12px rgba(26, 18, 14, 0.22));
+    transform-origin: center bottom;
+    will-change: transform, opacity;
+  }
+  #pet-rig svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  /* 手绘对话气泡（非规整矩形，带自然手绘线与小尾巴） */
+  #text-rig {
+    position: absolute;
+    transform-origin: left bottom;
+    will-change: transform, opacity;
+  }
+  .bubble-box {
+    position: relative;
+    display: inline-block;
+    padding: 13px 26px 14px;
+    background: rgba(255, 250, 240, 0.90);
+    border: 2.5px solid #4A362F;
+    border-radius: 26px 22px 28px 20px / 22px 26px 20px 26px;
+    box-shadow: 0 5px 14px rgba(26, 18, 14, 0.16);
+    font-family: "Noto Serif SC Variable", "Noto Serif SC", "Kaiti SC", "STKaiti", serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: 0.03em;
+    color: #3E2B24;
+    white-space: nowrap;
+  }
+  .bubble-tail {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    bottom: -10px;
+    left: 26px;
+    background: rgba(255, 250, 240, 0.90);
+    border-right: 2.5px solid #4A362F;
+    border-bottom: 2.5px solid #4A362F;
+    border-bottom-right-radius: 5px;
+    transform: rotate(48deg);
+  }
+  .side-right .bubble-tail {
+    left: auto;
+    right: 26px;
+    transform: rotate(42deg);
+  }
+  /* 无框手写体模式：直接融入实拍画面，仅靠极轻暖暗投影保证清晰度 */
+  .handwritten-box {
+    display: inline-block;
+    padding: 4px 10px;
+    font-family: "Noto Serif SC Variable", "Noto Serif SC", "Kaiti SC", "STKaiti", serif;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.04em;
+    color: #FFFBF2;
+    text-shadow:
+      0 2px 8px rgba(24, 16, 12, 0.72),
+      0 0 2px rgba(48, 32, 24, 0.85);
+    white-space: nowrap;
+  }
+  /* 指向物体的手绘虚线箭头 */
+  #pointer-svg {
+    position: absolute;
+    width: 120px;
+    height: 80px;
+    overflow: visible;
+    pointer-events: none;
+    will-change: transform, opacity;
+  }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="vlog-pet-note" data-start="0" data-duration="3.2" data-width="960" data-height="540" data-fps="30">
+  <div id="pet-clip" class="clip" data-start="0" data-duration="3.2" data-track-index="0">
+    <div id="actor-stage">
+      <div id="pet-rig" aria-hidden="true"></div>
+      <svg id="pointer-svg" viewBox="0 0 120 80" aria-hidden="true"></svg>
+      <div id="text-rig"></div>
+    </div>
+  </div>
+</div>
+
+<script src="./props.js"></script>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/mg-runtime/1.0.0/runtime.js"></script>
+<script>
+// 4 款日系淡彩手绘小动物配色（无厚白边，柔和自然融入实拍光线）
+const PALETTES = {
+  cat:   { body: "#F7DFC2", ear: "#E39B5A", belly: "#FFF8EC", blush: "rgba(238,148,142,0.55)", ink: "#46312A" },
+  shiba: { body: "#E3A766", ear: "#CE8A45", belly: "#FFF6E6", blush: "rgba(238,148,142,0.52)", ink: "#46312A" },
+  bunny: { body: "#FCF6EC", ear: "#F2B6BC", belly: "#FFFDF8", blush: "rgba(242,158,164,0.58)", ink: "#4B3732" },
+  duck:  { body: "#F7D36B", ear: "#EA9443", belly: "#FFF5CE", blush: "rgba(240,148,136,0.55)", ink: "#4A3528" }
+};
+
+// 生成对应小动物头部（带独立可动耳组）
+function buildHead(animal, p, cx, cy) {
+  let ears = "";
+  let face = "";
+  if (animal === "cat") {
+    ears = `
+      <g id="ear-l" style="transform-origin:${cx - 18}px ${cy - 18}px">
+        <path d="M${cx - 26} ${cy - 10} L${cx - 24} ${cy - 36} L${cx - 6} ${cy - 23} Z" fill="${p.ear}" stroke="${p.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M${cx - 22} ${cy - 15} L${cx - 21} ${cy - 29} L${cx - 11} ${cy - 21} Z" fill="#F4B7BC"/>
+      </g>
+      <g id="ear-r" style="transform-origin:${cx + 18}px ${cy - 18}px">
+        <path d="M${cx + 26} ${cy - 10} L${cx + 24} ${cy - 36} L${cx + 6} ${cy - 23} Z" fill="${p.ear}" stroke="${p.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M${cx + 22} ${cy - 15} L${cx + 21} ${cy - 29} L${cx + 11} ${cy - 21} Z" fill="#F4B7BC"/>
+      </g>
+    `;
+    face = `
+      <ellipse cx="${cx}" cy="${cy}" rx="29" ry="24" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+      <path d="M${cx - 5} ${cy - 23} Q${cx} ${cy - 17} ${cx + 5} ${cy - 23}" fill="none" stroke="${p.ear}" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="${cx - 16}" cy="${cy + 4}" rx="5" ry="3" fill="${p.blush}"/>
+      <ellipse cx="${cx + 16}" cy="${cy + 4}" rx="5" ry="3" fill="${p.blush}"/>
+      <circle cx="${cx - 10}" cy="${cy - 2}" r="2.8" fill="${p.ink}"/>
+      <circle cx="${cx + 10}" cy="${cy - 2}" r="2.8" fill="${p.ink}"/>
+      <circle cx="${cx - 11}" cy="${cy - 3}" r="1" fill="#fff"/>
+      <circle cx="${cx + 9}" cy="${cy - 3}" r="1" fill="#fff"/>
+      <path d="M${cx - 5} ${cy + 5} Q${cx - 2.5} ${cy + 8.5} ${cx} ${cy + 5} Q${cx + 2.5} ${cy + 8.5} ${cx + 5} ${cy + 5}" fill="none" stroke="${p.ink}" stroke-width="2.2" stroke-linecap="round"/>
+      <g stroke="${p.ink}" stroke-width="1.8" stroke-linecap="round" opacity="0.85">
+        <line x1="${cx - 33}" y1="${cy + 1}" x2="${cx - 23}" y2="${cy + 2}"/>
+        <line x1="${cx - 32}" y1="${cy + 7}" x2="${cx - 23}" y2="${cy + 6}"/>
+        <line x1="${cx + 33}" y1="${cy + 1}" x2="${cx + 23}" y2="${cy + 2}"/>
+        <line x1="${cx + 32}" y1="${cy + 7}" x2="${cx + 23}" y2="${cy + 6}"/>
+      </g>
+    `;
+  } else if (animal === "shiba") {
+    ears = `
+      <g id="ear-l" style="transform-origin:${cx - 18}px ${cy - 18}px">
+        <path d="M${cx - 26} ${cy - 10} L${cx - 20} ${cy - 36} L${cx - 6} ${cy - 23} Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+      </g>
+      <g id="ear-r" style="transform-origin:${cx + 18}px ${cy - 18}px">
+        <path d="M${cx + 26} ${cy - 10} L${cx + 20} ${cy - 36} L${cx + 6} ${cy - 23} Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+      </g>
+    `;
+    face = `
+      <ellipse cx="${cx}" cy="${cy}" rx="30" ry="25" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+      <path d="M${cx - 27} ${cy + 3} Q${cx - 16} ${cy - 6} ${cx - 6} ${cy + 1} Q${cx} ${cy + 5} ${cx + 6} ${cy + 1} Q${cx + 16} ${cy - 6} ${cx + 27} ${cy + 3} Q${cx + 24} ${cy + 24} ${cx} ${cy + 24} Q${cx - 24} ${cy + 24} ${cx - 27} ${cy + 3} Z" fill="${p.belly}"/>
+      <ellipse cx="${cx - 10}" cy="${cy - 10}" rx="3" ry="1.8" fill="${p.belly}"/>
+      <ellipse cx="${cx + 10}" cy="${cy - 10}" rx="3" ry="1.8" fill="${p.belly}"/>
+      <circle cx="${cx - 10}" cy="${cy - 2}" r="2.8" fill="${p.ink}"/>
+      <circle cx="${cx + 10}" cy="${cy - 2}" r="2.8" fill="${p.ink}"/>
+      <ellipse cx="${cx - 17}" cy="${cy + 6}" rx="4.8" ry="2.8" fill="${p.blush}"/>
+      <ellipse cx="${cx + 17}" cy="${cy + 6}" rx="4.8" ry="2.8" fill="${p.blush}"/>
+      <ellipse cx="${cx}" cy="${cy + 3}" rx="3.4" ry="2.4" fill="${p.ink}"/>
+      <path d="M${cx - 5} ${cy + 7} Q${cx - 2.5} ${cy + 10.5} ${cx} ${cy + 7} Q${cx + 2.5} ${cy + 10.5} ${cx + 5} ${cy + 7}" fill="none" stroke="${p.ink}" stroke-width="2.2" stroke-linecap="round"/>
+    `;
+  } else if (animal === "bunny") {
+    ears = `
+      <g id="ear-l" style="transform-origin:${cx - 10}px ${cy - 20}px">
+        <ellipse cx="${cx - 11}" cy="${cy - 36}" rx="7" ry="18" transform="rotate(-10 ${cx - 11} ${cy - 36})" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="${cx - 11}" cy="${cy - 35}" rx="3.4" ry="11" transform="rotate(-10 ${cx - 11} ${cy - 35})" fill="${p.ear}"/>
+      </g>
+      <g id="ear-r" style="transform-origin:${cx + 10}px ${cy - 20}px">
+        <ellipse cx="${cx + 11}" cy="${cy - 36}" rx="7" ry="18" transform="rotate(10 ${cx + 11} ${cy - 36})" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="${cx + 11}" cy="${cy - 35}" rx="3.4" ry="11" transform="rotate(10 ${cx + 11} ${cy - 35})" fill="${p.ear}"/>
+      </g>
+    `;
+    face = `
+      <ellipse cx="${cx}" cy="${cy}" rx="28" ry="23" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+      <ellipse cx="${cx - 15}" cy="${cy + 4}" rx="5" ry="3" fill="${p.blush}"/>
+      <ellipse cx="${cx + 15}" cy="${cy + 4}" rx="5" ry="3" fill="${p.blush}"/>
+      <circle cx="${cx - 10}" cy="${cy - 2}" r="2.9" fill="${p.ink}"/>
+      <circle cx="${cx + 10}" cy="${cy - 2}" r="2.9" fill="${p.ink}"/>
+      <circle cx="${cx - 11}" cy="${cy - 3}" r="1" fill="#fff"/>
+      <circle cx="${cx + 9}" cy="${cy - 3}" r="1" fill="#fff"/>
+      <path d="M${cx - 3} ${cy + 4} L${cx} ${cy + 6.5} L${cx + 3} ${cy + 4} M${cx} ${cy + 6.5} L${cx} ${cy + 9.5}" fill="none" stroke="${p.ink}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    `;
+  } else {
+    ears = `
+      <g id="ear-l" style="transform-origin:${cx}px ${cy - 24}px">
+        <path d="M${cx} ${cy - 24} Q${cx - 5} ${cy - 34} ${cx + 2} ${cy - 32} Q${cx + 7} ${cy - 30} ${cx + 2} ${cy - 23}" fill="none" stroke="${p.ink}" stroke-width="2.6" stroke-linecap="round"/>
+      </g>
+      <g id="ear-r"></g>
+    `;
+    face = `
+      <circle cx="${cx}" cy="${cy}" r="26" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+      <circle cx="${cx - 10}" cy="${cy - 3}" r="2.8" fill="${p.ink}"/>
+      <circle cx="${cx + 10}" cy="${cy - 3}" r="2.8" fill="${p.ink}"/>
+      <ellipse cx="${cx - 17}" cy="${cy + 3}" rx="4.6" ry="2.8" fill="${p.blush}"/>
+      <ellipse cx="${cx + 17}" cy="${cy + 3}" rx="4.6" ry="2.8" fill="${p.blush}"/>
+      <ellipse cx="${cx}" cy="${cy + 5}" rx="9.5" ry="5.2" fill="${p.ear}" stroke="${p.ink}" stroke-width="2.4"/>
+      <path d="M${cx - 5.5} ${cy + 5} Q${cx} ${cy + 8} ${cx + 5.5} ${cy + 5}" fill="none" stroke="${p.ink}" stroke-width="2" stroke-linecap="round"/>
+    `;
+  }
+  return `<g id="head-group" style="transform-origin:${cx}px ${cy + 16}px">${ears}${face}</g>`;
+}
+
+// 按融入环境的互动姿态构建完整角色 SVG
+function buildCompanionSVG(animal, action, flipX) {
+  const p = PALETTES[animal] || PALETTES.cat;
+  const flipTransform = flipX ? `transform="translate(180,0) scale(-1,1)"` : "";
+  let scene = "";
+
+  if (action === "peek-bottom") {
+    // 扒边探头：两只小爪子扒在画面下沿，探出半身偷看
+    scene = `
+      <g id="body-group">
+        <path d="M52 178 Q52 126 90 126 Q128 126 128 178 Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="90" cy="158" rx="18" ry="14" fill="${p.belly}"/>
+        ${buildHead(animal, p, 90, 108)}
+        <ellipse id="paw-l" cx="62" cy="172" rx="12" ry="8" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <ellipse id="paw-r" cx="118" cy="172" rx="12" ry="8" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+      </g>
+    `;
+  } else if (action === "trot") {
+    // 落地小跑路过：全身 + 地面柔和接触阴影 + 摇摆尾巴 + 交替小脚
+    scene = `
+      <ellipse id="ground-shadow" cx="90" cy="164" rx="34" ry="7" fill="rgba(26,18,14,0.22)"/>
+      <g id="body-group">
+        <path id="tail" d="M54 134 Q32 124 38 106" fill="none" stroke="${p.ear}" stroke-width="7" stroke-linecap="round" style="transform-origin:54px 134px"/>
+        <path id="tail-outline" d="M54 134 Q32 124 38 106" fill="none" stroke="${p.ink}" stroke-width="2.2" stroke-linecap="round" opacity="0.65" style="transform-origin:54px 134px"/>
+        <ellipse id="paw-l" cx="76" cy="148" rx="8" ry="10" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5" style="transform-origin:76px 140px"/>
+        <ellipse id="paw-r" cx="104" cy="148" rx="8" ry="10" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5" style="transform-origin:104px 140px"/>
+        <ellipse cx="90" cy="132" rx="31" ry="24" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="94" cy="136" rx="16" ry="13" fill="${p.belly}"/>
+        ${buildHead(animal, p, 96, 94)}
+      </g>
+    `;
+  } else if (action === "point") {
+    // 站在画面一侧伸爪指向真实物体
+    scene = `
+      <ellipse id="ground-shadow" cx="84" cy="164" rx="30" ry="7" fill="rgba(26,18,14,0.22)"/>
+      <g id="body-group">
+        <path id="tail" d="M52 142 Q34 134 38 118" fill="none" stroke="${p.ear}" stroke-width="6.5" stroke-linecap="round" style="transform-origin:52px 142px"/>
+        <ellipse cx="74" cy="158" rx="9" ry="7" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <ellipse cx="96" cy="158" rx="9" ry="7" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <path d="M58 156 Q56 112 84 112 Q112 112 110 156 Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="86" cy="140" rx="14" ry="12" fill="${p.belly}"/>
+        <path id="paw-r" d="M106 126 Q128 118 140 108" fill="none" stroke="${p.body}" stroke-width="11" stroke-linecap="round" style="transform-origin:106px 126px"/>
+        <path id="paw-r-ink" d="M106 126 Q128 118 140 108" fill="none" stroke="${p.ink}" stroke-width="2.6" stroke-linecap="round" style="transform-origin:106px 126px"/>
+        <circle cx="141" cy="107" r="5" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4"/>
+        ${buildHead(animal, p, 84, 92)}
+      </g>
+    `;
+  } else if (action === "umbrella") {
+    // 雨天打伞 / 悠闲角落陪伴：小动物举着半透明暖色小伞 + 轻飘雨丝
+    scene = `
+      <ellipse id="ground-shadow" cx="90" cy="166" rx="34" ry="7" fill="rgba(26,18,14,0.22)"/>
+      <g id="umbrella-group" style="transform-origin:112px 126px">
+        <line x1="114" y1="54" x2="114" y2="132" stroke="${p.ink}" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M114 132 Q114 140 106 138" fill="none" stroke="${p.ink}" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M56 64 Q85 26 114 34 Q143 26 168 64 Q146 58 130 64 Q114 58 96 64 Q76 58 56 64 Z" fill="rgba(255,244,218,0.86)" stroke="${p.ink}" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M114 34 Q102 48 96 64 M114 34 Q124 48 130 64" fill="none" stroke="${p.ink}" stroke-width="1.8" opacity="0.55"/>
+      </g>
+      <g id="rain-drops" stroke="rgba(218,236,252,0.82)" stroke-width="2.2" stroke-linecap="round">
+        <line x1="42" y1="34" x2="38" y2="48"/>
+        <line x1="164" y1="26" x2="160" y2="40"/>
+        <line x1="172" y1="84" x2="168" y2="96"/>
+      </g>
+      <g id="body-group">
+        <ellipse cx="76" cy="158" rx="9" ry="7" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <ellipse cx="102" cy="158" rx="9" ry="7" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <path d="M62 158 Q60 116 88 116 Q116 116 114 158 Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="88" cy="142" rx="14" ry="11" fill="${p.belly}"/>
+        <circle cx="112" cy="130" r="6.5" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4"/>
+        ${buildHead(animal, p, 88, 96)}
+      </g>
+    `;
+  } else if (action === "swim") {
+    // 水中漂浮：套着暖色小泳圈浮在水面 + 手绘水波涟漪与水花
+    scene = `
+      <g id="water-ripples" fill="none" stroke="rgba(232,246,255,0.82)" stroke-width="2.6" stroke-linecap="round">
+        <path d="M26 148 Q58 140 90 148 Q122 156 154 148"/>
+        <path d="M40 160 Q72 153 104 160 Q126 165 144 159" opacity="0.65"/>
+      </g>
+      <g id="body-group">
+        ${buildHead(animal, p, 90, 96)}
+        <path d="M64 134 Q64 114 90 114 Q116 114 116 134 Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="90" cy="136" rx="38" ry="14" fill="#F29B7E" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="90" cy="135" rx="22" ry="7.5" fill="rgba(162,214,236,0.55)" stroke="${p.ink}" stroke-width="2"/>
+        <path d="M60 130 Q66 136 62 142 M120 130 Q114 136 118 142" fill="none" stroke="#FFF8EC" stroke-width="4" stroke-linecap="round"/>
+        <circle id="paw-l" cx="68" cy="132" r="6" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4"/>
+        <circle id="paw-r" cx="112" cy="132" r="6" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4"/>
+      </g>
+      <g id="splash-dots" fill="rgba(235,248,255,0.88)">
+        <circle cx="38" cy="134" r="3"/>
+        <circle cx="146" cy="130" r="2.6"/>
+        <circle cx="154" cy="138" r="2"/>
+      </g>
+    `;
+  } else if (action === "fly") {
+    // 天上飘浮：抓着两只淡彩手绘气球轻盈飘浮 + 双脚晃悠
+    scene = `
+      <g id="balloon-group" style="transform-origin:90px 102px">
+        <path d="M68 58 Q74 84 78 106" fill="none" stroke="${p.ink}" stroke-width="1.8" opacity="0.75"/>
+        <path d="M112 52 Q104 82 100 106" fill="none" stroke="${p.ink}" stroke-width="1.8" opacity="0.75"/>
+        <ellipse cx="66" cy="40" rx="17" ry="20" fill="rgba(246,178,166,0.9)" stroke="${p.ink}" stroke-width="2.4"/>
+        <ellipse cx="114" cy="34" rx="16" ry="19" fill="rgba(176,214,236,0.9)" stroke="${p.ink}" stroke-width="2.4"/>
+        <path d="M58 32 Q60 26 65 25 M106 26 Q108 21 113 20" fill="none" stroke="rgba(255,255,255,0.75)" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+      <g id="body-group">
+        <ellipse id="paw-l" cx="79" cy="156" rx="7" ry="10" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4" style="transform-origin:79px 148px"/>
+        <ellipse id="paw-r" cx="101" cy="156" rx="7" ry="10" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4" style="transform-origin:101px 148px"/>
+        <ellipse cx="90" cy="134" rx="24" ry="20" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="90" cy="138" rx="13" ry="11" fill="${p.belly}"/>
+        <circle cx="76" cy="112" r="6" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4"/>
+        <circle cx="104" cy="112" r="6" fill="${p.body}" stroke="${p.ink}" stroke-width="2.4"/>
+        ${buildHead(animal, p, 90, 102)}
+      </g>
+    `;
+  } else if (action === "sit-chill") {
+    // 安静陪伴：坐着捧一杯冒热气的小热饮 + 小脚悠闲晃动
+    scene = `
+      <ellipse id="ground-shadow" cx="90" cy="166" rx="34" ry="7" fill="rgba(26,18,14,0.22)"/>
+      <g id="body-group">
+        <path id="tail" d="M54 148 Q36 144 40 128" fill="none" stroke="${p.ear}" stroke-width="6.5" stroke-linecap="round" style="transform-origin:54px 148px"/>
+        <path d="M62 158 Q60 116 90 116 Q120 116 118 158 Z" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="90" cy="142" rx="15" ry="11" fill="${p.belly}"/>
+        <ellipse id="paw-l" cx="72" cy="160" rx="10" ry="7" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5" style="transform-origin:72px 156px"/>
+        <ellipse id="paw-r" cx="108" cy="160" rx="10" ry="7" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5" style="transform-origin:108px 156px"/>
+        <rect x="79" y="130" width="22" height="19" rx="5" fill="#FFF7E6" stroke="${p.ink}" stroke-width="2.4"/>
+        <path d="M101 134 Q109 135 108 141 Q107 146 101 145" fill="none" stroke="${p.ink}" stroke-width="2.2"/>
+        <g id="steam-lines" fill="none" stroke="rgba(255,250,240,0.85)" stroke-width="2.2" stroke-linecap="round">
+          <path d="M85 124 Q82 117 86 111"/>
+          <path d="M94 123 Q97 116 93 110"/>
+        </g>
+        <circle cx="78" cy="140" r="5.5" fill="${p.body}" stroke="${p.ink}" stroke-width="2.3"/>
+        <circle cx="102" cy="140" r="5.5" fill="${p.body}" stroke="${p.ink}" stroke-width="2.3"/>
+        ${buildHead(animal, p, 90, 94)}
+      </g>
+    `;
+  } else {
+    // 开心欢呼蹦跳：高举双爪 + 头顶手绘小星星
+    scene = `
+      <ellipse id="ground-shadow" cx="90" cy="166" rx="28" ry="6.5" fill="rgba(26,18,14,0.22)"/>
+      <g id="spark-group" fill="#FFE082" stroke="${p.ink}" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M46 46 L49 54 L57 57 L49 60 L46 68 L43 60 L35 57 L43 54 Z"/>
+        <path d="M134 42 L136 48 L142 50 L136 52 L134 58 L132 52 L126 50 L132 48 Z"/>
+      </g>
+      <g id="body-group">
+        <ellipse id="paw-l" cx="76" cy="152" rx="8" ry="10" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <ellipse id="paw-r" cx="104" cy="152" rx="8" ry="10" fill="${p.body}" stroke="${p.ink}" stroke-width="2.5"/>
+        <ellipse cx="90" cy="132" rx="26" ry="22" fill="${p.body}" stroke="${p.ink}" stroke-width="2.6"/>
+        <ellipse cx="90" cy="136" rx="14" ry="12" fill="${p.belly}"/>
+        <path d="M66 122 Q50 104 54 90" fill="none" stroke="${p.body}" stroke-width="10" stroke-linecap="round"/>
+        <path d="M66 122 Q50 104 54 90" fill="none" stroke="${p.ink}" stroke-width="2.6" stroke-linecap="round"/>
+        <path d="M114 122 Q130 104 126 90" fill="none" stroke="${p.body}" stroke-width="10" stroke-linecap="round"/>
+        <path d="M114 122 Q130 104 126 90" fill="none" stroke="${p.ink}" stroke-width="2.6" stroke-linecap="round"/>
+        ${buildHead(animal, p, 90, 94)}
+      </g>
+    `;
+  }
+
+  return `<svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg"><g ${flipTransform}>${scene}</g></svg>`;
+}
+
+const VALID_ACTIONS = ["peek-bottom", "trot", "point", "umbrella", "swim", "fly", "sit-chill", "cheer-jump"];
+
+window.__MG_READY__ = window.MG.initialize({
+  fonts: [{ selector: "#text-rig", text: "text" }],
+  apply(props) {
+    const animal = PALETTES[props.animal] ? props.animal : "cat";
+    const action = VALID_ACTIONS.includes(props.action) ? props.action : "peek-bottom";
+    const side = props.side === "right" ? "right" : "left";
+    const textStyle = props.textStyle === "handwritten" ? "handwritten" : "bubble";
+    const duration = Math.max(1.8, Math.min(10, Number(props.duration) || 3.2));
+    const text = props.text || "偷偷看一眼今天吃啥";
+
+    document.getElementById("root").setAttribute("data-duration", String(duration));
+    document.getElementById("pet-clip").setAttribute("data-duration", String(duration));
+
+    const petRig = document.getElementById("pet-rig");
+    const textRig = document.getElementById("text-rig");
+    const ptrSvg = document.getElementById("pointer-svg");
+
+    const flipX = (side === "right");
+    petRig.innerHTML = buildCompanionSVG(animal, action, flipX);
+
+    // 渲染手绘对话气泡或无框手写体
+    textRig.className = side === "right" ? "side-right" : "side-left";
+    if (textStyle === "handwritten") {
+      textRig.innerHTML = `<div class="handwritten-box"></div>`;
+    } else {
+      textRig.innerHTML = `<div class="bubble-box"><span class="bubble-txt"></span><span class="bubble-tail"></span></div>`;
+    }
+    const txtTarget = textRig.querySelector(".bubble-txt, .handwritten-box");
+    txtTarget.textContent = text;
+    const len = Array.from(text).length;
+    const baseSize = textStyle === "handwritten" ? 36 : 32;
+    txtTarget.style.fontSize = `${len <= 10 ? baseSize : Math.max(24, Math.round(baseSize * (10 / len)))}px`;
+
+    // 重置定位，按姿态与左右侧贴合画面边缘/地面/天空
+    ptrSvg.innerHTML = "";
+    petRig.style.top = "auto";
+    petRig.style.bottom = "auto";
+    petRig.style.left = "auto";
+    petRig.style.right = "auto";
+    textRig.style.top = "auto";
+    textRig.style.bottom = "auto";
+    textRig.style.left = "auto";
+    textRig.style.right = "auto";
+
+    if (action === "peek-bottom") {
+      petRig.style.bottom = "0px";
+      petRig.style.left = side === "left" ? "76px" : "644px";
+      textRig.style.bottom = "218px";
+      textRig.style.left = side === "left" ? "238px" : "auto";
+      textRig.style.right = side === "right" ? "238px" : "auto";
+    } else if (action === "trot") {
+      petRig.style.bottom = "24px";
+      petRig.style.left = side === "left" ? "110px" : "610px";
+      textRig.style.bottom = "252px";
+      textRig.style.left = side === "left" ? "220px" : "auto";
+      textRig.style.right = side === "right" ? "220px" : "auto";
+    } else if (action === "point") {
+      petRig.style.bottom = "26px";
+      petRig.style.left = side === "left" ? "76px" : "644px";
+      textRig.style.bottom = "256px";
+      textRig.style.left = side === "left" ? "246px" : "auto";
+      textRig.style.right = side === "right" ? "246px" : "auto";
+      ptrSvg.style.bottom = "108px";
+      ptrSvg.style.left = side === "left" ? "286px" : "554px";
+      ptrSvg.innerHTML = side === "left"
+        ? `<path d="M6 52 Q52 24 104 28" fill="none" stroke="#FFF9EC" stroke-width="4" stroke-dasharray="7 7" stroke-linecap="round"/><path d="M92 18 L108 28 L94 40" fill="none" stroke="#FFF9EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`
+        : `<path d="M114 52 Q68 24 16 28" fill="none" stroke="#FFF9EC" stroke-width="4" stroke-dasharray="7 7" stroke-linecap="round"/><path d="M28 18 L12 28 L26 40" fill="none" stroke="#FFF9EC" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
+    } else if (action === "fly") {
+      // 天上飘浮：位于画面上方天空区域
+      petRig.style.top = "38px";
+      petRig.style.left = side === "left" ? "96px" : "624px";
+      textRig.style.top = "108px";
+      textRig.style.left = side === "left" ? "336px" : "auto";
+      textRig.style.right = side === "right" ? "336px" : "auto";
+    } else if (action === "swim") {
+      // 水中漂浮：位于画面下方水面区域
+      petRig.style.bottom = "28px";
+      petRig.style.left = side === "left" ? "104px" : "616px";
+      textRig.style.bottom = "236px";
+      textRig.style.left = side === "left" ? "244px" : "auto";
+      textRig.style.right = side === "right" ? "244px" : "auto";
+    } else {
+      petRig.style.bottom = "22px";
+      petRig.style.left = side === "left" ? "84px" : "636px";
+      textRig.style.bottom = "246px";
+      textRig.style.left = side === "left" ? "258px" : "auto";
+      textRig.style.right = side === "right" ? "258px" : "auto";
+    }
+  }
+}, function (props) {
+  const action = VALID_ACTIONS.includes(props.action) ? props.action : "peek-bottom";
+  const side = props.side === "right" ? "right" : "left";
+  const duration = Math.max(1.8, Math.min(10, Number(props.duration) || 3.2));
+  const exitAt = Math.max(1.1, duration - 0.36);
+
+  const tl = gsap.timeline({ paused: true });
+
+  if (action === "peek-bottom") {
+    // 扒边探头：从底边探出 → 歪头抖耳 → 缩回底边
+    tl.fromTo("#pet-rig", { y: 150, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: "back.out(1.6)" }, 0.06);
+    tl.fromTo("#text-rig", { opacity: 0, scale: 0.85, y: 14 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(1.7)" }, 0.34);
+    tl.to("#head-group", { rotation: side === "left" ? 5 : -5, transformOrigin: "50% 80%", duration: 0.65, ease: "sine.inOut", yoyo: true, repeat: 1 }, 0.55);
+    tl.to("#ear-l", { rotation: -9, transformOrigin: "50% 90%", duration: 0.16, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.62);
+    tl.to("#text-rig", { opacity: 0, y: -8, duration: 0.24, ease: "power2.in" }, exitAt);
+    tl.to("#pet-rig", { y: 150, opacity: 0, duration: 0.32, ease: "power2.in" }, exitAt + 0.04);
+  } else if (action === "trot") {
+    // 落地小跑：先快速显现，再横向轻快蹦跳前进 + 交替小脚 + 摇尾巴
+    const dir = side === "left" ? 1 : -1;
+    tl.fromTo("#pet-rig", { opacity: 0 }, { opacity: 1, duration: 0.24, ease: "power1.out" }, 0.06);
+    tl.fromTo("#pet-rig", { x: -120 * dir }, { x: 110 * dir, duration: exitAt - 0.06, ease: "power1.inOut" }, 0.06);
+    tl.to("#body-group", { y: -12, duration: 0.22, ease: "sine.out", yoyo: true, repeat: Math.max(2, Math.floor((exitAt - 0.2) / 0.22)) }, 0.08);
+    tl.to("#paw-l", { rotation: 18, transformOrigin: "50% 15%", duration: 0.22, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.08);
+    tl.to("#paw-r", { rotation: -18, transformOrigin: "50% 15%", duration: 0.22, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.08);
+    tl.to("#tail", { rotation: 14, transformOrigin: "90% 90%", duration: 0.28, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.08);
+    tl.fromTo("#text-rig", { opacity: 0, y: 10, x: -30 * dir }, { opacity: 1, y: 0, x: 40 * dir, duration: 0.36, ease: "power2.out" }, 0.28);
+    tl.to(["#pet-rig", "#text-rig"], { opacity: 0, x: `+=${36 * dir}`, duration: 0.30, ease: "power2.in" }, exitAt);
+  } else if (action === "point") {
+    // 指向画面物体：小动物落位 + 虚线箭头伸出 + 气泡弹出
+    tl.fromTo("#pet-rig", { opacity: 0, scale: 0.8, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.34, ease: "back.out(1.7)" }, 0.06);
+    tl.fromTo("#pointer-svg", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.28, ease: "power2.out" }, 0.26);
+    tl.fromTo("#text-rig", { opacity: 0, scale: 0.88, y: 12 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(1.6)" }, 0.34);
+    tl.to("#head-group", { rotation: side === "left" ? 6 : -6, transformOrigin: "50% 80%", duration: 0.55, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.6);
+    tl.to(["#pet-rig", "#pointer-svg", "#text-rig"], { opacity: 0, y: -6, duration: 0.28, ease: "power2.in" }, exitAt);
+  } else if (action === "umbrella") {
+    // 雨天打伞：柔和浮现 + 小伞轻晃 + 雨丝飘落
+    tl.fromTo("#pet-rig", { opacity: 0, y: 16, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.38, ease: "power2.out" }, 0.06);
+    tl.fromTo("#text-rig", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.30, ease: "power2.out" }, 0.30);
+    tl.to("#umbrella-group", { rotation: 4, transformOrigin: "50% 95%", duration: 0.75, yoyo: true, repeat: 2, ease: "sine.inOut" }, 0.35);
+    tl.to("#rain-drops", { y: 18, opacity: 0.25, duration: 0.55, repeat: 3, ease: "none" }, 0.20);
+    tl.to(["#pet-rig", "#text-rig"], { opacity: 0, y: -8, duration: 0.30, ease: "power2.in" }, exitAt);
+  } else if (action === "swim") {
+    // 水中漂浮：随水波悠闲左右飘动 + 轻微上下起伏 + 水波缩放
+    const dir = side === "left" ? 1 : -1;
+    tl.fromTo("#pet-rig", { opacity: 0 }, { opacity: 1, duration: 0.32, ease: "power1.out" }, 0.06);
+    tl.fromTo("#pet-rig", { x: -48 * dir }, { x: 48 * dir, duration: exitAt - 0.06, ease: "sine.inOut" }, 0.06);
+    tl.to("#body-group", { y: -7, rotation: 3 * dir, transformOrigin: "50% 70%", duration: 0.65, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.10);
+    tl.to("#water-ripples", { scaleX: 1.07, opacity: 0.55, duration: 0.7, yoyo: true, repeat: 3, ease: "sine.inOut", transformOrigin: "center center" }, 0.10);
+    tl.fromTo("#text-rig", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.30, ease: "power2.out" }, 0.28);
+    tl.to(["#pet-rig", "#text-rig"], { opacity: 0, y: -6, duration: 0.30, ease: "power2.in" }, exitAt);
+  } else if (action === "fly") {
+    // 天上飘浮：乘气球从高空缓缓斜飘而过 + 双脚轻晃
+    const dir = side === "left" ? 1 : -1;
+    tl.fromTo("#pet-rig", { opacity: 0 }, { opacity: 1, duration: 0.34, ease: "power1.out" }, 0.06);
+    tl.fromTo("#pet-rig", { x: -56 * dir, y: 24 }, { x: 56 * dir, y: -12, duration: exitAt - 0.06, ease: "sine.inOut" }, 0.06);
+    tl.to("#balloon-group", { rotation: 4 * dir, transformOrigin: "50% 95%", duration: 0.7, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.12);
+    tl.to("#paw-l", { rotation: 14, transformOrigin: "50% 15%", duration: 0.36, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.12);
+    tl.to("#paw-r", { rotation: -14, transformOrigin: "50% 15%", duration: 0.36, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.12);
+    tl.fromTo("#text-rig", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.30, ease: "power2.out" }, 0.30);
+    tl.to(["#pet-rig", "#text-rig"], { opacity: 0, y: -16, duration: 0.32, ease: "power2.in" }, exitAt);
+  } else if (action === "sit-chill") {
+    // 安静陪伴：柔和坐下捧热饮 + 袅袅热气 + 小脚悠闲轻晃
+    tl.fromTo("#pet-rig", { opacity: 0, y: 14, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.40, ease: "power2.out" }, 0.06);
+    tl.fromTo("#text-rig", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.30, ease: "power2.out" }, 0.32);
+    tl.to("#steam-lines", { y: -10, opacity: 0.25, duration: 0.85, repeat: 2, ease: "sine.inOut" }, 0.25);
+    tl.to("#paw-l", { rotation: -10, transformOrigin: "80% 50%", duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.30);
+    tl.to("#paw-r", { rotation: 10, transformOrigin: "20% 50%", duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.50);
+    tl.to("#head-group", { rotation: side === "left" ? 4 : -4, transformOrigin: "50% 80%", duration: 0.85, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.45);
+    tl.to(["#pet-rig", "#text-rig"], { opacity: 0, y: -6, duration: 0.30, ease: "power2.in" }, exitAt);
+  } else {
+    // 开心欢呼蹦跳：原地连续轻快跳起 + 小星星闪烁
+    tl.fromTo("#pet-rig", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.8)" }, 0.06);
+    tl.to("#body-group", { y: -18, duration: 0.26, yoyo: true, repeat: 5, ease: "sine.out" }, 0.16);
+    tl.to("#ground-shadow", { scaleX: 0.78, opacity: 0.14, duration: 0.26, yoyo: true, repeat: 5, ease: "sine.out", transformOrigin: "center center" }, 0.16);
+    tl.fromTo("#spark-group", { scale: 0.6, opacity: 0.3 }, { scale: 1.12, opacity: 1, duration: 0.35, yoyo: true, repeat: 4, ease: "sine.inOut", transformOrigin: "center center" }, 0.16);
+    tl.fromTo("#text-rig", { opacity: 0, scale: 0.86, y: 12 }, { opacity: 1, scale: 1, y: 0, duration: 0.28, ease: "back.out(1.7)" }, 0.28);
+    tl.to(["#pet-rig", "#text-rig"], { opacity: 0, y: -10, duration: 0.28, ease: "power2.in" }, exitAt);
+  }
+
+  tl.to({}, { duration }, 0);
+  window.__timelines["vlog-pet-note"] = tl;
+  tl.seek(0);
+  return { timeline: tl };
+});
+</script>
+<script>
+const _params = new URLSearchParams(location.search);
+if (_params.has("preview")) {
+  document.documentElement.style.background = _params.get("bg") || "#24303C";
+  document.body.style.background = _params.get("bg") || "#24303C";
+  window.__MG_READY__.then(function () {
+    const patch = {};
+    for (const k of ["animal", "action", "side", "textStyle", "text"]) {
+      if (_params.has(k)) patch[k] = _params.get(k);
+    }
+    if (Object.keys(patch).length && window.MG && window.MG.updateProps) {
+      window.MG.updateProps(patch);
+    }
+    const tl = window.__timelines["vlog-pet-note"];
+    const t = _params.get("t");
+    if (t !== null && !Number.isNaN(Number(t))) {
+      tl.pause(Number(t));
+    } else {
+      tl.repeat(-1).play(0);
+    }
+  });
+}
+</script>
+</body>
+</html>

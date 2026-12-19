@@ -1,0 +1,3453 @@
+{
+  "effects": [
+    {
+      "id": "vcr://trdtb06761788268503426ep",
+      "name": "六分屏",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQCFbz9lLiCAHJsAEqiBw9fsIAkVgf09ADWs7l",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_637bb80ff7b0494fb4d9114e877a63e7_blob",
+      "alias": [
+        "loki://1188884"
+      ]
+    },
+    {
+      "id": "vcr://trdtb08901788268503607ep",
+      "name": "三分屏",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oU9FEbFlASGZKBaWBAD2IfL5LeVAzECTAZE2f9",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_139b46e9323e4d2e8aa0ca441dbe7f1a_blob",
+      "alias": [
+        "loki://1188886"
+      ]
+    },
+    {
+      "id": "vcr://trdtb13471788268503257ep",
+      "name": "镜像对称",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEJQmAqUILsMfWABgWjGIfBi0xQABHqbfCaeIH",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_3b0157ba2fee45e68e3d323f810b0a95_blob",
+      "alias": [
+        "loki://1199641"
+      ]
+    },
+    {
+      "id": "vcr://trdtb30471788268503356ep",
+      "name": "九分屏",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0CER0BBEeoTGALETW6DfBjLAe2FAAaAA4kVIU",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_2f9c85acdbc54ecab49b5a2365f0beb9_blob",
+      "alias": [
+        "loki://1188883"
+      ]
+    },
+    {
+      "id": "vcr://trdtb51641788268503679ep",
+      "name": "二分屏",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUCPI5ByAkX2FCBHAAQi2SCZEf0q1SiBgAg1WN",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_51cd1d25ce3f42fb869905690a48772f_blob",
+      "alias": [
+        "loki://1188887"
+      ]
+    },
+    {
+      "id": "vcr://trdtb71801788268503535ep",
+      "name": "四分屏",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMCiQzP9EM7JDqlCkWlBfAFlfsbiAAsgAudqIL",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_c5c62163d26d4df089cbda6052e2075f_blob",
+      "alias": [
+        "loki://1188885"
+      ]
+    }
+  ],
+  "filters": [
+    {
+      "id": "vcr://trdtb01861788407632929ep",
+      "name": "老友记",
+      "tag": "复古",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQQBAeVIYVgDhET7AZG5dfERFT2LCAMelV7zAE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_6841946f47b94c618c806d0d56fb6deb_老友记",
+      "alias": [
+        "loki://1183993"
+      ]
+    },
+    {
+      "id": "vcr://trdtb04671788407658880ep",
+      "name": "济州",
+      "tag": "清新",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owNJtjxGIjZyjBwBCAvOEIi3gai8YzpAE7QAP",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_d22ebe1a89874e1cb3ea151de56d1a9b_济州",
+      "alias": [
+        "loki://1183965"
+      ]
+    },
+    {
+      "id": "vcr://trdtb13201788407633036ep",
+      "name": "Vintage",
+      "tag": "复古",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogf97deEMEBFXT0EAIxApA24fK8A5ViODTLYEC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_b1c4f01c79994f21a67d4836a9e4d32c_Vintage",
+      "alias": [
+        "loki://1183995"
+      ]
+    },
+    {
+      "id": "vcr://trdtb15061788407606701ep",
+      "name": "绿妍",
+      "tag": "风景",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oYevg2fCGMIA17LCTBAfE5FELFAVAVY4DvBdEX",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_8634ea6f0da24bf4a445b40fd4db2d2d_绿妍",
+      "alias": [
+        "loki://1180983"
+      ]
+    },
+    {
+      "id": "vcr://trdtb30151788407684691ep",
+      "name": "MUJI",
+      "tag": "质感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osJQGvg0Qe6mMeYIyjeM8CIWensXAA7BAlKqg5",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_11afe0c2d47e490ba2da1bfe3fabb63b_MUJI",
+      "alias": [
+        "loki://1184005"
+      ]
+    },
+    {
+      "id": "vcr://trdtb30801788407684770ep",
+      "name": "白皙",
+      "tag": "质感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okVEIxdT2DEe5AAAs3AEfFw0eBEGHQ3SLdMBjA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_e7fd0e20b6b74954a7426b667a568233_白皙",
+      "alias": [
+        "loki://1184006"
+      ]
+    },
+    {
+      "id": "vcr://trdtb39921788407606542ep",
+      "name": "柠绿",
+      "tag": "风景",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oABIAi9AeI7m9iKJ8CtfCM73zJAGClgpYqEObA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_b29efad05a0c4725b1bf2b2e24e2f0df_柠绿",
+      "alias": [
+        "loki://1183681"
+      ]
+    },
+    {
+      "id": "vcr://trdtb42191788407684628ep",
+      "name": "午后",
+      "tag": "质感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0ixW74PqIIAmACc3IYWlE8QQeMA4fsffB8B56",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_b5998a2113124524bf5a63e48686da83_午后",
+      "alias": [
+        "loki://1184004"
+      ]
+    },
+    {
+      "id": "vcr://trdtb46171788407632789ep",
+      "name": "香港",
+      "tag": "复古",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMIDVMAg8a7dTEW2VseBLrA2ECG7YeAESAfFL7",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_b9135dfb8b3047bbb8f4e4c68188abed_香港",
+      "alias": [
+        "loki://1183991"
+      ]
+    },
+    {
+      "id": "vcr://trdtb46601788407579623ep",
+      "name": "日食",
+      "tag": "美食",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0wPwvybFYBIZIgARACXAiB4VA1p7iEaGjXAi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_61c3593df4884b8cac7b1a685ae49226_日食",
+      "alias": [
+        "loki://1183951"
+      ]
+    },
+    {
+      "id": "vcr://trdtb52981788407580467ep",
+      "name": "可口",
+      "tag": "美食",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUvp8I9aby7H1d2BAvZvEYaugJjCupwiAIAGi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_02e74e17e6844dd189261eb786fd107f_可口",
+      "alias": [
+        "loki://1183954"
+      ]
+    },
+    {
+      "id": "vcr://trdtb53881788407606652ep",
+      "name": "晚霞",
+      "tag": "风景",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIPTxEFMWIDgH9A2eyAAf3EsVxQfLcVBGAwd3E",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_0ee10ea524854e29aad51f5d3a946e15_晚霞",
+      "alias": [
+        "loki://1180982"
+      ]
+    },
+    {
+      "id": "vcr://trdtb57121788407580097ep",
+      "name": "赏味",
+      "tag": "美食",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogaAyypCjqB7i1mEAvY1Zw5uZi7IGPiICgsXA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_65d5d9f0e5af461596c5733859a7a132_赏味",
+      "alias": [
+        "loki://1183952"
+      ]
+    },
+    {
+      "id": "vcr://trdtb61381788407633092ep",
+      "name": "美式",
+      "tag": "复古",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogAeOAGDVE7t0EHFEAAdb2ERTBQYfMAAfLI5CQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_0a23d1728cb5476685db57bb900c7b4d_美式",
+      "alias": [
+        "loki://1183996"
+      ]
+    },
+    {
+      "id": "vcr://trdtb61781788407606775ep",
+      "name": "春日序",
+      "tag": "风景",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ow0IALMETyA7BkVLOFdITQEAYDf4fi2BLAEeCE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_8c5734d7d7df4657b6b2959735f29c43_春日序",
+      "alias": [
+        "loki://1180984"
+      ]
+    },
+    {
+      "id": "vcr://trdtb66061788407658949ep",
+      "name": "清透",
+      "tag": "清新",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owCyjZPRCvgQuIIpAGEAiYSq4A8saxa7wBzwi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_b4bea8a0adba42d3bae02a37072716ba_清透",
+      "alias": [
+        "loki://1183966"
+      ]
+    },
+    {
+      "id": "vcr://trdtb67181788407658606ep",
+      "name": "奶油",
+      "tag": "清新",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAJv3aEgCdbiTiO7CWl4zmfzAfB3ACAIyA7qXY",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_600339f7cda64f8ca54d740896c3f3f9_奶油",
+      "alias": [
+        "loki://1183961"
+      ]
+    },
+    {
+      "id": "vcr://trdtb70501788407684881ep",
+      "name": "自然",
+      "tag": "质感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUMfYeDW0I5Pm3bCQq7BfeMGWR8AsI5AEQpxA0",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_43370a35bcd644c8a0d021b633371110_自然",
+      "alias": [
+        "loki://1184008"
+      ]
+    },
+    {
+      "id": "vcr://trdtb73461788407658683ep",
+      "name": "初见",
+      "tag": "清新",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oABgPCwZ37vjIsAE7AiiiAYasCI5vNpG8yI07",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_11bcada276284c39a38b1fb0688fc411_初见",
+      "alias": [
+        "loki://1183962"
+      ]
+    },
+    {
+      "id": "vcr://trdtb73581788407658744ep",
+      "name": "鲜亮",
+      "tag": "清新",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4EAYVFTWEdA3AL1edI2CFEB97Dx3MA9vfUf7E",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_3d70160c3e104c82a0ae8283d0397e3f_鲜亮",
+      "alias": [
+        "loki://1183963"
+      ]
+    },
+    {
+      "id": "vcr://trdtb74491788407580234ep",
+      "name": "暖食",
+      "tag": "美食",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8EivEIwZi1Xw9gYG7AjBIxgCxBjnZAaYpyPA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_359068f1784a43a79ffa9d4e39ae91ab_暖食",
+      "alias": [
+        "loki://1183953"
+      ]
+    },
+    {
+      "id": "vcr://trdtb82561788407632987ep",
+      "name": "迈阿密",
+      "tag": "复古",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owJ7Yb2rODAsbiIqCmifACgMO7GAf9EvlAB5Jd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_00c4366af2ac4b8999d041749c3a1369_迈阿密",
+      "alias": [
+        "loki://1183994"
+      ]
+    },
+    {
+      "id": "vcr://trdtb82671788407632877ep",
+      "name": "童年",
+      "tag": "复古",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUwhv3pYv2GABIUq5QPya7AhZiICUiAE6gjl6",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_3bf04b899d534d259105a91f046a51e9_童年",
+      "alias": [
+        "loki://1183992"
+      ]
+    },
+    {
+      "id": "vcr://trdtb83701788407580623ep",
+      "name": "深夜食堂",
+      "tag": "美食",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4AAbIdnVBAq3mbt2GE5EeoMLA7IEQeLtT0exg",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_83829d4eb7bb4388b8296adbdef35768_深夜食堂",
+      "alias": [
+        "loki://1183955"
+      ]
+    },
+    {
+      "id": "vcr://trdtb85591788407658807ep",
+      "name": "梦境",
+      "tag": "清新",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osY2nFELGDVCMdTe7AAf2D7TEfk0dTBEw2IAdA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_539888583f784c8f8644b038a1411772_梦境",
+      "alias": [
+        "loki://1183964"
+      ]
+    },
+    {
+      "id": "vcr://trdtb87741788407684818ep",
+      "name": "胡桃木",
+      "tag": "质感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMCALjZ3IEZ5NPnwhIaiyYBg9wiCwApa3A7Gv",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_7d887ed8d52d4d4ebe4ca35722c0e9d3_胡桃木",
+      "alias": [
+        "loki://1184007"
+      ]
+    },
+    {
+      "id": "vcr://trdtb92671788407684544ep",
+      "name": "清晰",
+      "tag": "质感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQeTOfdxSAFLD4AQAd7E2hEG3BMFIwKrVpfvAE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_929b82dae34f4632b7cc0955d8382508_清晰",
+      "alias": [
+        "loki://1184003"
+      ]
+    },
+    {
+      "id": "vcr://trdtb93501788407606590ep",
+      "name": "京都",
+      "tag": "风景",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8CiZ7O3EE6JDQmCJYgBPAxleebiAAOgALRqIH",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_6f10cb435c4e4b9f83fde3d7437ff43a_京都",
+      "alias": [
+        "loki://1180981"
+      ]
+    },
+    {
+      "id": "vcr://trdtb95561788407606468ep",
+      "name": "樱花",
+      "tag": "风景",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEEe23vM8FEADTdAIVED9wfyQAibAeBrBExEWL",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260903_735fc1ce185544fa9c3a0fba8f9393d0_樱花",
+      "alias": [
+        "loki://1183683"
+      ]
+    }
+  ],
+  "fonts": [
+    {
+      "id": "vcr://trdtb17321788232807922ep",
+      "name": "思源黑体 medium",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oILWLVGfLKptTR88B2QfhClj4f1AS1IqATECgI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b646db31254b4b3ab23934cfd2158a2f_blob",
+      "alias": [
+        "loki://57921770"
+      ]
+    },
+    {
+      "id": "vcr://trdtb20071788232807820ep",
+      "name": "思源黑体 bold",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEXZJAAmE7ufSaDAyR1kWaLASI05hlboQNdtuy",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9468f1a3b1c64c56a7e9193f3f1fc1f0_blob",
+      "alias": [
+        "loki://57921782"
+      ]
+    },
+    {
+      "id": "vcr://trdtb26761788232809508ep",
+      "name": "站酷酷黑体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okvAR1S2INA6A5aakLzWJdIQftyWySBDlh7EAv",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b7f8b8bf3ce7448595f3fbdee540c49d_blob",
+      "alias": [
+        "loki://1187219"
+      ]
+    },
+    {
+      "id": "vcr://trdtb27271788232808133ep",
+      "name": "兜底字体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIDplaflwIw2JiAA2qkgyS1fauRAbBVG0Qms2Z",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_460e547760d54a788afbb523fdcf43f0_blob",
+      "alias": [
+        "loki://26485182"
+      ]
+    },
+    {
+      "id": "vcr://trdtb36121788232808069ep",
+      "name": "阿里巴巴普惠体 bold",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQkkwYIQhbNtq7yReFylHSIRIJa7gAHQGAL1JW",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8582f762481245f88319c7bd9df35d2a_blob",
+      "alias": [
+        "loki://57921710"
+      ]
+    },
+    {
+      "id": "vcr://trdtb36251788232807996ep",
+      "name": "思源宋体 bold",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocasuhUZQAjS2I7vWoyikiAAfJTMyQVbA5NHt1",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b51681083f5241259a1c6da48c55bf5f_blob",
+      "alias": [
+        "loki://57921752"
+      ]
+    },
+    {
+      "id": "vcr://trdtb47261788232809440ep",
+      "name": "站酷高端黑",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMal12gIEcqAXyJKIBWGeDaDflv1RARkMyb6Ss",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_a83de745af004da2bf574b58d5e9df0f_blob",
+      "alias": [
+        "loki://1187221"
+      ]
+    },
+    {
+      "id": "vcr://trdtb52341788232809577ep",
+      "name": "站酷快乐体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owEDtWEIywGWd2qkB1ZK6aIR0oApEmzQ4tdZ2",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6f81dfffddce47feade89de7a4f174e4_blob",
+      "alias": [
+        "loki://1187217"
+      ]
+    },
+    {
+      "id": "vcr://trdtb79741788232809722ep",
+      "name": "站酷小薇LOGO体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEBgfJ1QWpKarAQRQahLyI7itkNyCASVZWVBFI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_62b142a6d1ec46f2842cc8a7517d0a7c_blob",
+      "alias": [
+        "loki://1187211"
+      ]
+    },
+    {
+      "id": "vcr://trdtb84121788232809374ep",
+      "name": "站酷仓耳渔阳体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUIsQAAmyi2SNqa1OtcfoIhHSJIkd7FQhNyXAO",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_eba2422cb1a247e89e62e6287be61487_blob",
+      "alias": [
+        "loki://1187223"
+      ]
+    },
+    {
+      "id": "vcr://trdtb92951788232809642ep",
+      "name": "站酷文艺体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQcXQ6ClKJBkwE1MAHgaelXfIRirq32BVASWsb",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_c5fd79387768450d99b44d9581bb4b74_blob",
+      "alias": [
+        "loki://1187213"
+      ]
+    }
+  ],
+  "text_enter_animations": [
+    {
+      "id": "vcr://trdtb01831788268592471ep",
+      "name": "向左擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocXqlADyIACEAE5JfJbgQaAFDttznIFBOemlDo",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_cd386ad5941d4983add5ee300ada9b1e_blob",
+      "alias": [
+        "loki://1181427"
+      ]
+    },
+    {
+      "id": "vcr://trdtb02641788268592618ep",
+      "name": "向上擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIpyJAWElDffcACv0gAtJIAlEbTq04DtLyDAFC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_3a417b4584df4bd2b7343d8ed44638cc_blob",
+      "alias": [
+        "loki://1181429"
+      ]
+    },
+    {
+      "id": "vcr://trdtb05551788268593217ep",
+      "name": "羽化向左擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUoTdE2DAlAEPDgFfAVLBA2mIQt8PLQRaffEAE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_d6d316c9bc124830a4f635a36d40abaf_blob",
+      "alias": [
+        "loki://1181437"
+      ]
+    },
+    {
+      "id": "vcr://trdtb12631788268592692ep",
+      "name": "向左滑入",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEoeamD2EFbBIZClzAEDA0JAAitGflrWq2HCgR",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_66aecc8bd0c24a4ba78181bbf275d5ca_blob",
+      "alias": [
+        "loki://1181430"
+      ]
+    },
+    {
+      "id": "vcr://trdtb13651788268593144ep",
+      "name": "羽化向下擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIDItNfBA50tqFAJ8fkCbvD2ElQAoIFglCEA89",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_4a8d6b3185c8452eba87ddf31d2713ed_blob",
+      "alias": [
+        "loki://1181436"
+      ]
+    },
+    {
+      "id": "vcr://trdtb25121788268593072ep",
+      "name": "放大",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEJNlwEgDRbFJEt0CAlTplfEABDTACAIfAHq0W",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_342ee43641934a2889c37ec00ac7234c_blob",
+      "alias": [
+        "loki://1181435"
+      ]
+    },
+    {
+      "id": "vcr://trdtb26281788268592245ep",
+      "name": "圆形扫开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogVWfNALf2E9ODCgADLVTHEf0EBEFTASVaAI6p",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_7e48a1eb130746bd8073d0fa1fb4a9e8_blob",
+      "alias": [
+        "loki://1181455"
+      ]
+    },
+    {
+      "id": "vcr://trdtb28511788268593287ep",
+      "name": "羽化向上擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oc1SCwg0IA2jBADkE7AWMgNrAyiHdBfjSQ3Bgi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_4c63685a89e0429e9d8e81c1126225e6_blob",
+      "alias": [
+        "loki://1181438"
+      ]
+    },
+    {
+      "id": "vcr://trdtb51951788268592398ep",
+      "name": "向右擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUN4BeeGGEfLLvVT10JNCLaaWED2RIBALAAnIA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_c2fff108350d473f8121ce370c7648cd_blob",
+      "alias": [
+        "loki://1181426"
+      ]
+    },
+    {
+      "id": "vcr://trdtb55541788268592763ep",
+      "name": "向右滑入",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogEImADSILsgfWABQWKGMfIe0AoAGKqtYCweIN",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_7737b1601213471280ee8635af80156b_blob",
+      "alias": [
+        "loki://1181431"
+      ]
+    },
+    {
+      "id": "vcr://trdtb75081788268592910ep",
+      "name": "向上滑入",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUItQAAAloslbpDqCFEffovc2BsJtEAgDxtNCa",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6b36a5056c3949d19f8c15b262792926_blob",
+      "alias": [
+        "loki://1181433"
+      ]
+    },
+    {
+      "id": "vcr://trdtb77941788268593358ep",
+      "name": "羽化向右擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUIWg1dGipc2NirC8ABEAQA0qeASBNB0kIHvy9",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_0401dcc72bef4481a32699cbcdd40cb1_blob",
+      "alias": [
+        "loki://1181439"
+      ]
+    },
+    {
+      "id": "vcr://trdtb83971788268592986ep",
+      "name": "渐显",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4AIgEeAlBQEqb0fWArlCtHFP7TDJCFyDiJA8t",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_45965fdda28d49a4a3e46252e889d888_blob",
+      "alias": [
+        "loki://1181434"
+      ]
+    },
+    {
+      "id": "vcr://trdtb90381788268592543ep",
+      "name": "向下擦开",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUeIgllE3DA0AsqVGFtyJnEAWD8HfLb9lACBCD",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6bb5750b3b5e46d3aaa604872519f4de_blob",
+      "alias": [
+        "loki://1181428"
+      ]
+    },
+    {
+      "id": "vcr://trdtb90411788268592318ep",
+      "name": "溶解显示",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooEWIAgAy0ySNHB19iClfc33Mg8k4iAQBz2HBl",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_1391791c52024c9b92a232df4b8301f9_blob",
+      "alias": [
+        "loki://1181425"
+      ]
+    },
+    {
+      "id": "vcr://trdtb96481788268592839ep",
+      "name": "向下滑入",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQAAf5EIEBAVe9LfE0FEWHC0HHDHgT2tDEaLAj",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_acb8bb8a22da4884965334be195056b7_blob",
+      "alias": [
+        "loki://1181432"
+      ]
+    }
+  ],
+  "text_loop_animations": [
+    {
+      "id": "vcr://trdtb13721788268646000ep",
+      "name": "翻转",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMCACLDAFAywl0WsAlC3bC0JD4TEICAfgqtf8E",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_3acdb094c5cc409fbd63cf9cca59ddea_blob",
+      "alias": [
+        "loki://1181551"
+      ]
+    },
+    {
+      "id": "vcr://trdtb82141788268645935ep",
+      "name": "波浪",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocIgvXQIgLuiCQb7Z0YtpAaiiA9KWjGYBEAAy",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_d6304ea1faf14ab9a0e57535676d964d_blob",
+      "alias": [
+        "loki://1181555"
+      ]
+    }
+  ],
+  "text_out_animations": [
+    {
+      "id": "vcr://trdtb00181788268623606ep",
+      "name": "渐隐",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIWJAIiI1gSbyQBGigAp00aipyCAAIpvoEZC8",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_66f7d9a04363440b9cf5da3b092060b8_blob",
+      "alias": [
+        "loki://1181501"
+      ]
+    },
+    {
+      "id": "vcr://trdtb02791788268623839ep",
+      "name": "缩小消失",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/og4IPAMGqIoeCfyLIAA0QsIGmCsteW5BcWQREf",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b903df63bb4945f2ac26d263dfb21092_blob",
+      "alias": [
+        "loki://1181504"
+      ]
+    },
+    {
+      "id": "vcr://trdtb08031788268624341ep",
+      "name": "羽化向右擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4tWQiP4Ap7gbwyBIIaiZpIjEA8AndCC0Gvyi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_eb39904873f147b59e6bd6c1bba6c18c_blob",
+      "alias": [
+        "loki://1181511"
+      ]
+    },
+    {
+      "id": "vcr://trdtb15471788268623769ep",
+      "name": "溶解消失",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8ItQAAAloRlbRDqsFEAftf0aB1JSEAgDDtKCO",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8db877ce5a7c4f3bb44ce4f17a7050d2_blob",
+      "alias": [
+        "loki://1181503"
+      ]
+    },
+    {
+      "id": "vcr://trdtb16981788268624425ep",
+      "name": "羽化向上擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQAroapaGQESyt8E2fLAGTLrFEeeVABIIJA6TL",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_2dcd65fd6f7b4d10bd7379a68b3114df_blob",
+      "alias": [
+        "loki://1181512"
+      ]
+    },
+    {
+      "id": "vcr://trdtb18501788268624130ep",
+      "name": "向上划出",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogCPboGlKFEAVJtAIqEDhRfkQAfXgCiuADtPVl",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_98535a8d5e35464c9d6e38570536c719_blob",
+      "alias": [
+        "loki://1181508"
+      ]
+    },
+    {
+      "id": "vcr://trdtb22821788268623911ep",
+      "name": "向右滑出",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMIfpAWmICseTQEtAqABGwX3IILJOoWG0PVfpf",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_fc16aec5158541dcad159b9bc9bb07b4_blob",
+      "alias": [
+        "loki://1181505"
+      ]
+    },
+    {
+      "id": "vcr://trdtb24881788268623678ep",
+      "name": "圆形扫除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4bAWFwOCl2ID0CAlf5Ct4J0gDEwACAIqqVeEy",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8645677134014aa6a2ab830a9dd48f50_blob",
+      "alias": [
+        "loki://1181502"
+      ]
+    },
+    {
+      "id": "vcr://trdtb41121788268624205ep",
+      "name": "羽化向下擦出",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAIy3aFIvbvpiGxiRyByQwIUkAgAWC0dZSAlE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_bf5511a5898044e6add92d3c0a5a8053_blob",
+      "alias": [
+        "loki://1181509"
+      ]
+    },
+    {
+      "id": "vcr://trdtb43471788268623311ep",
+      "name": "向右擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogkWRXQIioBNSBHi22BhC10gxAsgykAAEvFufd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_f80ac7f39ba444c5bf49da0c3b9ff432_blob",
+      "alias": [
+        "loki://1181497"
+      ]
+    },
+    {
+      "id": "vcr://trdtb44801788268624272ep",
+      "name": "羽化向左擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooi0CLUiAFpwQMayEgXIUTvr3AIBAbwWZhZAG",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_addeae64e2f247d58316d557bcfc847f_blob",
+      "alias": [
+        "loki://1181510"
+      ]
+    },
+    {
+      "id": "vcr://trdtb45071788268623536ep",
+      "name": "向上擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0gigAbkANyEpB6qiA0tQaW7CQIIhJZPAGbw2",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6c06a532227f4479bce0c8821b83649a_blob",
+      "alias": [
+        "loki://1181500"
+      ]
+    },
+    {
+      "id": "vcr://trdtb51241788268623389ep",
+      "name": "向左擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMyPpyxaGQA0nXTZBwElAgJCuIogiECAIWZbi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_cd68955eb37a4b9697970f260e5c1611_blob",
+      "alias": [
+        "loki://1181498"
+      ]
+    },
+    {
+      "id": "vcr://trdtb51811788268623980ep",
+      "name": "向左滑出",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooqhEB4bQBNK02AGA2iyAy1ACkUQsBaSI9foWi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_39f79c63ecaf4cc68a734b337c1e373d_blob",
+      "alias": [
+        "loki://1181506"
+      ]
+    },
+    {
+      "id": "vcr://trdtb59421788268624054ep",
+      "name": "向下滑出",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0tCDFDMlJAeiQAXPtEIbCCboAngStA7lqfKLE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_5382454753fa4bac958bda75887484b1_blob",
+      "alias": [
+        "loki://1181507"
+      ]
+    },
+    {
+      "id": "vcr://trdtb66961788268623462ep",
+      "name": "向下擦除",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oYEWIAAAy0ISNtB1tiCzfncZbh0kNiAQBp2JBE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8bbe627ac0714cb2b36e30f2e930e1a7_blob",
+      "alias": [
+        "loki://1181499"
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "id": "vcr://trdtb07961789874528644ep",
+      "name": "画笔擦除",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEnsODlrQbC4jnAJvAnEej8AGIElgAFjqtC1Of",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b146ee0d65a7461d8dbb21267cbddf26_画笔擦除.zip"
+    },
+    {
+      "id": "vcr://trdtb10561789874530495ep",
+      "name": "黑屏闪入",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4lC8FAaAFmfCxleyqTDbUDWzAEJIAAPDsz1Eg",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b844de4af5974f518080ab42ecccfa2a_黑屏闪入.zip"
+    },
+    {
+      "id": "vcr://trdtb32651789874525845ep",
+      "name": "闪烁",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0ELEICQDReeZEniAEfw2VAAIF8wAVBTpmgL3t",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_2a86097f01244ef3be9b8e305f7c85ef_闪烁.zip"
+    },
+    {
+      "id": "vcr://trdtb34471789874529971ep",
+      "name": "交叉溶解",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIB7PKgBAAZiLAWbEBvzMEGypIaz8Bi0IgCCI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9ede8fb2b5324e6f9809b3e423ee684c_交叉溶解.zip"
+    },
+    {
+      "id": "vcr://trdtb46731789874532089ep",
+      "name": "闪白",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8itAX4E4IE1lAgqbeAIljiF9fCtvhJCADECgw",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_83d72359089a406383af3742294f5c09_闪白.zip"
+    },
+    {
+      "id": "vcr://trdtb51331788232583308ep",
+      "name": "圆形擦开",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEPKfbfqDlIARQlCJIgMEyFEwjAEAqW8DLAkCm",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_200c133616d94703ad9e62b21cc6180d_blob",
+      "alias": [
+        "vcr://trdtb31091789028727884ep",
+        "loki://1182377"
+      ]
+    },
+    {
+      "id": "vcr://trdtb51921789874532216ep",
+      "name": "冰霜扩散",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oseEMqLeCMjXkIVXrVWCBMIQWse8Agf8mAIqAj",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_0cdeb7ed57cb47d8b8b8929403866bd3_冰霜扩散.zip"
+    },
+    {
+      "id": "vcr://trdtb56921788232582239ep",
+      "name": "风吹",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUQeqFCJEICEgKlikWfPzATblAjOqDCnAAB9Cu",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_f124bcc60f1342708906d5f52f3811d1_blob",
+      "alias": [
+        "vcr://trdtb56111789028728404ep",
+        "loki://1182357"
+      ]
+    },
+    {
+      "id": "vcr://trdtb62111788232583051ep",
+      "name": "对角擦除",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4Bg0CgZ69DZi2AEBAiigAWaHpI8PGpG4yIhQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_a0fb1f268eb441aab8b7b72e3bba7ae4_blob",
+      "alias": [
+        "vcr://trdtb92281789028728824ep",
+        "loki://1182371"
+      ]
+    },
+    {
+      "id": "vcr://trdtb65351788232582724ep",
+      "name": "六角形",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocWl0iByBB1CSCkHQQAbNQ8AEfAkyngi0zIAyA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9c9c0c688fe84e7b831a3202a3f2dd47_blob",
+      "alias": [
+        "vcr://trdtb21601789028729245ep",
+        "loki://1182365"
+      ]
+    },
+    {
+      "id": "vcr://trdtb69461789874526951ep",
+      "name": "黑烟",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oweWPR5IAiLeAIdESELV2zCGAwGtABcyeZLTrm",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_2e7d1b500cc14dd19eaa2a3013e8d3df_黑烟.zip"
+    },
+    {
+      "id": "vcr://trdtb76641789874526359ep",
+      "name": "六边形散景",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0AAeIAuXy1NQ6pjJ4irBiSkygbBxQNB1EvCYB",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_732199b867a94a41a7adf7c9efd55a4b_六边形散景.zip"
+    },
+    {
+      "id": "vcr://trdtb79111789874532825ep",
+      "name": "漫画纸效果",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEuLALIEXAf5BtGxTr8RnfAIGe2zLBAG4EAVZQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8892acfc144d4bc597405a07d3dae4c9_漫画纸效果.zip"
+    },
+    {
+      "id": "vcr://trdtb82301789874531107ep",
+      "name": "星光叠化",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQDz5AAWqCAYcplWC2iigfBNJlblXsAIEBfPDs",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8edcb64a1c874c13abf9d59bebc29a3b_星光叠化.zip"
+    },
+    {
+      "id": "vcr://trdtb90661789874527137ep",
+      "name": "纸团",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMAIAEuALeeEV2zfWAKLCZ6AvRtDTEFsGQwBVa",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9390528ef6904f41a5715232d31dd86d_纸团.zip"
+    },
+    {
+      "id": "vcr://trdtb95471789874528261ep",
+      "name": "切片闪切",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8Il9DqbsinMr6uWDAEdilFCrAACfgfgEzJAn3",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_e5923f0b76cf43c29d6792a131a15f16_切片闪切.zip"
+    },
+    {
+      "id": "vcr://trdtb99181789874532691ep",
+      "name": "泼溅",
+      "tag": "叠化",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oo2BA4fWQOVIfEWApCDZSEE3ELzLEeFAAVGT10",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_20582c480b144427bffc2b2e1e3e1744_泼溅.zip"
+    },
+    {
+      "id": "vcr://trdtb61151789874504926ep",
+      "name": "手持摇移",
+      "tag": "拍摄运镜",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAEAIDDf4brE2NJlwjlq5AF2fAQDGCgAbTjDXC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_87ab481abe254416be07ac21e368507c_手持摇移.zip"
+    },
+    {
+      "id": "vcr://trdtb77461789874496916ep",
+      "name": "吊臂弧线",
+      "tag": "拍摄运镜",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o42AvLfbtL01GGcALeJExvTpAGIYBEAQiVegIU",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_0dd06a8dd86644b6a169a2f84fea9e3c_吊臂弧线.zip"
+    },
+    {
+      "id": "vcr://trdtb79061789874505056ep",
+      "name": "胶片滚动",
+      "tag": "拍摄运镜",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooPAViPIygGWiVhhg0Z4CaIzpyApESAgzBgbp",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_d3b0fe9a26594d4cab28a2969d393227_胶片滚动.zip"
+    },
+    {
+      "id": "vcr://trdtb80591788232582514ep",
+      "name": "旋转放大",
+      "tag": "拍摄运镜",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocfNAL8CkqmREgE3QfVFTJKDC3AhlIlWPqDbAA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_86085f683eca4afd8c36535ee97d29e5_blob",
+      "alias": [
+        "vcr://trdtb67241789028764072ep",
+        "loki://1182360"
+      ]
+    },
+    {
+      "id": "vcr://trdtb86461788232582938ep",
+      "name": "梦幻放大",
+      "tag": "拍摄运镜",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAXQmAWIWMDemeCSQBAQyIAWEsfqfzGNEZ8CLI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_738bc1fd2835401e9d05ebfb09232eb7_blob",
+      "alias": [
+        "vcr://trdtb22821789028765170ep",
+        "loki://1182369"
+      ]
+    },
+    {
+      "id": "vcr://trdtb86811789874498740ep",
+      "name": "快门II",
+      "tag": "拍摄运镜",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8UNzaiZWgv3ECG3ggPIyMgAAApbI4pLiBIjv",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_3d96d90f1c70441b8ae347a5b5716b96_快门II.zip"
+    },
+    {
+      "id": "vcr://trdtb04021788232582582ep",
+      "name": "风车",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0FBiBIUyk9AlCHWEAA9if8oBQSm1IN3CgYyQI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_c21c060fd8dc4c0288e9fa5e75fd6b31_blob",
+      "alias": [
+        "vcr://trdtb22291789028736873ep",
+        "loki://1182362"
+      ]
+    },
+    {
+      "id": "vcr://trdtb33771788232583426ep",
+      "name": "时钟扫开",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8MPBACDqCh6znpFEAAkpbIDJAGsflYgWlQeEm",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_929b8c03b9314ee8b73e9bf0601398f4_blob",
+      "alias": [
+        "vcr://trdtb67041789028737262ep",
+        "loki://1182379"
+      ]
+    },
+    {
+      "id": "vcr://trdtb43541789874331974ep",
+      "name": "左挥扫",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQCEDIzPgb9xAB6ulFfesqDCvAlYvEJV1AobAW",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_f105f7c50edf41de9e6f34ee0efe52e6_左挥扫.zip"
+    },
+    {
+      "id": "vcr://trdtb56111788232583370ep",
+      "name": "圆形交替",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogUAAPqQsgED2CBhgsCekfEyFJblEAlkyw0jAI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_fe32b126185e403493f8ce6b036587e6_blob",
+      "alias": [
+        "vcr://trdtb75011789028737677ep",
+        "loki://1182378"
+      ]
+    },
+    {
+      "id": "vcr://trdtb62061789874333605ep",
+      "name": "向右擦除",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIaAyTpCbgB9i40EAPWJ3g8dZ5zIGPiIFgNhA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_bba5828e213249fbb5feee01df96a632_向右擦除.zip"
+    },
+    {
+      "id": "vcr://trdtb73381789874333901ep",
+      "name": "滑动",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQ85sbfgDlQAqnlEJmgvIuFE42A9AqtkDWAsCe",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_359041fc187b48c2b5eb68c0c9fe6aca_滑动.zip"
+    },
+    {
+      "id": "vcr://trdtb86871788232582774ep",
+      "name": "心型打开",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oo8TZ5UZDBowhGAz6MAWP3EAiypiaIQygIZCL",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_61c89e99ce984be6b282812a7a14157b_blob",
+      "alias": [
+        "vcr://trdtb85531789028738078ep",
+        "loki://1182366"
+      ]
+    },
+    {
+      "id": "vcr://trdtb92941788232583103ep",
+      "name": "立方转换",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owyPAAfDCIj6lFqJ8heIElQksC8buEPAFAAmQg",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_e3528aec28ba407fbec7588eaee9366a_blob",
+      "alias": [
+        "vcr://trdtb06291789028738457ep",
+        "loki://1182373"
+      ]
+    },
+    {
+      "id": "vcr://trdtb93421788232582988ep",
+      "name": "开门展现",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owgAAEkmqAAOQSTobDCZCN0lFAPEDIfl9JWeWc",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8956d20891ca4728aeb9bf56c8a066fb_blob",
+      "alias": [
+        "vcr://trdtb01791789028738826ep",
+        "loki://1182370"
+      ]
+    },
+    {
+      "id": "vcr://trdtb95511788232582469ep",
+      "name": "交替出场",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oE9mefQWEB4WDvAIA9vEseIIQCWFEV3YqOeYAC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8e7fb6ad685a46baacda665875fcc205_blob",
+      "alias": [
+        "vcr://trdtb05061789028739198ep",
+        "loki://1182359"
+      ]
+    },
+    {
+      "id": "vcr://trdtb97041789874332563ep",
+      "name": "下落展开",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osexe2GLEPJBOLLBVN635AGTAQmbELfgAATZIi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_841672542a6f4abbad0ed1d8862a274f_下落展开.zip"
+    },
+    {
+      "id": "vcr://trdtb97831788232583255ep",
+      "name": "圆形打开",
+      "tag": "幻灯片",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owAfkFP6b8ql1D8rIlQANeArCgEJlqADgACWE7",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_f7c1d0c7d6e64ad78ef6a1ee30440eed_blob",
+      "alias": [
+        "vcr://trdtb71881789028739533ep",
+        "loki://1182376"
+      ]
+    },
+    {
+      "id": "vcr://trdtb08581789874466450ep",
+      "name": "梦幻光斑",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oU92EDEk6DbbjGAqA4FeAlqACJQgSCXlIbfhXE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_f2e44bd69b844cb9a22c07063d0908ea_梦幻光斑.zip"
+    },
+    {
+      "id": "vcr://trdtb11091789874464779ep",
+      "name": "偏振虹彩",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owEAIDMf4WLE68JlljlqkAF1LAqDvCgAbfrUXC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_0a8d93b1360246d39ef0c51c92a0108a_偏振虹彩.zip"
+    },
+    {
+      "id": "vcr://trdtb18211789874467358ep",
+      "name": "彩胶叠影",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/os4cAXai8uEcSAV1NhAIyjXilfCCR3kBgBSBQ5",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_f1fae6f8f2ff47b78e02f5c6df8c7e20_彩胶叠影.zip"
+    },
+    {
+      "id": "vcr://trdtb20601788232583204ep",
+      "name": "晚霞转场",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocIwy2pvDGAix9AZayZSpBHWQgiEB8AIyCsZF",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_0413ce132e6e4bf4ae4ceab852dd2041_blob",
+      "alias": [
+        "vcr://trdtb47171789028699417ep",
+        "loki://1182375"
+      ]
+    },
+    {
+      "id": "vcr://trdtb24071788232582627ep",
+      "name": "多色混合",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUyHAABB1BQ9QqyiiAAycNECkgwWfS2QZyI8Cm",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_a0b923db7cc544aca3424506812dbc1a_blob",
+      "alias": [
+        "vcr://trdtb25631789028699957ep",
+        "loki://1182363"
+      ]
+    },
+    {
+      "id": "vcr://trdtb29881789874470104ep",
+      "name": "绸光柔影",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oofyEkaxIyyzCAuX6kBVIJOjQAiWg1N8SxBBAi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_e4f0a247b7994b1c82884bf67167366a_绸光柔影.zip"
+    },
+    {
+      "id": "vcr://trdtb64911789874466256ep",
+      "name": "泛光",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEEnUlCqXlWzeipo8rCBzgAJCSAfbaaAFIAAis",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_e7194bac42f442cba3837bf90918ddda_泛光.zip"
+    },
+    {
+      "id": "vcr://trdtb65881789874465568ep",
+      "name": "霓彩网格",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osKESuS8ADjlnDFXDFFCg0IElbeAA2gfJACqA4",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_3e2a672193c041f5bbee592ab8f48654_霓彩网格.zip"
+    },
+    {
+      "id": "vcr://trdtb66961789874469309ep",
+      "name": "闪动光斑",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oYBaAVZELz7IT1LL4eQAeL2EZnAeszJtAELIvG",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_607b72daa16f413782e67429fddf50e2_闪动光斑.zip"
+    },
+    {
+      "id": "vcr://trdtb71381789874468088ep",
+      "name": "霓虹描边",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogBzAi7ANIjSgiLkxBCPCscY06AgByQhX1EeNA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_e19c0fd5dc0b413dba1fa0ff88a53c2c_霓虹描边.zip"
+    },
+    {
+      "id": "vcr://trdtb99341789874468867ep",
+      "name": "极光光幕",
+      "tag": "光效",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooBXSuQylEc4kjogi1eQONB9iZPANBWACI9XA9",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_468a844d0fd44a5e890f744fa8adf03e_极光光幕.zip"
+    },
+    {
+      "id": "vcr://trdtb18051789874390206ep",
+      "name": "抖动缩放",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQAfAfbIDAEqFARJotEns6IllCDQDWkgmDlJ8b",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_f6dac9c748724ef68f872883186ccc22_抖动缩放.zip"
+    },
+    {
+      "id": "vcr://trdtb32451789874391036ep",
+      "name": "波动",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocEE8LEVULXjoF868OCDRAATGQBf2fPAfIAiEx",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_92627d1c72dd4fcd829ff27c789f49df_波动.zip"
+    },
+    {
+      "id": "vcr://trdtb35781788232582409ep",
+      "name": "水滴",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owx9WbC1kDAQYEIqClFfACggtQyAP1EYlADeJU",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6591e0bc25114ddfb2388e0efb3274c8_blob",
+      "alias": [
+        "vcr://trdtb99341789028751713ep",
+        "loki://1182358"
+      ]
+    },
+    {
+      "id": "vcr://trdtb36221789874395479ep",
+      "name": "漩涡",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocgrEa6IPbspiGXiUyB1PgIqYAgAWCzdZWAhE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_0c57993c4ac8449c83c1e47ad7b75f32_漩涡.zip"
+    },
+    {
+      "id": "vcr://trdtb50121788232582880ep",
+      "name": "飞眼",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4oIZECyvAQwMQwiGaCAzZogvAWDiip7IAB8C",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_edd7f7439e33499e9717a2ea5ffc358d_blob",
+      "alias": [
+        "vcr://trdtb49101789028752462ep",
+        "loki://1182368"
+      ]
+    },
+    {
+      "id": "vcr://trdtb51651789874396115ep",
+      "name": "右扭转",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ok5sUBl2IbDNqjAJ9AziDEfAvEClgAiEqWCkyf",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_1d506456e88d481d8bbd7c08b90f6edc_右扭转.zip"
+    },
+    {
+      "id": "vcr://trdtb66061789874392427ep",
+      "name": "涂鸦放大",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oc1V217hA2AaALO4AELvLzGG7effu3ZIBTECWI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_b8030bd15b4949caa56f7fcdc3f4a1ca_涂鸦放大.zip"
+    },
+    {
+      "id": "vcr://trdtb71521789874387530ep",
+      "name": "鱼眼III",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEWZAAYTLI426GEfkCEA6eDVA2mFEBhZEAqezL",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_97f39248cd174dd4934abf4bca62bef8_鱼眼III.zip"
+    },
+    {
+      "id": "vcr://trdtb81081789874393819ep",
+      "name": "压缩",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osxjTAAy1CAipk7XB8iiQaBakSNycUAIE3fJB8",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_420b957645664102ad9b2e29af6a807b_压缩.zip"
+    },
+    {
+      "id": "vcr://trdtb94091789874388656ep",
+      "name": "迷幻震动",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0EDPAMAECLAI4FAVS325zZfwemLEETLWEBwfp",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_4cf944e430734e3b81d4cd693b6a3950_迷幻震动.zip"
+    },
+    {
+      "id": "vcr://trdtb97221788232583154ep",
+      "name": "透镜变换",
+      "tag": "扭曲",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oc15pPDvaKnGiWCATEwAay9ZgWAII0DBiQkUZ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_1677316e7c8249aabac4ce6aeacd3a66_blob",
+      "alias": [
+        "vcr://trdtb09741789028753521ep",
+        "loki://1182374"
+      ]
+    },
+    {
+      "id": "vcr://trdtb36541789874253920ep",
+      "name": "故障模糊",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocFf9AFVL2TlBfQAEp71CLrEGCXfILHATN8AED",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_20513b2de0eb4da69032058c39b234f1_故障模糊.zip"
+    },
+    {
+      "id": "vcr://trdtb56591789874249820ep",
+      "name": "快门残影",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8tDz5A0IEKzdoAA4GqJvDYClQeiDPAfgbaFEl",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_7bd530c830e1458f95d117a7062621a7_快门残影.zip"
+    },
+    {
+      "id": "vcr://trdtb59741789874250975ep",
+      "name": "像素化",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUCA93DgFA94lzWjAl8NbC3JkeSEIDAfgqsgBE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_731931b29156433896435a862668a068_像素化.zip"
+    },
+    {
+      "id": "vcr://trdtb60381789874253167ep",
+      "name": "信号故障",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oYfrQQDlAJCssEDxAAgFolvMIfnoq4ECzA9xtb",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_a627808e378e4d51aaa2b34906cf572c_信号故障.zip"
+    },
+    {
+      "id": "vcr://trdtb65591789874249168ep",
+      "name": "模糊",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owofQQELATIZJEDBBAAFXLwvIfnmVBEEKAe4t2",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_19c9f5e2c87e462e8b6b8be775ab0b89_模糊.zip"
+    },
+    {
+      "id": "vcr://trdtb65821789874251886ep",
+      "name": "雪花故障",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osG3avSAIipywICz7b5jAWrgBAnZbBP46GEHi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_5d4a79ae837f42ff928339e9a6df03c1_雪花故障.zip"
+    },
+    {
+      "id": "vcr://trdtb77521788232582821ep",
+      "name": "故障转换",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okPW3DaxC0w5ZIgAbZCVY1QyCiAGpB9iIEYA0",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9f60b15a40be44088bcfc6185f5630c3_blob",
+      "alias": [
+        "vcr://trdtb68571789028775096ep",
+        "loki://1182367"
+      ]
+    },
+    {
+      "id": "vcr://trdtb93201789874251473ep",
+      "name": "胶片故障",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEzjymZgiIzpy1IAPrCPiAXJgWybGIKEwaBA3",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_244393960494469baa549f569d62a6cf_胶片故障.zip"
+    },
+    {
+      "id": "vcr://trdtb97641789874250480ep",
+      "name": "径向脉冲",
+      "tag": "故障模糊",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oANXlqAQlCeEJjTQAbIAymzfSHKgbFEDA9CCN4",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_30a8933d0d6e447b9d4c398eb4611fea_径向脉冲.zip"
+    },
+    {
+      "id": "vcr://trdtb30801789874548960ep",
+      "name": "帧拉取",
+      "tag": "分割",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEpvkEmwrIIkAAgCy3APTGsiBpcbayz5ixxZW",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6ffa3a3889a14d2e9a8f8ef20bbaf2b3_帧拉取.zip"
+    },
+    {
+      "id": "vcr://trdtb46681789874550391ep",
+      "name": "圆形分割 II",
+      "tag": "分割",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIsnAhfBBE7wyw1kwjuICSS8XBQNiiaAiAAFIQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260902_407200c21663423ba48bd63a2c70d5a1_圆形分割_II.zip"
+    },
+    {
+      "id": "vcr://trdtb66921788232582677ep",
+      "name": "遮罩转场",
+      "tag": "分割",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osRI5shDADhlWDSsPYFEgPQElb0fAjPfJACqAk",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6ed176ef75a843af8d9286544345cea2_blob",
+      "alias": [
+        "vcr://trdtb08401789028716187ep",
+        "loki://1182364"
+      ]
+    },
+    {
+      "id": "vcr://trdtb74721789874549831ep",
+      "name": "分割对比",
+      "tag": "分割",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0kJafstkg3lDEAQAy4EbmCDnAlFINfSq481AE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_924ac751489541acbbed4a6f5a7e81f6_分割对比.zip"
+    },
+    {
+      "id": "vcr://trdtb76971788232581919ep",
+      "name": "百叶窗",
+      "tag": "分割",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMv9jEyk32AAANZBCIgIQig8w4Wv9aRZUDpGi",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9bc3e832566243e8a9371c9367eef516_blob",
+      "alias": [
+        "vcr://trdtb98841789028717647ep",
+        "loki://1182356"
+      ]
+    },
+    {
+      "id": "vcr://trdtb86521788232581301ep",
+      "name": "叶片翻转",
+      "tag": "分割",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4vIQ5SEE2AQAH1ZPiyskViAWB29fkNiyABHCB",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_c9f4f1fca9514b8bb6442e7719ab5a4a_blob",
+      "alias": [
+        "vcr://trdtb91321789028718722ep",
+        "loki://1182355"
+      ]
+    }
+  ],
+  "word_arts": [
+    {
+      "id": "vcr://trdtb34051788233563774ep",
+      "name": "基础文字",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oASWv2e2leLYAIDEzCaV2RO1AAETDB57RILTf0",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_93bfb2e8f51a414799ec315219c2187b_blob",
+      "default": true,
+      "alias": [
+        "loki://1179443"
+      ]
+    },
+    {
+      "id": "vcr://trdtb14471788233563490ep",
+      "name": "蓝色阴影泛光",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQ1SSLMRIAyeAaXkEOGWdgN8Ayt51hICOQKaP7",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_9839cc858a0f45209ba7d6e74a42643e_blob",
+      "alias": [
+        "loki://1179439"
+      ]
+    },
+    {
+      "id": "vcr://trdtb18381788233563595ep",
+      "name": "银河",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0aAy3pCZjthd64EEHWJHwqKZkRIGEWIqQjru",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_0057b5c664434d5290733e1b85c4ec1f_blob",
+      "alias": [
+        "loki://1179442"
+      ]
+    },
+    {
+      "id": "vcr://trdtb25351788233563653ep",
+      "name": "渐变阴影",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooIGyRIaGCZwpEdW4X2BHEqWqAWRptGEZCQm6",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_fa5041cdc12f40edb749de9a38b0872a_blob",
+      "alias": [
+        "loki://1179444"
+      ]
+    },
+    {
+      "id": "vcr://trdtb44381788233563254ep",
+      "name": "落日",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQ6JZbUTHt0gqGHlygMWEMEAdypWaIRqQIZOH",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_c4364ee6c43b48bd920961bb4f88a6f1_blob",
+      "alias": [
+        "loki://1179435"
+      ]
+    },
+    {
+      "id": "vcr://trdtb47671788233563313ep",
+      "name": "彩虹",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4e2URq5IGfTEgLCdW01RB8Lec2aATIAMZ7VQs",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_89b491779fde4e41a3f471561ddbecff_blob",
+      "alias": [
+        "loki://1179436"
+      ]
+    },
+    {
+      "id": "vcr://trdtb54081788233563141ep",
+      "name": "黄紫立体",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEaAy1pCZNtpd5kEGHWuxwgAZURIGEWINQRnV",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_8cbeb09cb863496cad5b580e273eb13c_blob",
+      "alias": [
+        "loki://1179433"
+      ]
+    },
+    {
+      "id": "vcr://trdtb59371788233563191ep",
+      "name": "黄白突出",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oowTHRpWOXGTtI5t7HEyaRHsZdISiWAENQZss",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_ad58096e611840108d4e0ac44017250f_blob",
+      "alias": [
+        "loki://1179434"
+      ]
+    },
+    {
+      "id": "vcr://trdtb61951788233563375ep",
+      "name": "橙环",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAgWLIKuVIEOTfBPRCLa2qe2QY1Ab62ftARc6n",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_02acbe79f50b44d28a2fc5386b70d3b1_blob",
+      "alias": [
+        "loki://1179437"
+      ]
+    },
+    {
+      "id": "vcr://trdtb80111788233563726ep",
+      "name": "绿色泛光",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogtMQEIjI6RIHoTLYRLVfA19QS7qeeAB2RM0WC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_6639f201c89f48aeb4fb85038f73add9_blob",
+      "alias": [
+        "loki://1179445"
+      ]
+    },
+    {
+      "id": "vcr://trdtb81951788233563441ep",
+      "name": "字节跳动",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okvuQF6QaZIjRIBtGqyzWw2I3Atd0psWYHgZE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_4fb929bf19d84472a343b4bc5d5c54ae_blob",
+      "alias": [
+        "loki://1179438"
+      ]
+    },
+    {
+      "id": "vcr://trdtb83101788233563542ep",
+      "name": "蓝色泛光",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4aWEGF06EIp5tQQX4WgHdGAIZR4ypawZstXw",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260901_cdfd1e08f68f43ac9c40884d0f98c704_blob",
+      "alias": [
+        "loki://1179441"
+      ]
+    },
+    {
+      "id": "vcr://trdtb22331793691852824ep",
+      "name": "白黑描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogosEIWubwxhoGtGdQbugRa5jyvAzIwUaEZx4",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5b23121cafc64cb5afba8975ec299977_%E7%99%BD%E9%BB%91%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb68351793691827735ep",
+      "name": "暖金箔面",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUPgP2aftNLadjQDgykENA6kvM6IQhAoQ1CoF7",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_7971bf27ac7748e3ba031ae03a3d7d91_%E6%9A%96%E9%87%91%E7%AE%94%E9%9D%A2.zip"
+    },
+    {
+      "id": "vcr://trdtb02481793691840424ep",
+      "name": "竞速速度线",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8o1D0ynk7ad1Qc7fjtPbIT2gsSpQQANCsAhcN",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_8fb05c23b10b4a5faab32449b9183a88_%E7%AB%9E%E9%80%9F%E9%80%9F%E5%BA%A6%E7%BA%BF.zip"
+    },
+    {
+      "id": "vcr://trdtb02191793691848768ep",
+      "name": "钴蓝立体投影",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oYwyMGENQuqWav8tGIRrGlMBIkGZoANN8oyhd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_180ff7e362a84eb3b3d5ae7797b940f7_%E9%92%B4%E8%93%9D%E7%AB%8B%E4%BD%93%E6%8A%95%E5%BD%B1.zip"
+    },
+    {
+      "id": "vcr://trdtb06111793691807763ep",
+      "name": "薄荷深蓝",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/osEC0Sy23vDq1fRYALELZujsTVB1SftVAIeQWn",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_959e68d8f7214d47ad1ce342e8f1f6b8_%E8%96%84%E8%8D%B7%E6%B7%B1%E8%93%9D.zip"
+    },
+    {
+      "id": "vcr://trdtb33941793691809031ep",
+      "name": "紫青灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4ijobRaC6gAAklfJ1gpQ4a22fYpoqQW1iAEBF",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_feecc179c3f94fa690d25b83df6d4efd_%E7%B4%AB%E9%9D%92%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb17431793691845646ep",
+      "name": "琥珀灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0iwI8aeUeCWrlYQAA1bQc6XlGqgjB3JNE28RH",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_70d717d01a8c4b808480c04ac458ecbb_%E7%90%A5%E7%8F%80%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb18861793691806918ep",
+      "name": "蜜桃",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQlB1aApAD8RuB6bvqfobADlqCQJgY811Xed2g",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_3fe0d9fafb8e42bb811ed497dbd16052_%E8%9C%9C%E6%A1%83.zip"
+    },
+    {
+      "id": "vcr://trdtb77581793691851214ep",
+      "name": "冰蓝橙故障",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oY7EvXgbe2ayGGeqbtAgIREoRbJTzBAC81Xl6a",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_c00a4c2c8b4e49888978c4c1c40f3b43_%E5%86%B0%E8%93%9D%E6%A9%99%E6%95%85%E9%9A%9C.zip"
+    },
+    {
+      "id": "vcr://trdtb05011793691832233ep",
+      "name": "蜜桃酒红",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okQyPh1NCDfB4ycQagIPMdt35IAA5QoW7jk0g8",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_02b33135d7984d8f88bb8e23c59fe8c9_%E8%9C%9C%E6%A1%83%E9%85%92%E7%BA%A2.zip"
+    },
+    {
+      "id": "vcr://trdtb03711793691852992ep",
+      "name": "白玫描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oodEbmgSy2YxfM1qbWAIQjIQRbJnfBADF17l6a",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_813754e8b06c48768f3b4c7931f6d87c_%E7%99%BD%E7%8E%AB%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb82441793691815424ep",
+      "name": "雾蓝海军",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oESkEAJi1PgceGnQAUt7QQaRkdNy0ZIQIwolhC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_66d9b2dce57c4732bf4a5d982711ddfd_%E9%9B%BE%E8%93%9D%E6%B5%B7%E5%86%9B.zip"
+    },
+    {
+      "id": "vcr://trdtb41311793691819316ep",
+      "name": "酸绿紫故障",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAEdIhIlZWETw1QoGSAhJIz1L6t8HcRaouyEG",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_42aed3bfd6124b5ba55f982ce76cab6f_%E9%85%B8%E7%BB%BF%E7%B4%AB%E6%95%85%E9%9A%9C.zip"
+    },
+    {
+      "id": "vcr://trdtb71431793691836133ep",
+      "name": "绿色描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4HZhdo0WhAI9TuITXwJhQHFyRatG7l70ERzA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_cce2df3c96ee40bfbed4ccbcbbc18075_%E7%BB%BF%E8%89%B2%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb86831793691818327ep",
+      "name": "糖果紫挤压",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owEoHps0NQ0ZUujdhCFhJhIStAIawW8I2yPGE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_dbb43fbea1204f6e9ec43d7798914f8e_%E7%B3%96%E6%9E%9C%E7%B4%AB%E6%8C%A4%E5%8E%8B.zip"
+    },
+    {
+      "id": "vcr://trdtb08451793691837087ep",
+      "name": "立体阴影花字",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oc9eETtAYRhnEk0ogAaNIPday41QRAnkFC7KoN",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_1757e6fae56b482facaf7a7c01d645d4_%E7%AB%8B%E4%BD%93%E9%98%B4%E5%BD%B1%E8%8A%B1%E5%AD%97.zip"
+    },
+    {
+      "id": "vcr://trdtb57401793691807202ep",
+      "name": "莓红",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooGC0ss2fva10vgwAUNLYfRrTEBaSf2VAQ8g2H",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_519b25028eba463fa4a3afb47b4587fa_%E8%8E%93%E7%BA%A2.zip"
+    },
+    {
+      "id": "vcr://trdtb25301793691848418ep",
+      "name": "果冻高光",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okNEgkw1h7AAFyrIOtoIAtRdja7FWCEYfKdzZQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_8437d5b31ea4437b83f3c510c7a0c8aa_%E6%9E%9C%E5%86%BB%E9%AB%98%E5%85%89.zip"
+    },
+    {
+      "id": "vcr://trdtb05761793691822943ep",
+      "name": "赛博蓝粉故障",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okGo3gn0FQUZNuVdhJDo5aIStAIawWAIIyaGE",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_1282203920da4013934977b639dda90b_%E8%B5%9B%E5%8D%9A%E8%93%9D%E7%B2%89%E6%95%85%E9%9A%9C.zip"
+    },
+    {
+      "id": "vcr://trdtb81831793691840897ep",
+      "name": "极简编辑描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocoZIIyuwTmgPHVdjR7a8QGoA8nTthWsUEELK",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_2ab7c179e2c1498ba5230fe05a4cfcce_%E6%9E%81%E7%AE%80%E7%BC%96%E8%BE%91%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb91971793691847907ep",
+      "name": "海风层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8H7Rj3hIrCkhCdALQKaIA8yOENtAaCQMZf1QC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_ad58defae96c417a8f17a2056b393bb7_%E6%B5%B7%E9%A3%8E%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb64021793691812232ep",
+      "name": "银灰挤压",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEyuZoatdvcSrdGBD6ZAhgwEdLIknuWkQIIHd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_8b4df41a234c4f5e924b0a5c37b5ac7c_%E9%93%B6%E7%81%B0%E6%8C%A4%E5%8E%8B.zip"
+    },
+    {
+      "id": "vcr://trdtb98011793691811799ep",
+      "name": "银灰炭黑",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooSC1AIbRAaBQTNCEQzkARfoRhtIydX7mD4GI9",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_1586be186f8f41ce99dcc4485ee4754d_%E9%93%B6%E7%81%B0%E7%82%AD%E9%BB%91.zip"
+    },
+    {
+      "id": "vcr://trdtb36651793691844253ep",
+      "name": "黄黑描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4XdhIlQaRVNCAjqQ7IZNdAUEtyUM1Ak2VgyeQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_74ce740e4e864eb7b7d9ed755d6ae8d2_%E9%BB%84%E9%BB%91%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb42221793691846484ep",
+      "name": "黑白描边花字",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ok2lefQQg31Gv71VBgR4aybDAbIEcJxlAE6qjJ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5dda5b0c6c0c46f0960e8c07d282b648_%E9%BB%91%E7%99%BD%E6%8F%8F%E8%BE%B9%E8%8A%B1%E5%AD%97.zip"
+    },
+    {
+      "id": "vcr://trdtb09181793691806655ep",
+      "name": "葡萄",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oA7yh8QSPH6ACoaUAQIcttNhA7IsZKkMgLd1fk",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_7006cee2a3ab4ba48701ed587a7d83ce_%E8%91%A1%E8%90%84.zip"
+    },
+    {
+      "id": "vcr://trdtb64941793691814055ep",
+      "name": "洋红青绿故障",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oA5oeZQdkNEtrQrtAty1rHAISdAhWkK7qCGImk",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_e1cffb8cc4d548339c647d673d1f8ca0_%E6%B4%8B%E7%BA%A2%E9%9D%92%E7%BB%BF%E6%95%85%E9%9A%9C.zip"
+    },
+    {
+      "id": "vcr://trdtb11281793691851574ep",
+      "name": "薄荷松柏",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8IMdQaRtjGyGaosuuQmZAWIyP6U4PQEEhLog",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_83e622ce8f5e461abdba2360e88ec9f6_%E8%96%84%E8%8D%B7%E6%9D%BE%E6%9F%8F.zip"
+    },
+    {
+      "id": "vcr://trdtb56611793691828573ep",
+      "name": "牛仔珊瑚层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMaMyc3hZnAAIuGEVJkwoSYAVWIGPdAtXrQIw",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5bfe39a70f4b40ecab2ca67eccd61591_%E7%89%9B%E4%BB%94%E7%8F%8A%E7%91%9A%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb21971793691812630ep",
+      "name": "银灰红层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMaoEGF8GEIu5tQA7yW0IdzAIZSJybPwhQnor",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_4b649abb48804decb5c0c23f5a774a7b_%E9%93%B6%E7%81%B0%E7%BA%A2%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb03421793691823630ep",
+      "name": "全息铬光",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ochGyQyYEdwoCr6CCDIWDGLIZAaSI28t0pRuo",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_c5e7c26e81cf4ad38422c303eddd7fd9_%E5%85%A8%E6%81%AF%E9%93%AC%E5%85%89.zip"
+    },
+    {
+      "id": "vcr://trdtb91711793691811450ep",
+      "name": "樱粉灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oY1ahKoRdAfECNtyUA4ItDpAGdkUQEIz8QSa74",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_051ae9dfc0f147f2a1e7330406d547f6_%E6%A8%B1%E7%B2%89%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb98151793691841286ep",
+      "name": "极光层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4yI2fNKgajdmhsQkktHQPQ7yNIuAuaIkMA1lC",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5c3283799aec4065aab3a3ec36b8045a_%E6%9E%81%E5%85%89%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb02491793691822201ep",
+      "name": "赛博青靛",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQLbh795yuGWUsSEIZ9TvonQtaIWE3IwCAcdQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_6dbdade3320c40569f9dc7a6f15f25a7_%E8%B5%9B%E5%8D%9A%E9%9D%92%E9%9D%9B.zip"
+    },
+    {
+      "id": "vcr://trdtb46311793691830889ep",
+      "name": "柠檬焦糖",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/og30GImQ1fOeICjVA2R02eAj0aZCJVBTExqLgQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_c8aafdbf7ab1456fa4a0f33730623997_%E6%9F%A0%E6%AA%AC%E7%84%A6%E7%B3%96.zip"
+    },
+    {
+      "id": "vcr://trdtb06861793691852448ep",
+      "name": "薄荷绿挤压",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oY26dIlJIAbRtQDoAqfgDU7wDBaboR61E5FdRf",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_841b984c70264715b50697c892ac37bd_%E8%96%84%E8%8D%B7%E7%BB%BF%E6%8C%A4%E5%8E%8B.zip"
+    },
+    {
+      "id": "vcr://trdtb74851793691833906ep",
+      "name": "漫画网点",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owRkN76aQNSAKP9tof1ygANaI4oR9dQhCpRD5h",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_6f7b044cfbe64d0598ee6ee85ee20123_%E6%BC%AB%E7%94%BB%E7%BD%91%E7%82%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb39051793691822596ep",
+      "name": "赛博霓虹",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIGKXcSGwWIE7KdoPat9IQ0IYZuuAhOaydQEO",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_2571b63498294a658992b0e7465c0d8b_%E8%B5%9B%E5%8D%9A%E9%9C%93%E8%99%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb24551793691810620ep",
+      "name": "樱桃红灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ocBClf1k63ERiYfkQGIdDWB2A0NaQJq2AggbQb",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_26a6c7d713284e568cc8c50ba9fe8dd5_%E6%A8%B1%E6%A1%83%E7%BA%A2%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb24041793691814389ep",
+      "name": "燕麦可可",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooaoEGEhGEIuRtQp1FWDIdHAIZS6yb6whroMT",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5d9f89ff9a744d93b3c6f1f5fcc546f6_%E7%87%95%E9%BA%A6%E5%8F%AF%E5%8F%AF.zip"
+    },
+    {
+      "id": "vcr://trdtb62051793691825269ep",
+      "name": "青柠灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMEAtEy3CuAGgAhtbIwISWQdOlowNa9ZcIuGd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_3f571a904e924242897f6637aff6382b_%E9%9D%92%E6%9F%A0%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb06061793691818974ep",
+      "name": "糖果层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oozyutGA8vdGkIsQZjwTVpazaoE07IIFhSWQW",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_9689b799ddab43d7b6621fd998c270d7_%E7%B3%96%E6%9E%9C%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb85411793691838272ep",
+      "name": "蓝色描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/okcIhE3y0GRgFGmlGa4JxZSQSAoHdWuiIrt8g",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_ecac487306824cd4b23dee61ce162b40_%E8%93%9D%E8%89%B2%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb77581793691809975ep",
+      "name": "云朵绒感",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooAYNSFdAtzJmkCAI17aIKIUQeoBQRLXghoUJy",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_6f0d490716824a029cc992084d7ef7e1_%E4%BA%91%E6%9C%B5%E7%BB%92%E6%84%9F.zip"
+    },
+    {
+      "id": "vcr://trdtb18831793691816983ep",
+      "name": "纹理花字",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oYEikuZtboF33yrItasIh8wAogEWAICWGuSdQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5a1dbf69f8c447daa859309605da346b_%E7%BA%B9%E7%90%86%E8%8A%B1%E5%AD%97.zip"
+    },
+    {
+      "id": "vcr://trdtb46091793691809593ep",
+      "name": "正红酒红",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAXgRKavtFMVdSonDyjxNAfkjQKEIhAoQ1CJM7",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_007d5d9d735f4c42b65564b915a38346_%E6%AD%A3%E7%BA%A2%E9%85%92%E7%BA%A2.zip"
+    },
+    {
+      "id": "vcr://trdtb84721793691820735ep",
+      "name": "手写蜡笔",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAgJL2E0qAVjSFHfb1BhfJW6aAhIDQRlEJLYoa",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_6d4691533eed4aaea800a84a95af5738_%E6%89%8B%E5%86%99%E8%9C%A1%E7%AC%94.zip"
+    },
+    {
+      "id": "vcr://trdtb82521793691815802ep",
+      "name": "午夜蓝灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQTochnWRtGQiAaEGGJRSICIUSdyZuTZwauYI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_bdd7b2903e554506bc01a69231368441_%E5%8D%88%E5%A4%9C%E8%93%9D%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb99891793691849132ep",
+      "name": "钴蓝挤压",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQEaouRFdEKWhVtIGqxMwZyzGIK0A9hbPvKGQ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_d4874ef0617b4c8188fffb5842c759e9_%E9%92%B4%E8%93%9D%E6%8C%A4%E5%8E%8B.zip"
+    },
+    {
+      "id": "vcr://trdtb09841793691849607ep",
+      "name": "复古层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEvITW0maz8I9JdEh0NQA1Zw2yGkuoovRGGdt",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_131bf6f8ae5d46e3ad6c4648cd5b70ad_%E5%A4%8D%E5%8F%A4%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb20421793691853889ep",
+      "name": "海盐",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oISM0aBlD1qv6SJ2fgXDb9YgQRbFKYA2WageXA",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_972919459846407d9618a2bceaada807_%E6%B5%B7%E7%9B%90.zip"
+    },
+    {
+      "id": "vcr://trdtb64441793691845235ep",
+      "name": "黄白描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0IoQAgfyRFdN4a1ktbaovmWOOIkG7KQhZCwAs",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_7ef5899f1c364093abcf052ee8b4da26_%E9%BB%84%E7%99%BD%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb07181793691826184ep",
+      "name": "青蓝灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogI1ufynkTadKoY7jStQDEsAgXGRIQAaCGAh4N",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_77a542af9ac9498f8e7b1f3bd453b29b_%E9%9D%92%E8%93%9D%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb22751793691817500ep",
+      "name": "天空牛仔",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ows0HEagHIInzAQLvoEITGLWtumhaySGdVQZo",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_7b59e13435034a9e8677c002149dc169_%E5%A4%A9%E7%A9%BA%E7%89%9B%E4%BB%94.zip"
+    },
+    {
+      "id": "vcr://trdtb37541793691830426ep",
+      "name": "柠檬焦糖挤压",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oMSgA2hALfVQV2jRQ280fIfuS6u1TCawGGEBL1",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5c9747a3b586493db7a261d86d3e9d55_%E6%9F%A0%E6%AA%AC%E7%84%A6%E7%B3%96%E6%8C%A4%E5%8E%8B.zip"
+    },
+    {
+      "id": "vcr://trdtb92771793691819651ep",
+      "name": "撕纸拼贴",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oAXyutGAiGdEtIloZ5wtTnGJaoEURIIEhSWQq",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_b4cdf31d7922489fae8abdf7f3391711_%E6%92%95%E7%BA%B8%E6%8B%BC%E8%B4%B4.zip"
+    },
+    {
+      "id": "vcr://trdtb65611793691806185ep",
+      "name": "青紫",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIeltfcfXQYYMoEieISr4uXbgfVAyCZl9DH5w8",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_0fc001dcc3e54593951a230480ed89e2_%E9%9D%92%E7%B4%AB.zip"
+    },
+    {
+      "id": "vcr://trdtb10381793691831235ep",
+      "name": "奶油墨线",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogiIe4AYU22OmQpV20A9gjQQRfTfgCBGc15L0a",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_f2490277071f41afbd284ce9c413650d_%E5%A5%B6%E6%B2%B9%E5%A2%A8%E7%BA%BF.zip"
+    },
+    {
+      "id": "vcr://trdtb07181793691807488ep",
+      "name": "黑金",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8TSCwQAEo21AtvfflLlh0j68sq3BCTgfAZVzS",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_76892898c22e4243969e4aa0640912b0_%E9%BB%91%E9%87%91.zip"
+    },
+    {
+      "id": "vcr://trdtb48571793691829577ep",
+      "name": "柠檬葡萄层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oojeYpRMbgfQDrQBjQHfAYBZtPjGXVYfEA6fIW",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_4c65390a7c084a47ab84bbb3bf92f3e2_%E6%9F%A0%E6%AA%AC%E8%91%A1%E8%90%84%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb41091793691850735ep",
+      "name": "冰银灯牌",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oo6b4B2EdR1XlTgzb4H7ajQARKCAfqgJjLQsif",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_a22eec486f3e436fbf4e26707c95c4e8_%E5%86%B0%E9%93%B6%E7%81%AF%E7%89%8C.zip"
+    },
+    {
+      "id": "vcr://trdtb07861793691853574ep",
+      "name": "日落橙",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oUERZe1KQab2gRB6YA2DceJWA2XLRlNlqgxOgM",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261103_e04708714a7b4b069d6ee3f54a5a66c9_%E6%97%A5%E8%90%BD%E6%A9%99.zip"
+    },
+    {
+      "id": "vcr://trdtb52731793691853148ep",
+      "name": "白粉描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oEU4I7QWaEnZotPkF6GuzGIKouuAEghVyRdNO",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_e45883045e7e49df92ca223de18f5ab7_%E7%99%BD%E7%B2%89%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb97801793691839667ep",
+      "name": "蓝黑描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o4QgJAZuI0wJHHGhyHoQEIp4FakROxW8hltda",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_47d098b3ac8e4699b33cb3a7c535e882_%E8%93%9D%E9%BB%91%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb53291793691821324ep",
+      "name": "珊瑚红挤压",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oQ8IhErykESgnQrcGaOqWZJQqAoIdWuuIOtFW",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_e3a0bb94b11f4a1fb8ce3474f13c36bd_%E7%8F%8A%E7%91%9A%E7%BA%A2%E6%8C%A4%E5%8E%8B.zip"
+    },
+    {
+      "id": "vcr://trdtb44031793691855902ep",
+      "name": "铁锈红白色描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ogToYhzW5tGQGAaEGF22rIEIUSdyZm5XwmuAI",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_c24d943504314a439963bd95dab1e336_%E9%93%81%E9%94%88%E7%BA%A2%E7%99%BD%E8%89%B2%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb46531793691855088ep",
+      "name": "午夜层叠",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oInVuEI4EYEGWojG0EwAayBZQbGIIH7tdSqTh",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_421e54593f8c49a2808bb1fc91855002_%E5%8D%88%E5%A4%9C%E5%B1%82%E5%8F%A0.zip"
+    },
+    {
+      "id": "vcr://trdtb25481793691860479ep",
+      "name": "复古印刷",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oACVoNadGRLgvtyn1hu4NAhkQIroAKJQPfMC75",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_ba4edc1b776e46c4963143c323cff9b0_%E5%A4%8D%E5%8F%A4%E5%8D%B0%E5%88%B7.zip"
+    },
+    {
+      "id": "vcr://trdtb96961793691861402ep",
+      "name": "粉白描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oIGWGQINkTyLGRIwAEus9dTvkDcGhiQtZoaZd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_c6964be8a41745aea4efe4ef71ecad23_%E7%B2%89%E7%99%BD%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb21831793691859465ep",
+      "name": "红蓝故障",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o8obZGtkyIXNwhC0mXEA0dt1ap7WdgfCAQPNRd",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5be67759f16640769f5c40c35a35cb0a_%E7%BA%A2%E8%93%9D%E6%95%85%E9%9A%9C.zip"
+    },
+    {
+      "id": "vcr://trdtb90171793691858571ep",
+      "name": "琥珀青故障",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/ooao0GGUwEIuQtQDO5WLHdvAIZRdyAWwhPkVk",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_5b753e0d548d490e8a2c1c6981e600db_%E7%90%A5%E7%8F%80%E9%9D%92%E6%95%85%E9%9A%9C.zip"
+    },
+    {
+      "id": "vcr://trdtb13921793691854155ep",
+      "name": "薰衣草葡萄",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/owGiEdBY2uIYyStgIQQaoBZAUkPhzcq9EIW0H",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_35fef45ffb6e44eb9373e235aaeceb4a_%E8%96%B0%E8%A1%A3%E8%8D%89%E8%91%A1%E8%90%84.zip"
+    },
+    {
+      "id": "vcr://trdtb67181793691857273ep",
+      "name": "牛仔蓝描边",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/oghAdUrN3CUacFD8AJIyf5IPkBgtQj71QIAQJJ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_88de5662d394484699f8fe1457b35777_%E7%89%9B%E4%BB%94%E8%93%9D%E6%8F%8F%E8%BE%B9.zip"
+    },
+    {
+      "id": "vcr://trdtb06931793691856294ep",
+      "name": "珊瑚砖红",
+      "icon_url": "https://lf-edit-track-effect.volcvod.com/obj/edit-track-poster/o0JAaQ1yAkyl7q6ktCNPeIQaQQIhdQOA63I3KJ",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20261102_d4842f2a70ca4417acea777e08f5e309_%E7%8F%8A%E7%91%9A%E7%A0%96%E7%BA%A2.zip"
+    }
+  ],
+  "sound_effects": [
+    {
+      "id": "vcr://trdtb00181790071628919ep",
+      "name": "直播转场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a786468bd7504276b73dd1f0fe7c4048_直播转场.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb01001790071367620ep",
+      "name": "开场倒数",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a83f01cc73c14797a5158ef74da685a3_开场倒数.mp3",
+      "duration": 3.024,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb04861790071370837ep",
+      "name": "连麦接通",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ce1141506ea04946b7335631dc7e565a_连麦接通.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb04951790071416503ep",
+      "name": "麦克风关闭",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1c0d4a7304fb41e6a1e0c18d444433f0_麦克风关闭.mp3",
+      "duration": 0.528,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb05611790071493231ep",
+      "name": "刷新成功",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_aa193558a872428e99b7b5ba0f2ef9aa_刷新成功.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb08451790071365480ep",
+      "name": "角色升级",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_82dec66152544392991e78fdf5bc7d11_角色升级.mp3",
+      "duration": 1.416,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb11161790071237077ep",
+      "name": "点赞连击",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_39d51c053be940a081798b6e2969e78b_点赞连击.mp3",
+      "duration": 1.032,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb14661790071629276ep",
+      "name": "治愈魔法",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_8b448497cffd42ef87f62296537149ea_治愈魔法.mp3",
+      "duration": 1.224,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb18541790071629908ep",
+      "name": "珠宝闪耀",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_12db3406b2754b3ea77586fc7f504642_珠宝闪耀.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb18591790071307636ep",
+      "name": "获得金币",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_311dcc21375d4c86abb4faaebeacc7a1_获得金币.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb20241790071418189ep",
+      "name": "魔法火球",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bd01bac301904e2d9124ba706eb10580_魔法火球.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb21631790071416810ep",
+      "name": "麦克风开启",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1890dd88e7ca414c8c672e3e03d88625_麦克风开启.mp3",
+      "duration": 0.528,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb21711790071494437ep",
+      "name": "文件删除",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6dc24581b70948bf9c8b6ac17f766127_文件删除.mp3",
+      "duration": 0.432,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb24251790071306150ep",
+      "name": "海边度假转场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f8236620834547649934413ddd844604_海边度假转场.mp3",
+      "duration": 1.224,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb24411790071370132ep",
+      "name": "礼物送达",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2877ca78a45d42a7bdc65a0bab08b3e6_礼物送达.mp3",
+      "duration": 1.224,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb25241790071308745ep",
+      "name": "加载完成",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_59ae46ad977a4c7692fc15a262c707b0_加载完成.mp3",
+      "duration": 0.72,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb28141790071175979ep",
+      "name": "次级按钮点击",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a295ae817dfe4ec0b57427b85b8d3f72_次级按钮点击.mp3",
+      "duration": 0.336,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb28231790071490893ep",
+      "name": "任务完成",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_3499cb6d44134d75ae91103099d9509a_任务完成.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb28551790071491427ep",
+      "name": "扫码成功",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1eaa8740b2ef4d6493b2254f1db5798c_扫码成功.mp3",
+      "duration": 0.84,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb29941790071579270ep",
+      "name": "文件上传完成",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_21f6907c91164ee9b950ce6f63ffcded_文件上传完成.mp3",
+      "duration": 0.84,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb32251790071175659ep",
+      "name": "传送门",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a3df11faa6f747d2b97734c6039dbf61_传送门.mp3",
+      "duration": 1.632,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb33861790071630385ep",
+      "name": "主按钮点击",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_8353628ff1a74f408466428963b680dd_主按钮点击.mp3",
+      "duration": 0.24,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb36041790071627294ep",
+      "name": "直播结束提示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_e3d0dfb99a2d4c2899440dfa47ea4669_直播结束提示.mp3",
+      "duration": 1.224,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb43021790071172554ep",
+      "name": "场控提示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_609e22f03f924966abc5cdc2ff180afb_场控提示.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb43261790071233577ep",
+      "name": "打赏提醒",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2d9a5d5a70d444e185936fc828c7d12a_打赏提醒.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb43681790071493771ep",
+      "name": "网络恢复",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_757e68be985f4dd3a99776cb6d705129_网络恢复.mp3",
+      "duration": 0.84,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb50181790071584667ep",
+      "name": "页面返回",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_19cf08226dc545fc8b199fa4f91f6203_页面返回.mp3",
+      "duration": 0.336,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb50781790071626875ep",
+      "name": "直播间静音",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_0f1b2a00a9aa4ecd9c648ffbec37f9b2_直播间静音.mp3",
+      "duration": 0.528,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb52201790071415685ep",
+      "name": "旅行目的地揭示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_4387cbfc1ee24407a7c7822abc62ed80_旅行目的地揭示.mp3",
+      "duration": 2.04,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb54651790071628584ep",
+      "name": "直播预警",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_e2a33aeecea448ad8e89356116aee19c_直播预警.mp3",
+      "duration": 0.84,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb60361790071414246ep",
+      "name": "连胜提示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c279e92e0b2d4ff89b05fc2c89f32f5e_连胜提示.mp3",
+      "duration": 1.224,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb63021790071631865ep",
+      "name": "PK得分",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_5bfbbf89b5ef4158a7db8b5b410f4ece_PK得分.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb63831790071233187ep",
+      "name": "错误提示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bfc0036f0d3141b1b2b94d292d200357_错误提示.mp3",
+      "duration": 0.528,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb64051790071169681ep",
+      "name": "宝箱开启",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_26b5836db8a649bea5efa51d28d625d3_宝箱开启.mp3",
+      "duration": 1.32,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb65611790071626369ep",
+      "name": "直播间进场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_eccdea2a097f452f97f682564c8e352f_直播间进场.mp3",
+      "duration": 0.84,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb67681790071175129ep",
+      "name": "抽奖开始",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6e63fa74940841c5961a630b57c1bb59_抽奖开始.mp3",
+      "duration": 1.128,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb67961790071494112ep",
+      "name": "网络卡顿",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_79ce35e4aae54439a26c2e7f5dfec4de_网络卡顿.mp3",
+      "duration": 0.912,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb70771790071303281ep",
+      "name": "关注按钮",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_aa0f1edeb3af47308decf56dd7948376_关注按钮.mp3",
+      "duration": 0.528,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb71461790071627784ep",
+      "name": "直播开播",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_0262617edcf8441c8b2eb5f3a54cfc21_直播开播.mp3",
+      "duration": 1.032,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb75091790071418521ep",
+      "name": "评论通知",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cc868f70b0e84104a95cd91c1ada6997_评论通知.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb75141790071628067ep",
+      "name": "直播收尾",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c2a3c0f18758472390b52db53b3fe1ad_直播收尾.mp3",
+      "duration": 1.632,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb75901790071582251ep",
+      "name": "消息收到",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_7d90de8ed3c4412c937be3e2b7756d93_消息收到.mp3",
+      "duration": 0.432,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb76081790071489337ep",
+      "name": "清新空气转场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c44b38d5e77c41aaaad61dbf28a8c8cf_清新空气转场.mp3",
+      "duration": 1.032,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb77811790071235151ep",
+      "name": "弹幕通知",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_533c1e87fda74c8d9a35c71f0732d1cf_弹幕通知.mp3",
+      "duration": 0.72,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb82261790071583321ep",
+      "name": "信息重点标注",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c35f21381bae4f009649f90f23d841fb_信息重点标注.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb84031790071587180ep",
+      "name": "直播关注",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_82db0e852c12492cab22750c58cb4640_直播关注.mp3",
+      "duration": 0.72,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb85281790071308180ep",
+      "name": "获得稀有道具",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f12abc76cf60484cb0779c6dd6778975_获得稀有道具.mp3",
+      "duration": 1.536,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb85561790071368238ep",
+      "name": "开关关闭",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_44b98e74f9714b69988b52408d2ebb85_开关关闭.mp3",
+      "duration": 0.336,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb86221790071489698ep",
+      "name": "权限警告",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d78ffaf497854b6c8adc702c36419698_权限警告.mp3",
+      "duration": 0.624,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb88131790071061793ep",
+      "name": "榜单升级",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_39a75c55e2fa4f1aa748dd9f976d9f84_榜单升级.mp3",
+      "duration": 1.032,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb89371790071234506ep",
+      "name": "弹幕出现",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ce2c5e9c46844aca88ced4aebb239831_弹幕出现.mp3",
+      "duration": 0.84,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb91091790071238551ep",
+      "name": "福袋开启",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_7fb67ec0ade140e394b7af6c3e9c7e98_福袋开启.mp3",
+      "duration": 1.032,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb92131790071631584ep",
+      "name": "NFC 支付成功",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_0247bde90d8741a995edb55335d0a369_NFC_支付成功.mp3",
+      "duration": 0.72,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb94771790071626026ep",
+      "name": "直播计时",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_89dbf5f3a4f24d1b8b10d561f2a8aea9_直播计时.mp3",
+      "duration": 1.032,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb96211790071368582ep",
+      "name": "开关开启",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_dab292d33d8b4a7ea3ce994442552f50_开关开启.mp3",
+      "duration": 0.336,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb98581790071236832ep",
+      "name": "点赞动画",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_3a07222b15a0433b98ab7ce35ee45238_点赞动画.mp3",
+      "duration": 0.528,
+      "tag": "提示音"
+    },
+    {
+      "id": "vcr://trdtb08911790071580145ep",
+      "name": "问号悬念",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_26dce3fe94ba41d39d92107cb3fe35cc_问号悬念.mp3",
+      "duration": 0.912,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb15541790071586274ep",
+      "name": "游戏胜利",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_e4953983830a444bb4e5a98834b2f2a1_游戏胜利.mp3",
+      "duration": 1.536,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb25891790071369218ep",
+      "name": "口哨喝彩",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_22c9675197674eb49ceca6b6f4e52a3f_口哨喝彩.mp3",
+      "duration": 1.224,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb26251790071632765ep",
+      "name": "PK胜利",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ccdcc67482744176852f620c0b406a60_PK胜利.mp3",
+      "duration": 1.536,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb26401790071630907ep",
+      "name": "主播开场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_dfb0cbd41832446d94161ad47929f12c_主播开场.mp3",
+      "duration": 1.32,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb31351790071490523ep",
+      "name": "热烈掌声",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_438ac27a51ca4101b7044eab92dc451d_热烈掌声.mp3",
+      "duration": 2.232,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb35751790071632192ep",
+      "name": "PK开场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_76298deb5bc14eb282a3d1866b0c31a6_PK开场.mp3",
+      "duration": 1.128,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb35971790071237492ep",
+      "name": "短促掌声",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_eaa1705812874ce1a563cd417610eeb0_短促掌声.mp3",
+      "duration": 0.912,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb42221790071586702ep",
+      "name": "游戏失败",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_5e62ae9071404820bdf5865b6a01ede7_游戏失败.mp3",
+      "duration": 0.84,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb43701790071419749ep",
+      "name": "起哄氛围",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_83fee36b8f2c4337ad865de8e139d96c_起哄氛围.mp3",
+      "duration": 1.824,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb48731790071174400ep",
+      "name": "抽奖揭晓",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_962c0a909ce84c82b10e7bbe10ae2f97_抽奖揭晓.mp3",
+      "duration": 1.536,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb48971790071629576ep",
+      "name": "中奖欢呼",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cb0b4bb9aeff4c0ca5bd5d73af1255c2_中奖欢呼.mp3",
+      "duration": 1.824,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb60731790071489968ep",
+      "name": "热烈欢呼",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_94057d246b7642f7a3afc1686d8671ec_热烈欢呼.mp3",
+      "duration": 2.424,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb64401790071633039ep",
+      "name": "PK失败",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_fe1c8a87f67e4f09876a8acc95075ab0_PK失败.mp3",
+      "duration": 0.84,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb67021790071304224ep",
+      "name": "观众欢呼",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_e63c07fd1e0548d38533b7c49f3d9bef_观众欢呼.mp3",
+      "duration": 1.536,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb79381790071306934ep",
+      "name": "红包雨",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_b5f06e033ae649179031477793b62f2e_红包雨.mp3",
+      "duration": 1.632,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb80041790071235919ep",
+      "name": "倒计时最后三秒",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_4b4bd62de1a44cd7a4fc960e141940da_倒计时最后三秒.mp3",
+      "duration": 3.024,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb81821790071364500ep",
+      "name": "渐强掌声",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ad62a3f29f094d468c36f746f18d3db9_渐强掌声.mp3",
+      "duration": 2.544,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb88301790071307298ep",
+      "name": "火箭礼物",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_359b002bae764dcb8e04ead448f62428_火箭礼物.mp3",
+      "duration": 2.04,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb94451790071238259ep",
+      "name": "反转揭晓",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6c914d943c6046d991475e473e890073_反转揭晓.mp3",
+      "duration": 1.32,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb97221790071174087ep",
+      "name": "持续掌声",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d1529aace48c45f9a2f4ff8f1ec657c0_持续掌声.mp3",
+      "duration": 3.024,
+      "tag": "综艺感"
+    },
+    {
+      "id": "vcr://trdtb09701790071173782ep",
+      "name": "城市夜景延时",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2ab364cacb3b4c288ac2732999beb3d3_城市夜景延时.mp3",
+      "duration": 2.04,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb10451790071171194ep",
+      "name": "壁炉火焰",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a1a72fe00f3d435d9dd967d40703b349_壁炉火焰.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb14001790071420994ep",
+      "name": "轻风穿过草地",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2fca8ff3038c4c54aae54a8056170547_轻风穿过草地.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb22611790071173076ep",
+      "name": "城市人行道",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d1530e6db9544623ad3593d22871a229_城市人行道.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb31431790071582552ep",
+      "name": "小雨窗边",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d95651733e3040e487550be637c5c46c_小雨窗边.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb33311790071304519ep",
+      "name": "观众环境底噪",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_9d95fdd4b629476e912faeef48618717_观众环境底噪.mp3",
+      "duration": 3.024,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb35671790071170479ep",
+      "name": "暴雨与远雷",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c08502b9a8b54a81aeba0712b2f13756_暴雨与远雷.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb38741790071367054ep",
+      "name": "咖啡馆环境",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bebb2eda6c674049bd87f87f52ee92ee_咖啡馆环境.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb44351790071581490ep",
+      "name": "夏夜虫鸣",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_eac2b4c7215d4dd985842ba88f635f2d_夏夜虫鸣.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb54761790071580519ep",
+      "name": "溪流近景",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c24821bc941d441490674824618b36cd_溪流近景.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb59351790071306634ep",
+      "name": "海浪拍岸",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_3146b3a8b3bf4f09ab4f1eabdd597489_海浪拍岸.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb64171790071419017ep",
+      "name": "瀑布远景",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d27adcdb14bf48deb2e59c1c5bf0c642_瀑布远景.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb66351790071414650ep",
+      "name": "林间晨鸟",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_459dcdc3961842d799960cdc123c41b1_林间晨鸟.mp3",
+      "duration": 10.032,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb69901790071236512ep",
+      "name": "地铁进站",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c6b1abd7f6aa407aa7948898492b6261_地铁进站.mp3",
+      "duration": 8.04,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb87611790071585737ep",
+      "name": "衣物洗净焕新",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_fe8e9eac924f4585a53a2b37125bdd4f_衣物洗净焕新.mp3",
+      "duration": 1.224,
+      "tag": "环境音"
+    },
+    {
+      "id": "vcr://trdtb00421790071492140ep",
+      "name": "食物煎烤",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_9afd68f8e09c4edeb43052f8517ede1b_食物煎烤.mp3",
+      "duration": 3.024,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb13781790071305877ep",
+      "name": "果汁飞溅",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f33bd1d53c2c46ef8312a5352a23e397_果汁飞溅.mp3",
+      "duration": 0.84,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb15811790071420458ep",
+      "name": "巧克力掰开",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2f317f3cba824aa3bb4c5432207f79e7_巧克力掰开.mp3",
+      "duration": 0.624,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb49971790071366461ep",
+      "name": "咖啡倒入杯中",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bad651c6a52c49ee8d8e9bf80c2a324b_咖啡倒入杯中.mp3",
+      "duration": 2.04,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb54561790071417117ep",
+      "name": "面包撕开",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1af9c1f3b08e48e082f2e4bf83f568d0_面包撕开.mp3",
+      "duration": 1.224,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb91841790071420033ep",
+      "name": "气泡饮料开罐",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_082eb56ee3984b0ca72feeea9162de4f_气泡饮料开罐.mp3",
+      "duration": 1.032,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb96061790071492744ep",
+      "name": "薯片咬碎",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2e36f561753f46eeb8bc50e1d8daae02_薯片咬碎.mp3",
+      "duration": 0.432,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb98711790071171620ep",
+      "name": "冰块落杯",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1966da8be4334e399f2e384abe1f62d7_冰块落杯.mp3",
+      "duration": 1.416,
+      "tag": "美食"
+    },
+    {
+      "id": "vcr://trdtb02131790071237970ep",
+      "name": "盾牌格挡",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cb96bf14e9b64381b8238e3caa82e7f6_盾牌格挡.mp3",
+      "duration": 0.624,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb12941790071488966ep",
+      "name": "清洁喷雾",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_3dae836516c8487d9d512788aa7b6e90_清洁喷雾.mp3",
+      "duration": 0.912,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb16251790071368914ep",
+      "name": "口红开合",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_8e9c10a8cf064f15b517046db4709ca9_口红开合.mp3",
+      "duration": 0.84,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb22191790071171931ep",
+      "name": "布料丝滑扫过",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_e2cc85923c4d4777b7ca37710202f4c1_布料丝滑扫过.mp3",
+      "duration": 1.032,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb45841790071585191ep",
+      "name": "页面滑动",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_35a31a7fe63e40529d2e35c39c7e5559_页面滑动.mp3",
+      "duration": 0.432,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb57331790071417658ep",
+      "name": "面霜开盖",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_64a138d1d1474bcea134f3996aeb293d_面霜开盖.mp3",
+      "duration": 0.912,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb60811790071364163ep",
+      "name": "剑挥砍",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f438320149b24612a1f1e8e7aa0653b0_剑挥砍.mp3",
+      "duration": 0.528,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb72641790071365761ep",
+      "name": "角色跳跃",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_af2cf60bdd2a4a23ab5fcba2d11fb501_角色跳跃.mp3",
+      "duration": 0.336,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb77691790071584306ep",
+      "name": "雪地脚步",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d4aed29dbcaf4117b77f3c8d5d5814d2_雪地脚步.mp3",
+      "duration": 5.04,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb88601790071416010ep",
+      "name": "落叶脚步",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_27d8997efd754287a00258b5656b316f_落叶脚步.mp3",
+      "duration": 4.032,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb92781790071365147ep",
+      "name": "角色二段跳",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_b3e10fc737ec4c63a4cccb067a20876c_角色二段跳.mp3",
+      "duration": 0.336,
+      "tag": "动作"
+    },
+    {
+      "id": "vcr://trdtb07921790071305157ep",
+      "name": "观众惊叹",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ecaf1866b11b47c0bc288baea58feb99_观众惊叹.mp3",
+      "duration": 1.032,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb53631790071235666ep",
+      "name": "倒彩",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_b01b4c1a77654124a99b7c651f17c13c_倒彩.mp3",
+      "duration": 1.416,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb57391790071234200ep",
+      "name": "单人短笑",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_98637097a49b4cbb831b6e216c305b7b_单人短笑.mp3",
+      "duration": 0.84,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb57681790071305482ep",
+      "name": "观众轻笑",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2b5a4e10f518491b9f28d6e84aa9c6c5_观众轻笑.mp3",
+      "duration": 1.224,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb58511790071303930ep",
+      "name": "观众爆笑",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_648f90ac62b64ef48b4f44ee110b0e1d_观众爆笑.mp3",
+      "duration": 2.04,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb59541790071366127ep",
+      "name": "惊讶吸气",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_b8717f4c140b400aab04554c43bda17d_惊讶吸气.mp3",
+      "duration": 0.624,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb67301790071302962ep",
+      "name": "尴尬轻笑",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_8e073175fb6c47a6b824387218b7820b_尴尬轻笑.mp3",
+      "duration": 1.032,
+      "tag": "人声"
+    },
+    {
+      "id": "vcr://trdtb96041790071491766ep",
+      "name": "失望叹气",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_61c219e928fc48b4a113b066b9493185_失望叹气.mp3",
+      "duration": 1.032,
+      "tag": "人声"
+    }
+  ],
+  "bgm": [
+    {
+      "id": "vcr://trdtb01951790078384918ep",
+      "name": "情感回忆",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_28f8fa79e4fb431cbb339d0dd8e8643d_情感回忆.mp3",
+      "duration": 45.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb11061790078781520ep",
+      "name": "七夕浪漫礼赠",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_4dd357a2c28443c2ac82b2fcb10914e8_七夕浪漫礼赠.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb14201790078380722ep",
+      "name": "雨天窗边",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_09a2c5d05d8342578ee6f7914fd50a24_雨天窗边.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb15771790078913326ep",
+      "name": "直播收播回顾",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_02c0ec6ed14a4c7ebda350004f028ddb_直播收播回顾.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb18411790078786411ep",
+      "name": "母婴安心",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_411abbc2be1347ebbcd5fae20c18c4cb_母婴安心.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb24751790078407279ep",
+      "name": "冬日温暖好物",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bcf3977493a54e46bea6b7e49d08f8da_冬日温暖好物.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb48761790078788231ep",
+      "name": "年度成果回顾",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f6abf17c767449059c08c9ac0edd7c80_年度成果回顾.mp3",
+      "duration": 45.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb56491790078859113ep",
+      "name": "宠物治愈日常",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_041692a7fa134548b2aa5308083f1a0b_宠物治愈日常.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb64041790078856898ep",
+      "name": "治愈慢生活",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cb776a0335474fce84cb3eede7be9d07_治愈慢生活.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb69511790078789974ep",
+      "name": "直播售后安心",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d50d18883b124150991996a656d91dc8_直播售后安心.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb72101790078406138ep",
+      "name": "深夜直播陪伴",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_481d9f323b5546859dea74ef5cb08109_深夜直播陪伴.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb74001790078861560ep",
+      "name": "公益温暖叙事",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_10bcf0826bd6423aa4472dfe58937445_公益温暖叙事.mp3",
+      "duration": 45.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb77591790078872526ep",
+      "name": "粉丝团感谢",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_58d3aef9fd4441c69099476198abb396_粉丝团感谢.mp3",
+      "duration": 15.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb82371790078864764ep",
+      "name": "教育成长",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c825bae3e2ed4eb58d8d0b260518e257_教育成长.mp3",
+      "duration": 30.024,
+      "tag": "治愈"
+    },
+    {
+      "id": "vcr://trdtb02761790078858329ep",
+      "name": "直播间开场暖场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_0217994bc63143738c87b2ee83c787f3_直播间开场暖场.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb03241790078406912ep",
+      "name": "轻快开屏优惠",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1181a0fefab844e081e568c1e5552ae6_轻快开屏优惠.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb08551790078386460ep",
+      "name": "带货讲解常驻",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6ee86d90c6fb482e8fca8d41fbd9836e_带货讲解常驻.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb17001790078862834ep",
+      "name": "家居焕新",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_4c7e42be113c41d4948576cfae0e36d7_家居焕新.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb21861790078864260ep",
+      "name": "惩罚/反转搞笑",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_9d00e1ea23cb47dc8794636be39d3d56_惩罚／反转搞笑.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb23851790078863396ep",
+      "name": "新年焕新促销",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_52766d4b4ac945ac9463b31144f1686a_新年焕新促销.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb26261790078787715ep",
+      "name": "节日送礼喜庆",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a879ad1a6e87402e9e89954a4e4bdc3c_节日送礼喜庆.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb31911790078872038ep",
+      "name": "知识直播专注",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c7001663bdd64be2906f96bcfd2ae3ad_知识直播专注.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb37361790078782058ep",
+      "name": "福利抽奖",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_da68aeb25dc647e5bf05160076e9a650_福利抽奖.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb39821790078792447ep",
+      "name": "直播聊天陪伴",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_15cfa57f5ced44f89327519497c3b5ca_直播聊天陪伴.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb62831790078863832ep",
+      "name": "儿童玩具欢乐",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d22e8957939b488ea1d262b1034f5649_儿童玩具欢乐.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb66301790078915489ep",
+      "name": "低价发现惊喜",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_14e2e0ab1d474ca482d6d4d0d7c41b8e_低价发现惊喜.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb68281790078862285ep",
+      "name": "日常 Vlog 明朗",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_90a3b00a83964dd8bfe0407b07610dae_日常_Vlog_明朗.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb76171790078871458ep",
+      "name": "弹幕互动",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2e9eef817ec14119b8ee1e0ce2145477_弹幕互动.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb79391790078411604ep",
+      "name": "笔记本效率感",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1aee43ddfae1430dac8f9b892e766f01_笔记本效率感.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb79691790078377846ep",
+      "name": "开箱惊喜",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_52be85a7f3af40768576e1ed220f7385_开箱惊喜.mp3",
+      "duration": 15.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb86651790078786833ep",
+      "name": "才艺直播陪衬",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a39911e223504c6ebe819a330c018308_才艺直播陪衬.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb88391790078777889ep",
+      "name": "招聘与职场机会",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_3dbe68ff470f4703885c160668f4979c_招聘与职场机会.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb91261790078917736ep",
+      "name": "节日直播狂欢",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_16657f1328114bddaf290d43f8589807_节日直播狂欢.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb97671790078865736ep",
+      "name": "连麦等待",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_968d38783ab54bbab7609019bd9a7aa0_连麦等待.mp3",
+      "duration": 30.024,
+      "tag": "欢乐"
+    },
+    {
+      "id": "vcr://trdtb10001790078382047ep",
+      "name": "家具设计感",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_48af7e26a4864751b8537c042aad0c8b_家具设计感.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb10101790078785093ep",
+      "name": "保险守护",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bac22b4ca2514afa9f4604372f8bd53b_保险守护.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb16591790078778460ep",
+      "name": "高端食品礼盒",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f974e2d453db40c9bf640878a6b78aba_高端食品礼盒.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb17231790078410464ep",
+      "name": "香氛高级感",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_92b00fd387a144aa9624c3b4b699d607_香氛高级感.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb20741790078859507ep",
+      "name": "轻奢腕表",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_e31456dcb1214a14a4698dc7a6a371d4_轻奢腕表.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb27101790078920053ep",
+      "name": "品牌理念高级叙述",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cb2372e483a5449f96ace3125f8a76b8_品牌理念高级叙述.mp3",
+      "duration": 45.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb32391790078872972ep",
+      "name": "收尾品牌记忆",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_460a735da5ae4a52b4e6fb76615c16e4_收尾品牌记忆.mp3",
+      "duration": 15.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb39971790078387241ep",
+      "name": "珠宝光泽",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_bd35c0bf88a14c4e8ef6c9b2bb5263b8_珠宝光泽.mp3",
+      "duration": 15.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb48531790078389407ep",
+      "name": "瑜伽舒展",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_770d466de8274c79849d9311e90204a6_瑜伽舒展.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb54331790078866742ep",
+      "name": "创作收尾留白",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_1a551fc148894471bdb5cd3fcfcd02a7_创作收尾留白.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb70721790078792895ep",
+      "name": "在线课程专注",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_250de60cd5054dda871a4a69ee4ef25d_在线课程专注.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb74961790078783145ep",
+      "name": "地产空间展示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_9034ffbc5af446b4808e8d46cd32abf2_地产空间展示.mp3",
+      "duration": 45.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb83421790078910926ep",
+      "name": "专业服务介绍",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f99e54c4b83745fe853a136b13f43c90_专业服务介绍.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb94491790078780222ep",
+      "name": "医疗健康品牌",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c66f6b6e351e472093757af32ca56477_医疗健康品牌.mp3",
+      "duration": 45.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb96431790078383813ep",
+      "name": "金融理财可信",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_782f588954c144b08e0a0ada63be35a9_金融理财可信.mp3",
+      "duration": 30.024,
+      "tag": "舒缓"
+    },
+    {
+      "id": "vcr://trdtb04211790078790517ep",
+      "name": "洗护柔顺",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d724a51dec1944e28503b2590293ef2b_洗护柔顺.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb04691790078382763ep",
+      "name": "户外装备探索",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_87b5101b1726413098528071349fc4ef_户外装备探索.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb16851790078385749ep",
+      "name": "茶饮清爽",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cbb3f429bd1341728b0e8f84f87b817e_茶饮清爽.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb18651790078873687ep",
+      "name": "健康营养补给",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_506aff57132344a78560af9cb4e5e649_健康营养补给.mp3",
+      "duration": 30.528,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb31851790078874592ep",
+      "name": "咖啡新品",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_baf6e64f3b654773a1a00b5893fe2cc6_咖啡新品.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb42911790078789598ep",
+      "name": "清洁产品爽净",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_2068cf3e109541998b4b22a5b125f447_清洁产品爽净.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb56581790078789264ep",
+      "name": "夏日清凉上新",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_9e8e5470f0214e90af7f1f14adb63529_夏日清凉上新.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb57081790078779042ep",
+      "name": "气泡饮料",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6d1daad5e53941e7a5c4dedf44ccafc7_气泡饮料.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb65111790078792033ep",
+      "name": "公路旅行",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_b96d16ea15f749688803929cf78528d9_公路旅行.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb65751790078782560ep",
+      "name": "乡野原产地",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_460a34c1be194e509671cb03c312975b_乡野原产地.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb70311790078389783ep",
+      "name": "航空出发",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_7edf1ce6eb5f47549d59d79aa1052fa3_航空出发.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb72981790078379372ep",
+      "name": "探店美食轻快",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ef29eaec9fa0455cafb57c87987f6aba_探店美食轻快.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb74081790078908854ep",
+      "name": "美食直播下单",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_58c6e16367b841adb1e0b36e175b14a0_美食直播下单.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb74891790078916409ep",
+      "name": "绿色可持续",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_0817bba806684f3da25dab9e19726a10_绿色可持续.mp3",
+      "duration": 45.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb76181790078411205ep",
+      "name": "旅行酒店度假",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ef1de3ae40b7419cbbc13b461fda3146_旅行酒店度假.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb83051790078866235ep",
+      "name": "城市周末出行",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d5b7193db1404df581cf767d848c745b_城市周末出行.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb93281790078381278ep",
+      "name": "厨房烹饪灵感",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_92e2d6206d6e4369abce4068432c6761_厨房烹饪灵感.mp3",
+      "duration": 30.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb95571790078855801ep",
+      "name": "零食分享",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_7d43b110460f49e9868bd1b937932512_零食分享.mp3",
+      "duration": 15.024,
+      "tag": "清新"
+    },
+    {
+      "id": "vcr://trdtb05581790078874219ep",
+      "name": "运动鞋热力",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_81d0a260a39540feac1f0fc264737f95_运动鞋热力.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb11741790078389063ep",
+      "name": "胜利庆祝",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_8c0fed2f3eaf48a6bb11175fdcc3d4c4_胜利庆祝.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb13821790078409178ep",
+      "name": "新能源汽车启程",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a40bd1e32c1b4e448d5fc39107fa9b52_新能源汽车启程.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb19881790078909943ep",
+      "name": "开播倒计时",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ed879c6898154a069eda1012e2c936f1_开播倒计时.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb20151790078791303ep",
+      "name": "工业制造力量",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cac313313c124bebb5dd58733c1770f4_工业制造力量.mp3",
+      "duration": 45.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb30651790078788843ep",
+      "name": "知识科普节奏",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_d71bcd9d2e7b47bfb2a498ebff31dbc7_知识科普节奏.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb42321790078860368ep",
+      "name": "直播转场时刻",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6a98ec43eeeb4d519e35470d6010b65d_直播转场时刻.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb45831790078378902ep",
+      "name": "秒杀预告",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_821cbe2a00a14640979c125b63c1d094_秒杀预告.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb47501790078408395ep",
+      "name": "游戏直播高光",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a416ff6aaa5d4b93959cf8f428e1d5ef_游戏直播高光.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb57751790078918839ep",
+      "name": "电竞赛前等待",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_3de585eb0baf49a481b827d56a2b0f49_电竞赛前等待.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb59661790078859874ep",
+      "name": "健身课程推广",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_ac9b1327a737489e90b62395771a8ee7_健身课程推广.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb62601790078387964ep",
+      "name": "数据与 AI 解释",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_463ed6ab46c641cc8e2997b5106be8c0_数据与_AI_解释.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb62801790078407685ep",
+      "name": "城市建设形象",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_62e9c111b69a427db3c5203719acb427_城市建设形象.mp3",
+      "duration": 45.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb63211790078860742ep",
+      "name": "企业科技愿景",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f698e50deeb042659db6766ad4e4fa1d_企业科技愿景.mp3",
+      "duration": 45.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb65531790078779615ep",
+      "name": "闪购倒计时",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_df66aec7b5ea431cb8b817d7288befd5_闪购倒计时.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb72231790078785517ep",
+      "name": "时尚快剪",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_7334482dccbf4b2da46644bcbc0452b5_时尚快剪.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb74161790078409732ep",
+      "name": "大促高能揭幕",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_4953269cd78b4a6f86698e7693c68ae8_大促高能揭幕.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb82781790078865240ep",
+      "name": "产品参数展示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6ab03a1956c04b6fa51223734105bbe2_产品参数展示.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb92201790078787306ep",
+      "name": "上链接提示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_4ddc8a10c317444a8209db13f4558723_上链接提示.mp3",
+      "duration": 15.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb95481790078856343ep",
+      "name": "直播品牌大场",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_535c2b672f2445f98ca9bc7e31fce4c0_直播品牌大场.mp3",
+      "duration": 30.024,
+      "tag": "动感"
+    },
+    {
+      "id": "vcr://trdtb03161790078776831ep",
+      "name": "美妆直播展示",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_da9388c9007a406fa4f524bb3da66902_美妆直播展示.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb08121790078384256ep",
+      "name": "品质家电发布",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_62a30d811d1d472cb3154e5dfed4927b_品质家电发布.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb41161790078783936ep",
+      "name": "黑金奢品发布",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f63fcf3fa5d749258e4db95b01a02719_黑金奢品发布.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb45771790078858746ep",
+      "name": "美妆焕新",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_62497527bf81487e807a805e6d35fc6e_美妆焕新.mp3",
+      "duration": 15.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb50451790078790879ep",
+      "name": "医美科技焕活",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_cd6afe77ff5b464282d86e18bb1d9618_医美科技焕活.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb66401790078914261ep",
+      "name": "服饰试穿走秀",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a66f40a65c204bb4a700b88755886477_服饰试穿走秀.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb71931790078857864ep",
+      "name": "招聘雇主品牌",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_a49c4ca6e4994ec08b11e51f1fe93e11_招聘雇主品牌.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb81201790078388527ep",
+      "name": "智能手机炫技",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c0e0f7de0f0547d3ac3dfaad98cf651c_智能手机炫技.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb91541790078380242ep",
+      "name": "服饰春季上新",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_f4243e3b8b6b47e09a76ab2d3af5ef69_服饰春季上新.mp3",
+      "duration": 30.024,
+      "tag": "流行"
+    },
+    {
+      "id": "vcr://trdtb48321790078785923ep",
+      "name": "国潮现代上新",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_6e2f47dae98641c9a23a9edb12ac8f01_国潮现代上新.mp3",
+      "duration": 30.024,
+      "tag": "国风"
+    },
+    {
+      "id": "vcr://trdtb54781790078385392ep",
+      "name": "悬念揭秘",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_7ea3ad0b70af4121a7254ef4c73aac49_悬念揭秘.mp3",
+      "duration": 15.024,
+      "tag": "国风"
+    },
+    {
+      "id": "vcr://trdtb78441790078857346ep",
+      "name": "轻国风美食",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_0f752847e03045ed9677e1267abe8681_轻国风美食.mp3",
+      "duration": 30.024,
+      "tag": "国风"
+    },
+    {
+      "id": "vcr://trdtb92701790078784420ep",
+      "name": "品牌故事开篇",
+      "package_url": "https://lf-edit-track-effect.volcvod.com/obj/vcreative-resource-tob/20260922_c6d3161b7d5c44c5a4dda34e4b53d953_品牌故事开篇.mp3",
+      "duration": 45.024,
+      "tag": "国风"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "果冻弹跳广告标题",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "topText": {
+      "title": "上行文字",
+      "type": "string",
+      "default": "好物上新",
+      "maxLength": 8
+    },
+    "mainText": {
+      "title": "主标题",
+      "type": "string",
+      "default": "心动开抢",
+      "maxLength": 8
+    },
+    "badgeText": {
+      "title": "顶标文字",
+      "type": "string",
+      "default": "人气好物",
+      "maxLength": 8
+    },
+    "tagline": {
+      "title": "副标语",
+      "type": "string",
+      "default": "把喜欢带回家",
+      "maxLength": 18
+    },
+    "textColor": {
+      "title": "主标题颜色",
+      "type": "string",
+      "default": "#FFF2AE",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "accentColor": {
+      "title": "点缀颜色",
+      "type": "string",
+      "default": "#FF704F",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "outlineColor": {
+      "title": "描边颜色",
+      "type": "string",
+      "default": "#522D45",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "bounceStrength": {
+      "title": "弹跳强度",
+      "type": "number",
+      "default": 1,
+      "minimum": 0.4,
+      "maximum": 1.5
+    },
+    "positionY": {
+      "title": "纵向位置",
+      "type": "number",
+      "default": 960,
+      "minimum": 480,
+      "maximum": 1420
+    },
+    "scale": {
+      "title": "整体缩放",
+      "type": "number",
+      "default": 1,
+      "minimum": 0.5,
+      "maximum": 1.05
+    },
+    "duration": {
+      "title": "总时长（ms）",
+      "default": 6000,
+      "minimum": 6000,
+      "maximum": 6000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms). This template has a fixed duration."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 672,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 548,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

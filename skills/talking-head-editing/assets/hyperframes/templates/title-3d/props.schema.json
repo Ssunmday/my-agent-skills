@@ -1,0 +1,126 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "3D 立体标题 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "titleText": {
+      "type": "string",
+      "default": "破局",
+      "title": "主标题",
+      "maxLength": 40
+    },
+    "subtitleText": {
+      "type": "string",
+      "default": "THE NEXT CHAPTER",
+      "title": "副标题",
+      "maxLength": 80
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#f5b942",
+      "title": "强调色（分隔线）",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "title": "主标题颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "depthColor": {
+      "type": "string",
+      "default": "#3a3f4b",
+      "title": "立体挤出颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "subtitleColor": {
+      "type": "string",
+      "default": "#aeb6c2",
+      "title": "副标题颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Noto Sans SC Variable",
+      "title": "字体",
+      "enum": [
+        "Noto Sans SC Variable",
+        "Montserrat Variable"
+      ]
+    },
+    "titleFontSize": {
+      "type": "number",
+      "default": 200,
+      "title": "主标题字号（px）",
+      "minimum": 60,
+      "maximum": 320
+    },
+    "subtitleFontSize": {
+      "type": "number",
+      "default": 34,
+      "title": "副标题字号（px）",
+      "minimum": 14,
+      "maximum": 80
+    },
+    "depth": {
+      "type": "number",
+      "default": 24,
+      "title": "立体挤出深度（px）",
+      "minimum": 0,
+      "maximum": 40
+    },
+    "letterSpacing": {
+      "type": "number",
+      "default": 0.06,
+      "title": "主 / 副标题字距（em）",
+      "minimum": 0,
+      "maximum": 0.5
+    },
+    "maxWidth": {
+      "type": "number",
+      "default": 1500,
+      "title": "标题区最大宽度（px）",
+      "minimum": 400,
+      "maximum": 1800
+    },
+    "yPosition": {
+      "type": "number",
+      "default": 0,
+      "title": "垂直偏移（px，负值向上）",
+      "minimum": -400,
+      "maximum": 400
+    },
+    "scale": {
+      "type": "number",
+      "default": 1,
+      "title": "整体缩放",
+      "minimum": 0.25,
+      "maximum": 2
+    },
+    "duration": {
+      "default": 4200,
+      "title": "总时长（ms）",
+      "minimum": 2000,
+      "maximum": 60000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 486,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 346,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "金句大字卡 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "quoteText": {
+      "type": "string",
+      "default": "真正的自由，是拥有被讨厌的勇气。",
+      "title": "金句正文",
+      "maxLength": 160
+    },
+    "highlightText": {
+      "type": "string",
+      "default": "自由",
+      "title": "强调词（正文中的子串，留空表示不强调）",
+      "maxLength": 40
+    },
+    "attributionText": {
+      "type": "string",
+      "default": "— 金句摘录",
+      "title": "出处 / 署名",
+      "maxLength": 60
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#f5b942",
+      "title": "强调色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "title": "正文颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "attributionColor": {
+      "type": "string",
+      "default": "#aeb6c2",
+      "title": "署名颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Noto Sans SC Variable",
+      "title": "字体",
+      "enum": [
+        "Noto Sans SC Variable",
+        "Montserrat Variable"
+      ]
+    },
+    "quoteFontSize": {
+      "type": "number",
+      "default": 92,
+      "title": "正文字号（px）",
+      "minimum": 40,
+      "maximum": 200
+    },
+    "attributionFontSize": {
+      "type": "number",
+      "default": 26,
+      "title": "署名字号（px）",
+      "minimum": 14,
+      "maximum": 60
+    },
+    "maxWidth": {
+      "type": "number",
+      "default": 1500,
+      "title": "卡片最大宽度（px）",
+      "minimum": 400,
+      "maximum": 1800
+    },
+    "yPosition": {
+      "type": "number",
+      "default": 0,
+      "title": "垂直偏移（px，负值向上）",
+      "minimum": -400,
+      "maximum": 400
+    },
+    "scale": {
+      "type": "number",
+      "default": 1,
+      "title": "整体缩放",
+      "minimum": 0.25,
+      "maximum": 2
+    },
+    "cardColor": {
+      "type": "string",
+      "default": "#0b0d12",
+      "title": "卡片背景色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "cardOpacity": {
+      "type": "number",
+      "default": 0.55,
+      "title": "卡片不透明度",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "duration": {
+      "default": 4600,
+      "title": "总时长（ms）",
+      "minimum": 2000,
+      "maximum": 60000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1184,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 540,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "短剧闪白定格片尾",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "title": "Width",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1280,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "Height",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 720,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    },
+    "duration": {
+      "default": 2100,
+      "minimum": 500,
+      "maximum": 30000,
+      "type": "integer",
+      "title": "Total duration (ms)",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "imageSrc": {
+      "type": "string",
+      "default": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/scene-a.svg",
+      "description": "The actual last displayed frame for the ending."
+    },
+    "flashDuration": {
+      "type": "number",
+      "default": 0.1,
+      "minimum": 0.03,
+      "maximum": 0.45
+    },
+    "zoomEnd": {
+      "type": "number",
+      "default": 1.08,
+      "minimum": 1,
+      "maximum": 1.25
+    }
+  }
+}

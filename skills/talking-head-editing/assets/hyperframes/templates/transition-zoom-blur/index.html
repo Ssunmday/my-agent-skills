@@ -1,0 +1,182 @@
+<!doctype html><html lang="zh-CN"><head>
+<script>window.__HF_RENDER_PARAMETERS__ = {"properties":{"duration":{"default":800,"minimum":200,"maximum":60000,"type":"integer"},"width":{"type":"integer","minimum":2,"maximum":4096,"default":1280},"height":{"type":"integer","minimum":2,"maximum":4096,"default":720},"fit":{"type":"string","default":"cover","enum":["cover","contain"]},"outgoingSource":{"type":"string","default":"https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/scene-a.svg","minLength":1,"maxLength":4096},"outgoingType":{"type":"string","default":"image","enum":["image","video"]},"outgoingStart":{"type":"number","default":0,"minimum":0,"maximum":86400},"incomingSource":{"type":"string","default":"https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/scene-b.svg","minLength":1,"maxLength":4096},"incomingType":{"type":"string","default":"image","enum":["image","video"]},"incomingStart":{"type":"number","default":0,"minimum":0,"maximum":86400},"zoom":{"type":"number","default":0.35,"minimum":0,"maximum":1},"maxBlur":{"type":"number","default":12,"minimum":0,"maximum":40}}};</script><meta charset="utf-8"><title>推进缩放</title><script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script><link rel="stylesheet" href="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/transitions/1.1.2/style.css"><style id="mg-generated-canvas">
+  :root { --mg-canvas-width:1280px; --mg-canvas-height:720px; }
+    html,body { width:1280px !important; height:720px !important; margin:0; overflow:hidden; }
+    [data-mg-canvas] { position:relative; width:1280px !important; height:720px !important; overflow:hidden; }
+</style>
+</head><body><div id="root" data-composition-id="transition-zoom-blur" data-start="0" data-fps="30" data-alpha="false" data-mg-canvas="" data-mg-design-width="1920" data-mg-design-height="1080" data-mg-authored-duration="0.8" data-mg-layout="direct" data-composition-src="./props.html"></div>
+<template id="hf-original-artwork"><div id="backplate" class="clip" data-start="0" data-duration="0.8" data-track-index="0" data-mg-clip-duration="0.8" data-mg-clip-start="0"></div><div id="a" class="view"><img id="a-media" class="clip" data-start="0" data-duration="0.8" data-track-index="1" data-media-start="0" crossorigin="anonymous" src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/scene-a.svg" alt="" data-mg-clip-duration="0.8" data-mg-clip-start="0"></div><div id="b" class="view"><img id="b-media" class="clip" data-start="0" data-duration="0.8" data-track-index="2" data-media-start="0" crossorigin="anonymous" src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/assets/scene-b.svg" alt="" data-mg-clip-duration="0.8" data-mg-clip-start="0"></div><div id="flash"></div></template>
+<script>window.__timelines=window.__timelines||{};</script><script src="./assets/read-props-html.js"></script>
+<script data-hf-prop-sizing>
+(() => {
+  const { base, mode, selector, padding, legacy, rules } = {"base":[1280,720],"mode":"cover","selector":null,"padding":0,"legacy":{"width":{"title":"画布宽度","type":"integer","default":1280,"minimum":160,"maximum":4096},"height":{"title":"画布高度","type":"integer","default":720,"minimum":160,"maximum":4096},"duration":{"title":"总时长（秒）","type":"number","default":0.8,"minimum":0.2,"maximum":60}},"rules":{"width":{"title":"画布宽度","type":"integer","minimum":0,"maximum":4096,"default":0,"description":"Output width in pixels. With both set to 0, the full-frame animation uses its original 1280×720 canvas. Set only width to infer height proportionally. Setting both fixes the canvas size and scales the whole effect uniformly to cover it, cropping centered excess without stretching."},"height":{"title":"画布高度","type":"integer","minimum":0,"maximum":4096,"default":0,"description":"Output height in pixels. With both set to 0, the full-frame animation uses its original 1280×720 canvas. Set only height to infer width proportionally. Setting both fixes the canvas size and scales the whole effect uniformly to cover it, cropping centered excess without stretching."},"duration":{"title":"总时长（ms）","default":800,"minimum":200,"maximum":60000,"type":"integer","description":"Total composition duration in milliseconds (ms)."}}};
+  const defaults = Object.fromEntries(
+    Object.entries(rules).map(([key, rule]) => [key, rule.default])
+  );
+  const copy = value => structuredClone(value);
+
+  function resolveRequest(values) {
+    const result = { ...defaults, ...values };
+    for (const [key, rule] of Object.entries(rules)) {
+      const value = result[key];
+      if (!Number.isInteger(value) || value < rule.minimum || value > rule.maximum ||
+          (rule.const !== undefined && value !== rule.const) ||
+          (rule.enum && !rule.enum.includes(value))) {
+        throw new RangeError(`Invalid template parameter ${key}: ${value}`);
+      }
+    }
+    return result;
+  }
+
+  function runtimeProps(values) {
+    const result = resolveRequest(values);
+    return { ...result, width: base[0], height: base[1], duration: result.duration / 1000 };
+  }
+
+  let requested = resolveRequest(window.MG_PROPS);
+  window.MG_PROPS = runtimeProps(window.MG_PROPS);
+  Object.assign(window.__HF_RENDER_PARAMETERS__.properties, legacy);
+
+  function visualBounds(root, timeline, duration, fps) {
+    const content = root.querySelector(selector);
+    if (!content) throw new Error('Missing artwork container ' + selector);
+    const candidates = [content, ...content.querySelectorAll('*')].filter(element =>
+      !element.closest('defs, clipPath, mask, template') &&
+      !/(?:sweep|specular|measurement|measure)(?:$|-)/i.test(element.id)
+    );
+    const [width, height] = base;
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    const origin = root.getBoundingClientRect();
+    const visibleColor = value => value !== 'none' && value !== 'transparent' && value !== 'rgba(0, 0, 0, 0)';
+    function add(rect, outset = 0) {
+      if ((!rect.width || !rect.height) && outset === 0) return;
+      if (rect.right + outset < origin.left || rect.bottom + outset < origin.top ||
+          rect.left - outset > origin.left + width || rect.top - outset > origin.top + height) return;
+      x0 = Math.min(x0, Math.max(0, rect.left - origin.left - outset));
+      y0 = Math.min(y0, Math.max(0, rect.top - origin.top - outset));
+      x1 = Math.max(x1, Math.min(width, rect.right - origin.left + outset));
+      y1 = Math.max(y1, Math.min(height, rect.bottom - origin.top + outset));
+    }
+    const time = timeline.time(), paused = timeline.paused(), repeats = timeline.repeat();
+    timeline.pause().repeat(0);
+    const end = Math.max(0, duration - 1 / fps);
+    const samples = Math.min(240, Math.max(2, Math.ceil(end * fps)));
+    try {
+      for (let step = 0; step <= samples; step++) {
+        timeline.seek(end * step / samples, false);
+        for (const element of candidates) {
+          if (!element.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) continue;
+          const css = getComputedStyle(element);
+          const tag = element.localName.toLowerCase();
+          if (element instanceof SVGElement) {
+            if (!['use','path','rect','circle','ellipse','line','polygon','polyline','text','image','foreignobject'].includes(tag)) continue;
+            if (tag === 'text' && !element.textContent.trim()) continue;
+            const matrix = element.getScreenCTM?.();
+            const stroke = visibleColor(css.stroke) ? (parseFloat(css.strokeWidth) || 0) : 0;
+            const outset = matrix ? 0.5 * stroke * Math.max(Math.hypot(matrix.a, matrix.b), Math.hypot(matrix.c, matrix.d)) : 0;
+            add(element.getBoundingClientRect(), outset);
+            continue;
+          }
+          if (['img','canvas','video'].includes(tag) || visibleColor(css.backgroundColor) ||
+              css.backgroundImage !== 'none' || css.boxShadow !== 'none' ||
+              ['Top', 'Right', 'Bottom', 'Left'].some(side =>
+                parseFloat(css['border' + side + 'Width']) > 0 && visibleColor(css['border' + side + 'Color']))) {
+            add(element.getBoundingClientRect());
+          }
+          for (const node of element.childNodes) {
+            if (node.nodeType !== Node.TEXT_NODE || !node.textContent.trim()) continue;
+            const range = document.createRange();
+            range.selectNodeContents(node);
+            for (const rect of range.getClientRects()) add(rect);
+          }
+        }
+      }
+    } finally {
+      timeline.seek(time, false).repeat(repeats);
+      if (!paused) timeline.play();
+    }
+    if (!(x1 > x0 && y1 > y0)) return [0, 0, width, height];
+    return [x0 - padding, y0 - padding, x1 - x0 + 2 * padding, y1 - y0 + 2 * padding];
+  }
+
+  function fit(root, values) {
+    const timeline = MG.getTimeline();
+    const duration = values.duration / 1000;
+    const fps = Number(root.dataset.fps) || 30;
+    root.style.setProperty('width', base[0] + 'px', 'important');
+    root.style.setProperty('height', base[1] + 'px', 'important');
+    root.style.setProperty('transform', 'none', 'important');
+    for (const node of [document.documentElement, document.body]) {
+      node.style.setProperty('width', base[0] + 'px', 'important');
+      node.style.setProperty('height', base[1] + 'px', 'important');
+    }
+    const [x, y, sceneWidth, sceneHeight] = mode === 'tight'
+      ? visualBounds(root, timeline, duration, fps)
+      : [0, 0, ...base];
+    const autoLimit = Math.min(rules.width.maximum, rules.height.maximum);
+    const even = value => Math.min(autoLimit, Math.max(2, 2 * Math.ceil(value / 2)));
+    const naturalScale = Math.min(1, autoLimit / sceneWidth, autoLimit / sceneHeight);
+    let width = values.width, height = values.height;
+    if (!width && !height) {
+      width = even(sceneWidth * naturalScale);
+      height = even(sceneHeight * naturalScale);
+    } else if (!width) {
+      width = even(height * sceneWidth / sceneHeight);
+    } else if (!height) {
+      height = even(width * sceneHeight / sceneWidth);
+    }
+    const scale = (mode === 'cover' ? Math.max : Math.min)(width / sceneWidth, height / sceneHeight);
+    const left = (width - sceneWidth * scale) / 2 - x * scale;
+    const top = (height - sceneHeight * scale) / 2 - y * scale;
+    root.style.setProperty('transform-origin', '0 0', 'important');
+    root.style.setProperty('transform', `translate(${left}px,${top}px) scale(${scale})`, 'important');
+    Object.assign(root.dataset, { width: String(width), height: String(height), duration: String(duration) });
+    for (const node of [document.documentElement, document.body]) {
+      node.style.setProperty('width', width + 'px', 'important');
+      node.style.setProperty('height', height + 'px', 'important');
+      node.style.setProperty('overflow', 'hidden', 'important');
+    }
+    window.__HF_RENDER_SIZE__ = Object.freeze({ width, height, duration, scale, mode });
+  }
+
+  window.__HF_FINISH_SIZING__ = () => {
+    const ready = window.__MG_READY__;
+    if (!ready) throw new Error('Template did not register its readiness promise');
+    const root = document.querySelector('[data-composition-id]');
+    const publicProps = props => ({ ...props, ...Object.fromEntries(
+      Object.keys(rules).map(key => [key, requested[key]])
+    ) });
+    const publishProps = props => {
+      const result = publicProps(props);
+      window.__MG_RESOLVED_PROPS__ = Object.freeze(copy(result));
+      return result;
+    };
+    window.__MG_READY__ = Promise.resolve(ready).then(async result => {
+      await document.fonts.ready;
+      const update = MG.updateProps.bind(MG), get = MG.getProps.bind(MG);
+      fit(root, requested);
+      const props = publishProps(get());
+      let queue = Promise.resolve();
+      MG.getProps = () => publicProps(get());
+      MG.updateProps = (patch, options = {}) => {
+        const input = copy(patch), settings = copy(options);
+        const job = queue.then(async () => {
+          if (input === null || typeof input !== 'object' || Array.isArray(input)) {
+            throw new TypeError('Props must be an object');
+          }
+          const next = resolveRequest(settings.replace ? input : { ...requested, ...input });
+          const result = await update(runtimeProps(next), settings);
+          requested = next;
+          fit(root, requested);
+          return { ...result, props: publishProps(get()) };
+        });
+        queue = job.catch(() => {});
+        return job;
+      };
+      return { ...result, props };
+    });
+  };
+})();
+</script>
+<script src="./assets/mg-runtime.js"></script><script src="./assets/transition-runtime.js"></script><script>window.__HF_FINISH_SIZING__();</script>
+</body></html>

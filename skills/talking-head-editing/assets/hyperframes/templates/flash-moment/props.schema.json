@@ -1,0 +1,39 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "闪光时刻 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "default": "高光时刻",
+      "title": "标题文字（单行，自动适配）",
+      "maxLength": 24,
+      "pattern": "^[^\\r\\n]+$"
+    },
+    "duration": {
+      "default": 3600,
+      "title": "总时长（ms）",
+      "minimum": 3000,
+      "maximum": 20000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1208,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 398,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

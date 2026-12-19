@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>红笔重点圈注</title><script src="./assets/gsap.min.js"></script>
+  <style>:root{--mg-canvas-width:400px;--mg-canvas-height:400px}html,body{margin:0;width:var(--mg-canvas-width);height:var(--mg-canvas-height);overflow:hidden;background:transparent}#root{position:relative;width:100%;height:100%;overflow:hidden}#scene{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible}.ink{fill:none;stroke:var(--ink,#F04444);stroke-linecap:round;stroke-linejoin:round}#mainCircle{filter:url(#roughShadow)}</style>
+</head><body>
+<div id="root" data-composition-id="red-pen-focus-circle" data-mg-props-src="./props.html" data-start="0" data-fps="30" data-width="400" data-height="400" data-duration="3" data-mg-canvas="">
+<svg id="scene" class="clip" data-start="0" data-duration="3" data-canvas-duration data-track-index="0" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg"><defs><filter id="roughShadow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="b"/><feOffset dx="1" dy="2" result="o"/><feFlood flood-color="#8f1515" flood-opacity=".22"/><feComposite in2="o" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g id="artwork"><path id="mainCircle" class="ink" d=""/><g id="sparkGroup" class="ink"><path id="spark1" d="M72 82 L57 64"/><path id="spark2" d="M93 67 L90 43"/><path id="spark3" d="M52 104 L31 99"/></g><g id="dots" fill="var(--ink,#F04444)"><circle cx="56" cy="284" r="5"/><circle cx="43" cy="303" r="3.5"/><circle cx="73" cy="310" r="2.5"/></g></g></svg></div>
+<script src="./runtime.js"></script><script>
+const root=document.getElementById('root'),scene=document.getElementById('scene'),artwork=document.getElementById('artwork'),mainCircle=document.getElementById('mainCircle'),spark1=document.getElementById('spark1'),spark2=document.getElementById('spark2'),spark3=document.getElementById('spark3'),dots=document.getElementById('dots');const compositionId=root.dataset.compositionId,sec=ms=>ms/1000,paths=[mainCircle,spark1,spark2,spark3];
+function smoothstep(x){return x*x*(3-2*x)}
+function ellipsePath(w,h){const points=[],steps=108,cx=200,cy=202,rx=w/2,ry=h/2;for(let i=0;i<=steps;i++){const u=i/steps,t=Math.PI+u*Math.PI*3,second=Math.max(0,(u-2/3)*3),heightScale=1-.22*smoothstep(second),inset=4*smoothstep(second);const organicX=1.6*Math.sin(t*3+.35),organicY=1.2*Math.sin(t*2-.4);points.push([cx+(rx-inset)*Math.cos(t)+organicX,cy+ry*heightScale*Math.sin(t)+organicY])}let d=`M${points[0][0].toFixed(2)} ${points[0][1].toFixed(2)}`;for(let i=0;i<points.length-1;i++){const p0=points[Math.max(0,i-1)],p1=points[i],p2=points[i+1],p3=points[Math.min(points.length-1,i+2)];const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];d+=` C${c1[0].toFixed(2)} ${c1[1].toFixed(2)} ${c2[0].toFixed(2)} ${c2[1].toFixed(2)} ${p2[0].toFixed(2)} ${p2[1].toFixed(2)}`}return d}
+function prepPath(el){const len=el.getTotalLength();gsap.set(el,{strokeDasharray:len+2,strokeDashoffset:len+2})}function setCanvas(p){if(!Number.isFinite(p.duration)||p.duration<=0)throw new RangeError('Duration must be positive');if(![p.width,p.height].every(v=>Number.isInteger(v)&&v>0&&v<=7680))throw new RangeError('Invalid canvas');document.documentElement.style.setProperty('--mg-canvas-width',p.width+'px');document.documentElement.style.setProperty('--mg-canvas-height',p.height+'px');root.dataset.width=String(p.width);root.dataset.height=String(p.height);root.dataset.duration=scene.dataset.duration=String(sec(p.duration))}
+window.__MG_READY__=(async()=>{const [pr,sr]=await Promise.all([fetch('./props.html'),fetch('./props.schema.json')]);if(!pr.ok||!sr.ok)throw new Error('Cannot load parameters');const node=new DOMParser().parseFromString(await pr.text(),'text/html').querySelector('template')?.content.querySelector('[data-composition-id]');if(!node||node.dataset.compositionId!==compositionId)throw new Error('Invalid props composition');const schema=await sr.json();window.MG_PROPS=window.MG.readProps(node,schema);return window.MG.initialize({apply(p){root.style.setProperty('--ink',p.strokeColor);mainCircle.style.strokeWidth=p.strokeWidth;mainCircle.setAttribute('d',ellipsePath(p.ellipseWidth,p.ellipseHeight));[spark1,spark2,spark3].forEach(e=>e.style.strokeWidth=Math.max(5,p.strokeWidth*.4));setCanvas(p)}},p=>{const d=sec(p.duration),drawDuration=Math.min(d*.75,d*.56/p.drawSpeed),sparkAt=Math.max(drawDuration*.88,d*.22),tl=gsap.timeline({paused:true});paths.forEach(prepPath);gsap.set(dots,{opacity:0});gsap.set(artwork,{opacity:1,scale:1,transformOrigin:'200px 200px'});tl.to(mainCircle,{strokeDashoffset:0,duration:drawDuration,ease:'power2.inOut'},0).to(mainCircle,{rotation:-1.1,duration:d*.18,ease:'sine.inOut',transformOrigin:'200px 200px'},Math.min(d*.1,drawDuration*.3)).to([spark1,spark2,spark3],{strokeDashoffset:0,duration:d*.1,stagger:d*.025,ease:'power2.out'},sparkAt).fromTo(dots,{opacity:0,scale:.3,transformOrigin:'56px 300px'},{opacity:1,scale:1,duration:d*.12,ease:'back.out(3)'},sparkAt+d*.1).to(artwork,{scale:1.012,duration:d*.14,yoyo:true,repeat:1,ease:'sine.inOut'},Math.max(d*.56,sparkAt+d*.16)).to(artwork,{opacity:0,scale:.97,duration:d*.12,ease:'power2.in'},d*.88).to({},{duration:d},0);window.__timelines[compositionId]=tl;return{timeline:tl}})})();
+</script><script>
+(() => {
+  if (new URLSearchParams(location.search).get('preview') !== '1') return;
+  async function startPreview() {
+    try {
+      await window.__MG_READY__;
+      const timeline = window.MG.getTimeline();
+      const transparent = [document.documentElement, document.body].every(
+        (node) => getComputedStyle(node).backgroundColor === 'rgba(0, 0, 0, 0)'
+      );
+      if (transparent) document.documentElement.style.backgroundColor = '#0d1117';
+      if (timeline.repeat() !== -1 || timeline.paused()) timeline.repeat(-1).play(0);
+    } catch (error) {
+      window.__MG_ERROR__ ||= error?.message || String(error);
+    }
+  }
+  if (document.readyState === 'complete') void startPreview();
+  else window.addEventListener('load', startPreview, { once: true });
+})();
+</script>
+</body></html>

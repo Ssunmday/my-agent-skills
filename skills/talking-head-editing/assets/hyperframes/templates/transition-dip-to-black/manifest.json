@@ -1,0 +1,20 @@
+{
+  "id": "transition-dip-to-black",
+  "name": "淡黑过渡",
+  "version": "1.1.2",
+  "category": "anime",
+  "kind": "dip-to-black",
+  "entry": "index.html",
+  "propsSchema": "props.schema.json",
+  "runtime": {
+    "version": "1.1.0",
+    "url": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/mg-runtime/1.1.0/runtime.js"
+  },
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration": 1.2,
+    "alpha": false
+  }
+}

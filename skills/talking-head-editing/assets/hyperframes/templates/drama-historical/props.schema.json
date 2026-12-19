@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "短剧金色古风人名牌",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "width": {
+      "title": "导出宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 294,
+      "description": "对应 data-width，单位 px。"
+    },
+    "height": {
+      "title": "导出高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 450,
+      "description": "对应 data-height，单位 px。"
+    },
+    "duration": {
+      "default": 2500,
+      "minimum": 100,
+      "maximum": 600000,
+      "type": "integer",
+      "title": "总时长（ms）",
+      "description": "对应 data-duration-ms，包含名牌的进出场。"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 16,
+      "description": "对应 data-name。",
+      "title": "姓名",
+      "default": "沈昭"
+    },
+    "role": {
+      "type": "string",
+      "maxLength": 24,
+      "description": "对应 data-role，留空或省略时隐藏。",
+      "title": "身份（可选）",
+      "default": "镇北王"
+    }
+  },
+  "description": "一包一张人名牌。画布宽高决定导出文件尺寸，整张名牌按内容和动效范围居中等比缩放。将导出素材放入成片时在剪辑轨道设置位置。"
+}

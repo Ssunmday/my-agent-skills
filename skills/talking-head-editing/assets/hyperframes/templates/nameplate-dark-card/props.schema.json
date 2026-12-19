@@ -1,0 +1,114 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "深色卡片铭牌 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "nameText": {
+      "type": "string",
+      "default": "Dr. Maya Chen",
+      "title": "姓名",
+      "maxLength": 120
+    },
+    "titleText": {
+      "type": "string",
+      "default": "Host · Neuroscientist",
+      "title": "职务 / 副标题",
+      "maxLength": 200
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#f5b942",
+      "title": "强调色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "textColor": {
+      "type": "string",
+      "default": "#ffffff",
+      "title": "姓名颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "titleColor": {
+      "type": "string",
+      "default": "#aeb6c2",
+      "title": "副标题 / 标签颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "fontFamily": {
+      "type": "string",
+      "default": "Montserrat Variable",
+      "title": "姓名字体",
+      "enum": [
+        "Montserrat Variable",
+        "Noto Sans SC Variable"
+      ]
+    },
+    "titleFontFamily": {
+      "type": "string",
+      "default": "Montserrat Variable",
+      "title": "副标题 / 标签字体",
+      "enum": [
+        "Montserrat Variable",
+        "Noto Sans SC Variable"
+      ]
+    },
+    "fontSize": {
+      "type": "number",
+      "default": 48,
+      "title": "姓名字号（px）",
+      "minimum": 24,
+      "maximum": 120
+    },
+    "titleFontSize": {
+      "type": "number",
+      "default": 25,
+      "title": "副标题 / 标签字号（px）",
+      "minimum": 16,
+      "maximum": 60
+    },
+    "maxWidth": {
+      "type": "number",
+      "default": 1000,
+      "title": "铭牌最大宽度（缩放前 px）",
+      "minimum": 280,
+      "maximum": 1600
+    },
+    "scale": {
+      "type": "number",
+      "default": 1,
+      "title": "整体缩放",
+      "minimum": 0.25,
+      "maximum": 2
+    },
+    "bgColor": {
+      "type": "string",
+      "default": "#16181d",
+      "title": "卡片背景颜色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "duration": {
+      "default": 4800,
+      "title": "总时长（ms）",
+      "minimum": 2000,
+      "maximum": 60000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 356,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 214,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

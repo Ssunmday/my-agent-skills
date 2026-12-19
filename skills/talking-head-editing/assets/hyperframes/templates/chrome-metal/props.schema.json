@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "铬金属 props",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "text": {
+      "type": "string",
+      "default": "金属未来",
+      "title": "主文字",
+      "maxLength": 12
+    },
+    "subtitle": {
+      "type": "string",
+      "default": "CHROME / 2026",
+      "title": "副标题",
+      "maxLength": 40
+    },
+    "accentColor": {
+      "type": "string",
+      "default": "#9fe8ff",
+      "title": "装饰冷光色",
+      "pattern": "^#[0-9a-fA-F]{6}$"
+    },
+    "duration": {
+      "default": 4200,
+      "title": "总时长（ms）",
+      "minimum": 2000,
+      "maximum": 60000,
+      "type": "integer",
+      "description": "Total composition duration in milliseconds (ms)."
+    },
+    "width": {
+      "title": "画布宽度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 1334,
+      "description": "Pixel width of the exported video. Set data-width in props.html."
+    },
+    "height": {
+      "title": "画布高度",
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 4096,
+      "default": 582,
+      "description": "Pixel height of the exported video. Set data-height in props.html."
+    }
+  }
+}

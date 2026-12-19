@@ -1,0 +1,19 @@
+{
+  "$schema":"http://json-schema.org/draft-07/schema#",
+  "title":"红笔重点圈注",
+  "type":"object",
+  "additionalProperties":false,
+  "properties":{
+    "strokeColor":{"type":"string","title":"墨迹颜色","description":"主圈及辅助笔迹的 CSS 颜色。","default":"#F04444"},
+    "strokeWidth":{"type":"number","title":"线条粗细","description":"主圈线宽，单位为设计坐标像素。","default":16,"minimum":8,"maximum":28},
+    "drawSpeed":{"type":"number","title":"绘制速度（倍速）","description":"红笔主圈的绘制速度倍率；1 为原始速度，默认 1.5 倍。","default":1.5,"minimum":0.5,"maximum":3},
+    "ellipseWidth":{"type":"number","title":"椭圆宽度","description":"圈注椭圆的宽度，单位为设计坐标像素。","default":286,"minimum":180,"maximum":340},
+    "ellipseHeight":{"type":"number","title":"椭圆高度","description":"圈注椭圆的高度，单位为设计坐标像素。","default":250,"minimum":120,"maximum":300},
+    "width":{"type":"number","title":"画布宽度（px）","description":"输出画布宽度，像素。","default":400,"minimum":1,"maximum":7680,"multipleOf":1},
+    "height":{"type":"number","title":"画布高度（px）","description":"输出画布高度，像素。","default":400,"minimum":1,"maximum":7680,"multipleOf":1},
+    "duration":{"type":"number","title":"总时长（ms）","description":"包含双圈绘制、辅助元素出现、停留及退场，单位毫秒。","default":3000}
+  },
+  "required":["strokeColor","strokeWidth","drawSpeed","ellipseWidth","ellipseHeight","width","height","duration"],
+  "x-hyperframes-asset-kind":"title",
+  "description":"透明背景红笔双圈圈注；参数只从 props.html 的独立 data-* 属性读取。"
+}

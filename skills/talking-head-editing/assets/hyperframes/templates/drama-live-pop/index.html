@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<script>window.__HF_RENDER_PARAMETERS__ = {"properties":{"width":{"type":"integer","minimum":2,"maximum":4096,"default":436},"height":{"type":"integer","minimum":2,"maximum":4096,"default":260},"duration":{"default":2500,"minimum":100,"maximum":600000,"type":"integer"},"name":{"type":"string","minLength":1,"maxLength":16,"default":"沈昭"},"role":{"type":"string","maxLength":24,"default":"镇北王"}}};</script><meta charset="UTF-8"><title>drama-live-pop</title>
+<script src="https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/gsap@3.14.2/gsap.min.js"></script>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:transparent}
+@font-face{font-family:'Noto Sans SC';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSansSC.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:block}*{box-sizing:border-box;margin:0;padding:0}
+
+@font-face{font-family:'Ma Shan Zheng';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/MaShanZheng-Regular.ttf') format('truetype');font-style:normal;font-weight:400;font-display:block}@font-face{font-family:'Noto Sans SC';src:url('https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/fonts/short-drama/NotoSansSC.ttf') format('truetype');font-style:normal;font-weight:100 900;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+
+
+.np{position:absolute;left:82px;top:850px;width:430px;height:350px}
+
+.np-motion,.np-shell{position:relative;width:430px;height:350px;background:transparent;border:0}
+.np-motion{opacity:0}
+.np-name{position:absolute;left:26px;top:40px;width:378px;opacity:0;clip-path:inset(0% 100% 0% 0%);font-family:'Ma Shan Zheng';font-size:154px;font-weight:400;line-height:1.10;letter-spacing:6px;white-space:nowrap;color:transparent;background:linear-gradient(160deg,#ffffff 0%,#eff1f4 29%,#b0b6bf 57%,#d9dee5 77%,#fafbfc 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-stroke:.45px rgba(255,255,255,.65);filter:drop-shadow(2px 3px 0 #38414d) drop-shadow(0 3px 4px rgba(10,19,26,.65));z-index:1}
+.np-role{display:none;opacity:0;position:absolute;left:42px;top:224px;width:362px;font-family:'Noto Sans SC';font-size:28px;font-weight:500;line-height:1.4;letter-spacing:2px;white-space:nowrap;color:#e0e4e9;text-shadow:0 2px 4px #121820cc;z-index:3}
+.np[data-role-enabled="true"] .np-role:not([hidden]){display:block}
+.np-ribbon{position:absolute;inset:0;width:430px;height:350px;overflow:hidden;pointer-events:none}
+.np-ribbon-back{z-index:0}.np-ribbon-front{z-index:2}
+.np-ribbon path{fill:none;stroke-linecap:round;opacity:0}
+.np-back-stroke{stroke:#8995a3;stroke-width:9}
+.np-front-stroke{stroke:#d9dfe7;stroke-width:13}
+.np-front-highlight{stroke:#ffffff;stroke-width:3}
+.np-flecks{position:absolute;inset:0;pointer-events:none;z-index:3}
+.np-flecks i{position:absolute;left:0;top:0;width:4px;height:8px;opacity:0;background:#d9dfe7;clip-path:polygon(10% 0,100% 14%,80% 100%,0 78%)}
+.np-flecks i:nth-child(3n){width:5px;height:4px;background:#a9b3c0}
+.np-flecks i:nth-child(4n){width:3px;height:6px;background:#eff2f6}
+.np-flecks i:nth-child(7n){width:2px;height:2px;background:#ffffff;border-radius:50%}
+[hidden],.np:not([data-nameplate-bound="true"]),[data-nameplate-prototype]{display:none!important}
+
+#graphics,#nameplate-layer{position:absolute;inset:0;pointer-events:none}
+.np{left:0;top:0}
+
+
+</style>
+<style>
+  html,body { overflow:hidden }
+  [data-composition-id="drama-live-pop"] { position:relative; overflow:hidden }
+  #graphics { transform-origin:top left }
+</style></head>
+<body>
+<div id="root" data-composition-id="drama-live-pop"
+     data-composition-src="./props.html" data-start="0" data-fps="30"></div>
+<template id="graphics-template">
+<div id="graphics" class="clip" data-start="0" data-track-index="0">
+<template id="nameplate-template">
+<div class="np" data-nameplate-prototype="true" hidden>
+ <div class="np-motion"><div class="np-shell">
+ <svg class="np-ribbon np-ribbon-back" viewBox="0 0 430 350" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="np-back-stroke" d="M 18 186 C 100 22,325 32,405 116 C 442 162,318 243,124 226" pathLength="1" stroke-dasharray=".36 .64" stroke-dashoffset="1.08"/></svg>
+ <!-- EDIT: identity-primary:start -->
+ <h1 class="np-name">[NAME]</h1>
+ <!-- Optional identity subtitle: bind only supported copy the audience can know at this point. -->
+ <p class="np-role" hidden></p>
+ <!-- EDIT: identity-primary:end -->
+ <svg class="np-ribbon np-ribbon-front" viewBox="0 0 430 350" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path class="np-front-stroke" d="M 408 104 C 338 41,106 76,25 166 C 6 198,104 242,198 224" pathLength="1" stroke-dasharray=".32 .68" stroke-dashoffset="1.08"/><path class="np-front-highlight" d="M 408 104 C 338 41,106 76,25 166 C 6 198,104 242,198 224" pathLength="1" stroke-dasharray=".24 .76" stroke-dashoffset="1.08"/></svg>
+ <span class="np-flecks" aria-hidden="true"><i data-fleck-index="0"></i><i data-fleck-index="1"></i><i data-fleck-index="2"></i><i data-fleck-index="3"></i><i data-fleck-index="4"></i><i data-fleck-index="5"></i><i data-fleck-index="6"></i><i data-fleck-index="7"></i><i data-fleck-index="8"></i><i data-fleck-index="9"></i><i data-fleck-index="10"></i><i data-fleck-index="11"></i><i data-fleck-index="12"></i><i data-fleck-index="13"></i><i data-fleck-index="14"></i><i data-fleck-index="15"></i><i data-fleck-index="16"></i><i data-fleck-index="17"></i><i data-fleck-index="18"></i><i data-fleck-index="19"></i><i data-fleck-index="20"></i><i data-fleck-index="21"></i><i data-fleck-index="22"></i><i data-fleck-index="23"></i><i data-fleck-index="24"></i><i data-fleck-index="25"></i><i data-fleck-index="26"></i><i data-fleck-index="27"></i><i data-fleck-index="28"></i><i data-fleck-index="29"></i><i data-fleck-index="30"></i><i data-fleck-index="31"></i><i data-fleck-index="32"></i><i data-fleck-index="33"></i><i data-fleck-index="34"></i><i data-fleck-index="35"></i><i data-fleck-index="36"></i><i data-fleck-index="37"></i><i data-fleck-index="38"></i><i data-fleck-index="39"></i><i data-fleck-index="40"></i><i data-fleck-index="41"></i><i data-fleck-index="42"></i><i data-fleck-index="43"></i><i data-fleck-index="44"></i><i data-fleck-index="45"></i><i data-fleck-index="46"></i><i data-fleck-index="47"></i></span>
+ </div></div>
+</div>
+</template>
+<div id="nameplate-layer"></div>
+</div>
+</template>
+<script src="./assets/mg-runtime.js"></script>
+<script src="./assets/read-props.js"></script>
+<script src="./assets/motion.js"></script>
+<script src="./assets/overlay.js"></script>
+</body></html>

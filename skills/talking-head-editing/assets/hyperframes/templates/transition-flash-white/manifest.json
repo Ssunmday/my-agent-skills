@@ -1,0 +1,20 @@
+{
+  "id": "transition-flash-white",
+  "name": "闪白切换",
+  "version": "1.1.2",
+  "category": "anime",
+  "kind": "flash-white",
+  "entry": "index.html",
+  "propsSchema": "props.schema.json",
+  "runtime": {
+    "version": "1.1.0",
+    "url": "https://lf3-rtc-demo.volccdn.com/obj/rtc-aigc-assets/hyperframes/shared/js/mg-runtime/1.1.0/runtime.js"
+  },
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration": 0.6,
+    "alpha": false
+  }
+}

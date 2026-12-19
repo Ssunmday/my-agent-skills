@@ -1,0 +1,23 @@
+{
+  "exported_at": "2026-12-10T04:59:36.240323Z",
+  "sources": {
+    "preset_library.json": {
+      "namespace": "fe.vcloud.mediakit_studio_config",
+      "directory": "/default",
+      "region": "CN",
+      "env": "prod",
+      "key": "editing.preset_library",
+      "version": 7,
+      "sha256": "f4c7375e35b0d0b5fb15e25811646549479f929ef7ea5674fd7030d71337c264"
+    },
+    "hyperframe_library.json": {
+      "namespace": "fe.vcloud.mediakit_studio_config",
+      "directory": "/default",
+      "region": "CN",
+      "env": "ppe_media_studio_agent",
+      "key": "editing.hyperframe_library",
+      "version": 2,
+      "sha256": "f7646fdd094839b3d4e71cbfb2951613c8d4e5d3ed6f370e5dcae1e813f28776"
+    }
+  }
+}
