@@ -1,0 +1,14 @@
+﻿# 任务：把我刚在某 Agent 里新下载的技能收编进“技能中心库”，并推送到 GitHub
+
+背景：中心库在 %USERPROFILE%\AgentSkills\skills（C:\Users\当前用户名\AgentSkills\skills），GitHub 仓库：
+https://github.com/Ssunmday/my-agent-skills.git
+写在 ~\.agents\skills 里的技能本来就直接落在中心库，不用管；本任务只处理 WorkBuddy、DeepSeek Harness、豆包 ~/Doubao/skills 里“新下载、还是真实文件夹”的技能。
+
+请你依次操作：
+1. 运行收编脚本（会把新技能搬进中心库，并在原位置换成 junction 链接；已经是链接的自动跳过）：
+   powershell -NoProfile -ExecutionPolicy Bypass -File "$env:USERPROFILE\AgentSkills\scripts\collect-new-skills.ps1"
+   把输出念给我听。
+2. 如果输出里有“需手动处理”（同名真实文件夹冲突），把路径告诉我，不要覆盖。
+3. 如果“新收编”数量大于 0：进入 C:\Users\当前用户名\AgentSkills 执行 git add -A、git commit -m "收编新技能"、git push origin main。（若 git 不在 PATH 里，请用本机已安装的 git.exe 全路径来执行。）
+4. 如果新收编 0 个：也检查一下是不是这个 Agent 的技能目录还没接入中心库；若是新 Agent，请改按“新装 Agent 接入技能库”那份提示词处理它。
+5. 最后用一两句话告诉我：收编了哪些技能、有没有冲突、是否已推到 GitHub。
